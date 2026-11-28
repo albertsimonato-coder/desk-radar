@@ -6252,3 +6252,203 @@
   careers_url: https://www.nyrstar.com/careers
   active: true
   notes: SuccessFactors sitemap (jobs.nyrstar.com, ~20 jobs, mostly Australia, Belgium, Netherlands, France); keeps the source alive for graduate roles.
+
+# ---- Added 2026-11-28 (evening routine) ----
+# Commodities, market risk, hedge funds, quant, asset managers
+
+- name: Umicore
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.umicore.com/sitemap.xml
+    job_url_pattern: "careers\\.umicore\\.com/job/(?:Brussels|Olen|Geel|London|Paris|Milan|Zurich|Luxembourg|Dublin|Geneva)"
+    max_new_pages: 50
+  careers_url: https://careers.umicore.com/
+  active: true
+  notes: SuccessFactors career site with sitemap (~215 job pages worldwide); Brussels, Olen and target-city pages only.
+
+- name: Neste
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.neste.com/sitemap.xml
+    job_url_pattern: "jobs\\.neste\\.com/job/"
+    max_new_pages: 50
+  careers_url: https://jobs.neste.com/
+  active: true
+  notes: SuccessFactors career site (~30 jobs, Espoo, Geneva, Rotterdam and others); title-only pages.
+
+- name: Sorgenia
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.sorgenia.it/
+  active: true
+  notes: Careers path /lavora-con-noi answers 404; only an installers recruiting page and an offers portal found, no job feed.
+
+- name: Ebury
+  priority: 2
+  group: corporate
+  ats: greenhouse
+  config:
+    board: ebury
+  careers_url: https://job-boards.eu.greenhouse.io/ebury
+  active: true
+  notes: Greenhouse (EU board host), London, Madrid and other offices.
+
+- name: Equiniti
+  priority: 2
+  group: corporate
+  ats: manual
+  config: {}
+  careers_url: https://equiniti.com/uk/
+  active: true
+  notes: Careers pages answer 404 and careers.equiniti.com resets the connection; no feed found.
+
+- name: Arrow Global
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    sitemap_url: https://arrowglobal.pinpointhq.com/sitemap.xml
+    job_url_pattern: "arrowglobal\\.pinpointhq\\.com/(?:en/)?postings/"
+    max_new_pages: 50
+  careers_url: https://arrowglobal.pinpointhq.com/
+  active: true
+  notes: Pinpoint portal; sitemap lists posting pages with JSON-LD.
+
+- name: Maven Securities
+  priority: 1
+  group: prop_trading
+  ats: manual
+  config: {}
+  careers_url: https://www.maven-securities.com/
+  active: true
+  notes: Site answers 502 through the proxy; no careers page or ATS reachable. Ashby slug maven belongs to an unrelated company.
+
+- name: G-Research
+  priority: 2
+  group: prop_trading
+  ats: sitemap
+  config:
+    sitemap_url: https://www.gresearch.com/vacancies-sitemap.xml
+    job_url_pattern: "gresearch\\.com/vacancies/[a-z0-9-]+/?$"
+    max_new_pages: 80
+  careers_url: https://www.gresearch.com/vacancies/
+  active: true
+  notes: WordPress vacancies sitemap (~70 roles, London) with JSON-LD on job pages.
+
+- name: Two Sigma
+  priority: 2
+  group: prop_trading
+  ats: manual
+  config: {}
+  careers_url: https://www.twosigma.com/careers/
+  active: true
+  notes: Site answers 403 to plain clients; no public ATS slug found.
+
+- name: D. E. Shaw
+  priority: 2
+  group: prop_trading
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.deshaw.com/careers
+    job_url_pattern: "deshaw\\.com/careers/[a-z0-9-]+-\\d+$"
+    max_new_pages: 60
+  careers_url: https://www.deshaw.com/careers
+  active: true
+  notes: Own careers site; listing links to ~110 job pages with JSON-LD, mostly US and India.
+
+- name: Arrowstreet Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.arrowstreetcapital.com/careers
+  active: true
+  notes: arrowstreet.com careers answers 403 to plain clients.
+- name: Ruffer
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.ruffer.co.uk/
+  active: true
+  notes: Careers paths answer 404 and the home page has no careers link or ATS.
+- name: Rathbones
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.rathbones.com/en-gb/wealth-management/careers
+  active: true
+  notes: Static careers page, no ATS link or vacancy feed found.
+- name: Liontrust
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.liontrust.com/
+  active: true
+  notes: Careers paths answer 404, no ATS link on the home page.
+- name: Polar Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.polarcapital.co.uk/
+  active: true
+  notes: Careers paths redirect to the funds site; no vacancy list or ATS found.
+- name: Ninety One
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://ninetyone.com/en/careers
+  active: true
+  notes: Site answers 403 to plain clients.
+- name: Federated Hermes
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://careers.federatedhermes.com/
+  active: true
+  notes: Careers host serves a bare legacy page, no vacancy list or ATS found.
+
+- name: Columbia Threadneedle
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.columbiathreadneedle.com/en/uk/careers/
+  active: true
+  notes: Hires on Ameriprise's Workday (tenant ameriprise / wd5 / site Ameriprise, search text Threadneedle) but the API answered 429 to every run; retry later.
+
+- name: Candriam
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://jobs.candriam.com/job/list-of-all-jobs.aspx?all=1
+    job_url_pattern: "jobs\\.candriam\\.com/job/job-[a-z0-9-]+_\\d+\\.aspx"
+    max_new_pages: 40
+  careers_url: https://jobs.candriam.com/
+  active: true
+  notes: Own recruitment site (Altays style), server-rendered job list; Luxembourg and Brussels roles.
+
+- name: Swiss Life Asset Managers
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.swisslife-am.com/en/home/careers.html
+  active: true
+  notes: Site answers 403 to plain clients.

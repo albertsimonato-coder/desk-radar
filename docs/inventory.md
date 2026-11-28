@@ -943,3 +943,35 @@ Manual (no feed reachable without a browser, or rate-limited):
 | Concord Energy | Careers page says no postings. | No listings. |
 | Bunker Holding | Jobs page gives an HR contact only. | No listings. |
 | Monjasa | Site answers 403. | Bot protection. |
+
+## Added on 2026-11-28 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Umicore through Candriam, then Swiss Life Asset Managers. Ørsted was already in the registry (entry Ørsted, manual) and did not use a slot. Plain HTTP only. "Postings" is the count the run log printed after the scope filter, so it equals the in-scope count; the other roles seen are given in the notes.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Umicore | sitemap | careers.umicore.com/sitemap.xml, Brussels, Olen and target-city pages | 20 | 20 | SuccessFactors; ~215 job pages worldwide. |
+| Neste | sitemap | jobs.neste.com/sitemap.xml | 5 | 5 | SuccessFactors; ~30 pages, Espoo, Geneva, Rotterdam. |
+| Ebury | greenhouse | board `ebury` | 16 | 16 | EU Greenhouse host; the standard boards API answers. |
+| Arrow Global | sitemap | arrowglobal.pinpointhq.com/sitemap.xml | 2 | 2 | Pinpoint portal. |
+| G-Research | sitemap | gresearch.com/vacancies-sitemap.xml | 6 | 6 | ~80 London roles seen, mostly engineering and dropped by scope. |
+| D. E. Shaw | sitemap (index) | deshaw.com/careers listing | 21 | 21 | ~110 job pages with JSON-LD; 49 still to open on later runs. |
+| Candriam | sitemap (index) | jobs.candriam.com/job/list-of-all-jobs.aspx?all=1 | 0 | 0 | 10 roles seen (Brussels, Luxembourg), none in scope tonight. |
+
+Manual (no feed reachable without a browser, or rate-limited):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Sorgenia | /lavora-con-noi answers 404; only an installers page and an offers portal. | No listings. |
+| Equiniti | Careers pages 404, careers host resets the connection. | Unreachable. |
+| Maven Securities | Site answers 502 through the proxy; Ashby slug `maven` is an unrelated company. | Unreachable; retry. |
+| Two Sigma | Site answers 403. | Bot protection. |
+| Arrowstreet Capital | Site answers 403. | Bot protection. |
+| Ruffer | Careers paths 404, no ATS link. | No listings. |
+| Rathbones | Static careers page, no ATS link. | No listings. |
+| Liontrust | Careers paths 404. | No listings. |
+| Polar Capital | Careers paths redirect to the funds site. | No listings. |
+| Ninety One | Site answers 403. | Bot protection. |
+| Federated Hermes | careers.federatedhermes.com serves a bare legacy page. | No listings. |
+| Columbia Threadneedle | Hires on Ameriprise's Workday (`ameriprise` / wd5 / `Ameriprise`, search text Threadneedle); API answered 429 on every attempt. | Rate-limited; retry. |
+| Swiss Life Asset Managers | Site answers 403. | Bot protection. |

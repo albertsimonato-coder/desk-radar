@@ -22,11 +22,21 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Huron | advisory | 2 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Bain Capital Credit | asset_manager | 2 |  |
+| Blackstone Credit | asset_manager | 2 |  |
+| Crescent Capital | asset_manager | 2 |  |
+| Kennedy Lewis | asset_manager | 2 |  |
+| Copenhagen Infrastructure Partners | asset_manager | 2 |  |
+| Global Infrastructure Partners | asset_manager | 2 |  |
+| DIF Capital Partners | asset_manager | 2 |  |
+| Macquarie Asset Management | asset_manager | 2 |  |
+| Schroders Capital | asset_manager | 2 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,42 +49,43 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Crédit Agricole CIB | bank | 2 |  |
+| Deutsche Börse | exchange | 2 |  |
+| Baltic Exchange | exchange | 2 |  |
+| AJ Bell | bank | 2 |  |
+| Freetrade | bank | 2 |  |
+| Bayerische Landesbank | bank | 2 |  |
+| NIBC | bank | 2 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Umicore | commodities | 2 | |
-| Neste | commodities | 2 | |
-| Orsted | commodities | 2 | |
-| Sorgenia | commodities | 2 | |
+| Wood Mackenzie | commodities | 2 |  |
+| Fastmarkets | commodities | 2 |  |
+| Energy Aspects | commodities | 2 |  |
+| Rystad Energy | commodities | 2 |  |
+| Orlen | commodities | 2 |  |
+| MOL Group | commodities | 2 |  |
+| Stolt-Nielsen | commodities | 2 |  |
+| Navig8 | commodities | 2 |  |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ebury | corporate | 2 | |
-| Equiniti | corporate | 2 | |
-| Arrow Global | corporate | 2 | |
+| Coface | corporate | 2 |  |
+| Atradius | corporate | 2 |  |
+| Allianz Trade | corporate | 2 |  |
+| QBE | corporate | 2 |  |
+| Markel | corporate | 2 |  |
+| Canopius | corporate | 2 |  |
+| Chaucer | corporate | 2 |  |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Maven Securities | prop_trading | 1 | |
-| G-Research | prop_trading | 2 | |
-| Two Sigma | prop_trading | 2 | |
-| D. E. Shaw | prop_trading | 2 | |
-| Arrowstreet Capital | asset_manager | 2 | |
-| Ruffer | asset_manager | 2 | |
-| Rathbones | asset_manager | 2 | |
-| Liontrust | asset_manager | 2 | |
-| Polar Capital | asset_manager | 2 | |
-| Ninety One | asset_manager | 2 | |
-| Federated Hermes | asset_manager | 2 | |
-| Columbia Threadneedle | asset_manager | 2 | |
-| Candriam | asset_manager | 2 | Luxembourg |
-| Swiss Life Asset Managers | asset_manager | 2 | |
 | Millennium Management | asset_manager | 2 | |
 | Odey Asset Management | asset_manager | 2 | |
 | Third Point | asset_manager | 2 | |
@@ -96,6 +107,14 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Kempen | asset_manager | 2 | |
 | Pictet Asset Management | asset_manager | 2 | |
 | Fundsmith | asset_manager | 2 | |
+| Bridgewater Associates | asset_manager | 2 |  |
+| Dimensional Fund Advisors | asset_manager | 2 |  |
+| Impax Asset Management | asset_manager | 2 |  |
+| Artemis Investment Management | asset_manager | 2 |  |
+| Aegon Asset Management | asset_manager | 2 |  |
+| Troy Asset Management | asset_manager | 2 |  |
+| Mirova | asset_manager | 2 |  |
+| Sand Grove Capital | asset_manager | 2 |  |
 
 ## Tier 8: consulting and other finance
 
@@ -658,3 +677,24 @@ registry" means it was there before.
 | Bunker Holding | 2026-11-27 | manual (HR contact only, no vacancy list) |
 | Monjasa | 2026-11-27 | manual (403 to plain clients) |
 | Nyrstar | 2026-11-27 | live (SuccessFactors sitemap, 15 postings, 11 in scope) |
+| Umicore | 2026-11-28 | live (SuccessFactors sitemap, ~215 pages, Brussels and target cities opened, 20 in scope) |
+| Neste | 2026-11-28 | live (SuccessFactors sitemap, ~30 pages, 5 in scope) |
+| Orsted | 2026-11-28 | already in registry (entry Ørsted, manual) |
+| Sorgenia | 2026-11-28 | manual (careers path 404, no job feed) |
+| Ebury | 2026-11-28 | live (Greenhouse, 16 in scope) |
+| Equiniti | 2026-11-28 | manual (careers pages 404, careers host resets connection) |
+| Arrow Global | 2026-11-28 | live (Pinpoint sitemap, 2 in scope) |
+| Maven Securities | 2026-11-28 | manual (site answers 502 through the proxy) |
+| G-Research | 2026-11-28 | live (WordPress vacancies sitemap with JSON-LD, 80 roles, 6 in scope) |
+| Two Sigma | 2026-11-28 | manual (403 to non-browser clients) |
+| D. E. Shaw | 2026-11-28 | live (own careers listing, ~110 job pages, 21 in scope, 49 pages still to open) |
+| Arrowstreet Capital | 2026-11-28 | manual (403 to non-browser clients) |
+| Ruffer | 2026-11-28 | manual (no careers page or ATS found) |
+| Rathbones | 2026-11-28 | manual (static careers page, no feed) |
+| Liontrust | 2026-11-28 | manual (no careers page found) |
+| Polar Capital | 2026-11-28 | manual (no vacancy list or ATS found) |
+| Ninety One | 2026-11-28 | manual (403 to non-browser clients) |
+| Federated Hermes | 2026-11-28 | manual (bare legacy careers page, no feed) |
+| Columbia Threadneedle | 2026-11-28 | manual (Ameriprise Workday found, API 429 tonight; config in notes) |
+| Candriam | 2026-11-28 | live (own recruitment site list, 10 roles, 0 in scope) |
+| Swiss Life Asset Managers | 2026-11-28 | manual (403 to non-browser clients) |
