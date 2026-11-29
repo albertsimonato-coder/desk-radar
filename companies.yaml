@@ -6452,3 +6452,191 @@
   careers_url: https://www.swisslife-am.com/en/home/careers.html
   active: true
   notes: Site answers 403 to plain clients.
+
+# ---- Added 2026-11-29 (evening routine) ---------------------------------------
+
+- name: Huron
+  priority: 2
+  group: advisory
+  ats: manual
+  config: {}
+  careers_url: https://www.huronconsultinggroup.com/en/careers
+  active: true
+  notes: "Workday (tenant huron / wd1 / site huroncareers) found on the careers page but the API answered 429 on every attempt from this network; retry later."
+
+- name: Crescent Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.crescentcap.com/careers
+  active: true
+  notes: Careers page links to a Dayforce candidate portal (jobs.dayforcehcm.com/en-US/crescent/CANDIDATEPORTAL), JavaScript only, no feed.
+
+- name: Kennedy Lewis
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.kennedylewis.com/
+  active: true
+  notes: "No careers page: /careers answers 404 and the homepage links no jobs."
+
+- name: Copenhagen Infrastructure Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.cip.com/careers/vacancies/
+  active: true
+  notes: "Workday (tenant cip / wd103 / site CIP_Careers) found on the careers page but the API answered 429 on every attempt from this network; retry later."
+
+- name: Global Infrastructure Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.global-infra.com/careers
+  active: true
+  notes: Site answers 403 to plain clients.
+
+- name: DIF Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.difcapital.com/
+  active: true
+  notes: Site serves an empty 114-byte shell (JavaScript only), no careers page reachable.
+
+- name: Baltic Exchange
+  priority: 2
+  group: exchange
+  ats: manual
+  config: {}
+  careers_url: https://www.balticexchange.com/en/about-us/careers.html
+  active: true
+  notes: Site serves a Cloudflare challenge page to plain clients.
+
+- name: AJ Bell
+  priority: 2
+  group: bank
+  ats: smartrecruiters
+  config:
+    company: AJBell1
+  careers_url: https://www.ajbell.co.uk/group/careers/vacancies
+  active: true
+  notes: SmartRecruiters company id AJBell1 (the vacancies page lists posting ids); ids AJBell and AJBellPlc are empty.
+
+- name: Freetrade
+  priority: 2
+  group: bank
+  ats: ashby
+  config:
+    board: freetrade
+  careers_url: https://freetrade.io/careers
+  active: true
+  notes: Ashby board embedded on the careers page.
+
+- name: Bayerische Landesbank
+  priority: 2
+  group: bank
+  ats: manual
+  config: {}
+  careers_url: https://www.bayernlb.com/internet/en/blb/resp/karriere_1.html
+  active: true
+  notes: Careers paths answer 404 to plain clients; no ATS link found.
+
+- name: NIBC
+  priority: 2
+  group: bank
+  ats: manual
+  config: {}
+  careers_url: https://nibc.com/careers/vacancies
+  active: true
+  notes: "Workday (tenant nibcatwork / wd3 / site External) found on the careers page but the API answered 429 on every attempt from this network; retry later."
+
+- name: Wood Mackenzie
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.woodmac.com/careers/overview/
+  active: true
+  notes: "Workday (tenant woodmac / wd3 / site woodmaccareers) found on the careers page but the API answered 429 on every attempt from this network; retry later."
+
+- name: Fastmarkets
+  priority: 2
+  group: commodities
+  ats: smartrecruiters
+  config:
+    company: fastmarkets
+  careers_url: https://www.fastmarkets.com/about-us/careers/
+  active: true
+  notes: SmartRecruiters board linked from the careers page.
+
+- name: Energy Aspects
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.energyaspects.com/
+  active: true
+  notes: Site answers 403 to plain clients beyond the homepage; no careers page reachable.
+
+- name: Rystad Energy
+  priority: 2
+  group: commodities
+  ats: workable
+  config:
+    account: rystad-energy
+  careers_url: https://apply.workable.com/rystad-energy/
+  active: true
+  notes: Workable board linked from the careers page.
+
+- name: Orlen
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.orlen.pl/en/career
+  active: true
+  notes: Careers pages are static; no ATS or feed link found in the page source.
+
+- name: MOL Group
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://career.molgroup.info/
+  active: true
+  notes: Careers host resets the connection for plain clients.
+
+- name: Stolt-Nielsen
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.stolt-nielsen.com/careers
+  active: true
+  notes: Cloudflare 403 to plain clients.
+
+- name: Navig8
+  priority: 2
+  group: commodities
+  ats: workable
+  config:
+    account: navig8
+  careers_url: https://apply.workable.com/navig8/
+  active: true
+  notes: Workable board linked from the homepage.
+
+- name: Coface
+  priority: 2
+  group: corporate
+  ats: smartrecruiters
+  config:
+    company: Coface
+  careers_url: https://www.coface.com/careers
+  active: true
+  notes: SmartRecruiters board linked from the careers page; ~225 roles worldwide.

@@ -975,3 +975,35 @@ Manual (no feed reachable without a browser, or rate-limited):
 | Federated Hermes | careers.federatedhermes.com serves a bare legacy page. | No listings. |
 | Columbia Threadneedle | Hires on Ameriprise's Workday (`ameriprise` / wd5 / `Ameriprise`, search text Threadneedle); API answered 429 on every attempt. | Rate-limited; retry. |
 | Swiss Life Asset Managers | Site answers 403. | Bot protection. |
+
+## Added on 2026-11-29 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Huron through Coface (20 rows). Bain Capital Credit, Blackstone Credit, Macquarie Asset Management, Schroders Capital, Crédit Agricole CIB and Deutsche Börse were already in the registry under their parent's entry and did not use a slot. Plain HTTP only. "Postings" is the count the run log printed after the scope filter, so it equals the in-scope count; the roles seen on the board are in the notes. Workday answered 429 on every attempt tonight (same as Columbia Threadneedle last night), so the four Workday employers found are recorded as manual with their config in the notes.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| AJ Bell | smartrecruiters | company `AJBell1` | 4 | 4 | 29 roles on the vacancies page; slug found from a posting link (`AJBell`, `AJBellPlc` are empty). |
+| Freetrade | ashby | board `freetrade` | 0 | 0 | 6 roles, all engineering or product. |
+| Fastmarkets | smartrecruiters | company `fastmarkets` | 1 | 1 | 31 roles seen worldwide. |
+| Rystad Energy | workable | account `rystad-energy` | 0 | 0 | 7 roles seen, none in scope tonight. |
+| Navig8 | workable | account `navig8` | 0 | 0 | 3 roles seen, none in scope tonight. |
+| Coface | smartrecruiters | company `Coface` | 40 | 40 | 225 roles worldwide. |
+
+Manual (no feed reachable without a browser, or rate-limited):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Huron | Workday `huron` / wd1 / `huroncareers`; API 429 on every attempt. | Rate-limited; retry. |
+| Copenhagen Infrastructure Partners | Workday `cip` / wd103 / `CIP_Careers` (also `CIPFS_Careers`); API 429. | Rate-limited; retry. |
+| NIBC | Workday `nibcatwork` / wd3 / `External`; API 429. | Rate-limited; retry. |
+| Wood Mackenzie | Workday `woodmac` / wd3 / `woodmaccareers`; API 429. | Rate-limited; retry. |
+| Crescent Capital | Careers page links to a Dayforce candidate portal. | JavaScript portal, no feed. |
+| Kennedy Lewis | /careers answers 404, no jobs link on the homepage. | No listings. |
+| Global Infrastructure Partners | Site answers 403. | Bot protection. |
+| DIF Capital Partners | Homepage is an empty JavaScript shell. | No listings. |
+| Baltic Exchange | Cloudflare challenge page. | Bot protection. |
+| Bayerische Landesbank | Careers paths answer 404, no ATS link. | No listings. |
+| Energy Aspects | Site answers 403 beyond the homepage. | Bot protection. |
+| Orlen | Static careers pages, no ATS or feed link. | No listings. |
+| MOL Group | career.molgroup.info resets the connection. | Unreachable. |
+| Stolt-Nielsen | Cloudflare 403. | Bot protection. |

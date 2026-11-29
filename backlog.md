@@ -22,21 +22,19 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Huron | advisory | 2 |  |
+| Clairfield International | advisory | 2 |  |
+| Carnegie Investment Bank | boutique | 2 |  |
+| Cambridge Corporate Finance | boutique | 2 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bain Capital Credit | asset_manager | 2 |  |
-| Blackstone Credit | asset_manager | 2 |  |
-| Crescent Capital | asset_manager | 2 |  |
-| Kennedy Lewis | asset_manager | 2 |  |
-| Copenhagen Infrastructure Partners | asset_manager | 2 |  |
-| Global Infrastructure Partners | asset_manager | 2 |  |
-| DIF Capital Partners | asset_manager | 2 |  |
-| Macquarie Asset Management | asset_manager | 2 |  |
-| Schroders Capital | asset_manager | 2 |  |
+| Mubadala Capital | asset_manager | 2 |  |
+| Verdane | asset_manager | 2 |  |
+| Alvarium | asset_manager | 2 |  |
+| Abénex | asset_manager | 2 |  |
+| Palamon Capital Partners | asset_manager | 2 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -49,38 +47,41 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Crédit Agricole CIB | bank | 2 |  |
-| Deutsche Börse | exchange | 2 |  |
-| Baltic Exchange | exchange | 2 |  |
-| AJ Bell | bank | 2 |  |
-| Freetrade | bank | 2 |  |
-| Bayerische Landesbank | bank | 2 |  |
-| NIBC | bank | 2 |  |
+| Union Bancaire Privée | bank | 2 |  |
+| Bank J. Safra Sarasin | bank | 2 |  |
+| Syz Group | bank | 2 |  |
+| Reyl & Cie | bank | 2 |  |
+| Cornèr Banca | bank | 2 |  |
+| Banque Heritage | bank | 2 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Wood Mackenzie | commodities | 2 |  |
-| Fastmarkets | commodities | 2 |  |
-| Energy Aspects | commodities | 2 |  |
-| Rystad Energy | commodities | 2 |  |
-| Orlen | commodities | 2 |  |
-| MOL Group | commodities | 2 |  |
-| Stolt-Nielsen | commodities | 2 |  |
-| Navig8 | commodities | 2 |  |
+| Aurora Energy Research | commodities | 2 |  |
+| MKS PAMP | commodities | 2 |  |
+| Metalor | commodities | 2 |  |
+| Antofagasta | commodities | 2 |  |
+| Poten & Partners | commodities | 2 |  |
+| Eramet | commodities | 2 |  |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Coface | corporate | 2 |  |
 | Atradius | corporate | 2 |  |
 | Allianz Trade | corporate | 2 |  |
 | QBE | corporate | 2 |  |
 | Markel | corporate | 2 |  |
 | Canopius | corporate | 2 |  |
 | Chaucer | corporate | 2 |  |
+| PartnerRe | corporate | 2 |  |
+| RenaissanceRe | corporate | 2 |  |
+| Chubb | corporate | 2 |  |
+| AXA XL | corporate | 2 |  |
+| Baloise | corporate | 2 |  |
+| Poste Italiane | corporate | 2 |  |
+| Nexi | corporate | 2 |  |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
@@ -115,6 +116,12 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Troy Asset Management | asset_manager | 2 |  |
 | Mirova | asset_manager | 2 |  |
 | Sand Grove Capital | asset_manager | 2 |  |
+| Lindsell Train | asset_manager | 2 |  |
+| JO Hambro Capital Management | asset_manager | 2 |  |
+| Waverton Investment Management | asset_manager | 2 |  |
+| Coutts | asset_manager | 2 |  |
+| Capital Fund Management | asset_manager | 2 |  |
+| AXA Investment Managers | asset_manager | 2 |  |
 
 ## Tier 8: consulting and other finance
 
@@ -138,6 +145,13 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Sia Partners | advisory | 2 | |
 | Charles River Associates | advisory | 2 | |
 | Oxera | advisory | 2 | |
+| Mercer | advisory | 2 |  |
+| Lane Clark & Peacock | advisory | 2 |  |
+| Simon-Kucher | advisory | 2 |  |
+| Arthur D. Little | advisory | 2 |  |
+| Broadridge | corporate | 2 |  |
+| Preqin | corporate | 2 |  |
+| Datasite | corporate | 2 |  |
 
 ## Processed
 
@@ -698,3 +712,29 @@ registry" means it was there before.
 | Columbia Threadneedle | 2026-11-28 | manual (Ameriprise Workday found, API 429 tonight; config in notes) |
 | Candriam | 2026-11-28 | live (own recruitment site list, 10 roles, 0 in scope) |
 | Swiss Life Asset Managers | 2026-11-28 | manual (403 to non-browser clients) |
+| Huron | 2026-11-29 | manual (Workday found (huron / wd1 / huroncareers), API 429 on every attempt) |
+| Bain Capital Credit | 2026-11-29 | already in registry (Bain Capital) |
+| Blackstone Credit | 2026-11-29 | already in registry (Blackstone) |
+| Crescent Capital | 2026-11-29 | manual (Dayforce candidate portal, JavaScript only) |
+| Kennedy Lewis | 2026-11-29 | manual (no careers page found (404)) |
+| Copenhagen Infrastructure Partners | 2026-11-29 | manual (Workday found (cip / wd103 / CIP_Careers), API 429) |
+| Global Infrastructure Partners | 2026-11-29 | manual (403 to non-browser clients) |
+| DIF Capital Partners | 2026-11-29 | manual (empty JavaScript shell, no careers page) |
+| Macquarie Asset Management | 2026-11-29 | already in registry (Macquarie Group) |
+| Schroders Capital | 2026-11-29 | already in registry (Schroders) |
+| Crédit Agricole CIB | 2026-11-29 | already in registry (entry Crédit Agricole CIB) |
+| Deutsche Börse | 2026-11-29 | already in registry (entry Eurex / Deutsche Börse) |
+| Baltic Exchange | 2026-11-29 | manual (Cloudflare challenge page) |
+| AJ Bell | 2026-11-29 | live (smartrecruiters AJBell1, 29 roles, 4 in scope) |
+| Freetrade | 2026-11-29 | live (Ashby, 6 roles, 0 in scope) |
+| Bayerische Landesbank | 2026-11-29 | manual (careers paths 404, no ATS link) |
+| NIBC | 2026-11-29 | manual (Workday found (nibcatwork / wd3 / External), API 429) |
+| Wood Mackenzie | 2026-11-29 | manual (Workday found (woodmac / wd3 / woodmaccareers), API 429) |
+| Fastmarkets | 2026-11-29 | live (SmartRecruiters, 31 roles, 1 in scope) |
+| Energy Aspects | 2026-11-29 | manual (403 to non-browser clients) |
+| Rystad Energy | 2026-11-29 | live (Workable, 7 roles, 0 in scope) |
+| Orlen | 2026-11-29 | manual (static careers pages, no ATS or feed) |
+| MOL Group | 2026-11-29 | manual (careers host resets the connection) |
+| Stolt-Nielsen | 2026-11-29 | manual (Cloudflare 403) |
+| Navig8 | 2026-11-29 | live (Workable, 3 roles, 0 in scope) |
+| Coface | 2026-11-29 | live (SmartRecruiters, 225 roles, 40 in scope) |
