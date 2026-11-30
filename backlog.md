@@ -22,19 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Clairfield International | advisory | 2 |  |
-| Carnegie Investment Bank | boutique | 2 |  |
-| Cambridge Corporate Finance | boutique | 2 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Mubadala Capital | asset_manager | 2 |  |
-| Verdane | asset_manager | 2 |  |
-| Alvarium | asset_manager | 2 |  |
-| Abénex | asset_manager | 2 |  |
-| Palamon Capital Partners | asset_manager | 2 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -47,29 +39,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Union Bancaire Privée | bank | 2 |  |
-| Bank J. Safra Sarasin | bank | 2 |  |
-| Syz Group | bank | 2 |  |
-| Reyl & Cie | bank | 2 |  |
-| Cornèr Banca | bank | 2 |  |
-| Banque Heritage | bank | 2 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Aurora Energy Research | commodities | 2 |  |
-| MKS PAMP | commodities | 2 |  |
-| Metalor | commodities | 2 |  |
-| Antofagasta | commodities | 2 |  |
-| Poten & Partners | commodities | 2 |  |
-| Eramet | commodities | 2 |  |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Atradius | corporate | 2 |  |
 | Allianz Trade | corporate | 2 |  |
 | QBE | corporate | 2 |  |
 | Markel | corporate | 2 |  |
@@ -738,3 +717,24 @@ registry" means it was there before.
 | Stolt-Nielsen | 2026-11-29 | manual (Cloudflare 403) |
 | Navig8 | 2026-11-29 | live (Workable, 3 roles, 0 in scope) |
 | Coface | 2026-11-29 | live (SmartRecruiters, 225 roles, 40 in scope) |
+| Clairfield International | 2026-11-30 | manual (join.com JavaScript app, no feed) |
+| Carnegie Investment Bank | 2026-11-30 | manual (SuccessFactors portal, sitemap empty today; switch to sitemap when it lists jobs) |
+| Cambridge Corporate Finance | 2026-11-30 | manual (site unreachable, 502) |
+| Mubadala Capital | 2026-11-30 | manual (no careers page) |
+| Verdane | 2026-11-30 | manual (403 to non-browser clients) |
+| Alvarium | 2026-11-30 | manual (site fails TLS handshake from plain clients) |
+| Abénex | 2026-11-30 | manual (no careers page) |
+| Palamon Capital Partners | 2026-11-30 | manual (no careers page) |
+| Union Bancaire Privée | 2026-11-30 | live (Oracle HCM REST API, 22 in scope) |
+| Bank J. Safra Sarasin | 2026-11-30 | manual (no careers link, paths answer 404) |
+| Syz Group | 2026-11-30 | already in registry (Bank Syz, manual) |
+| Reyl & Cie | 2026-11-30 | manual (now Intesa Sanpaolo Wealth Management, no careers page) |
+| Cornèr Banca | 2026-11-30 | live (Recruitee sitemap, 12 in scope) |
+| Banque Heritage | 2026-11-30 | manual (self-signed TLS certificate) |
+| Aurora Energy Research | 2026-11-30 | manual (SuccessFactors application page, no public feed) |
+| MKS PAMP | 2026-11-30 | manual (site unreachable, 502) |
+| Metalor | 2026-11-30 | manual (jobs only on jobup.ch, no feed) |
+| Antofagasta | 2026-11-30 | manual (static careers pages, no feed) |
+| Poten & Partners | 2026-11-30 | manual (no careers page) |
+| Eramet | 2026-11-30 | live (SuccessFactors sitemap, Paris pages only; 1 in scope) |
+| Atradius | 2026-11-30 | manual (JavaScript vacancies app, no feed) |

@@ -6640,3 +6640,178 @@
   careers_url: https://www.coface.com/careers
   active: true
   notes: SmartRecruiters board linked from the careers page; ~225 roles worldwide.
+
+# ---- Added 2026-11-30 (evening routine) ---------------------------------------
+# Advisory boutiques, private equity, Swiss private banks, commodities
+
+- name: Clairfield International
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.clairfield.com/join-us/
+  active: true
+  notes: Vacancies are posted on join.com/companies/clairfieldcom (JavaScript app, no feed read without a browser).
+
+- name: Carnegie Investment Bank
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://jobs.carnegie.se/
+  active: true
+  notes: SuccessFactors portal at jobs.carnegie.se (Nordic roles) with an empty sitemap on 2026-11-30, so the sitemap adapter errors; switch to sitemap (sitemap_url https://jobs.carnegie.se/sitemap.xml, job_url_pattern jobs\\.carnegie\\.se/job/) when it lists openings.
+
+- name: Cambridge Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.cambridgecf.com/
+  active: true
+  notes: Site unreachable through the proxy (502), no careers page seen.
+
+- name: Mubadala Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.mubadala.com/en/careers
+  active: true
+  notes: mubadalacapital site has no careers page (404); parent Mubadala careers page shows no ATS link in plain HTML.
+
+- name: Verdane
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://verdane.com/careers/
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: Alvarium
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.alvarium.com/careers
+  active: true
+  notes: Site fails the TLS handshake from plain clients.
+
+- name: Abénex
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.abenex.com/fr
+  active: true
+  notes: No careers page or vacancy list on the site (careers path answers 404).
+
+- name: Palamon Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.palamon.com/
+  active: true
+  notes: No careers page (404), no jobs link on the homepage.
+
+- name: Union Bancaire Privée
+  priority: 2
+  group: bank
+  ats: custom
+  config:
+    kind: oracle
+    host: iaadtu.fa.ocs.oraclecloud.eu
+    site: CX_1
+  careers_url: https://www.ubp.com/en/about-us/careers/experienced-professionals
+  active: true
+  notes: Oracle HCM Cloud recruiting site read through its public REST API (Geneva, Zurich, London, Luxembourg).
+
+- name: Bank J. Safra Sarasin
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.jsafrasarasin.com/en/home.html
+  active: true
+  notes: No careers or jobs link in the plain HTML of the site; careers paths answer 404.
+
+- name: REYL Intesa Sanpaolo Wealth Management
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.intesasanpaolowm.ch/
+  active: true
+  notes: reyl.com now redirects to intesasanpaolowm.ch; no careers page found (404).
+
+- name: Cornèr Banca
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.corner.ch/sitemap.xml
+    job_url_pattern: "jobs\\.corner\\.ch/o/(?!closed)"
+    max_new_pages: 40
+  careers_url: https://jobs.corner.ch/l/de/
+  active: true
+  notes: Recruitee portal (Lugano and Zurich); job pages read from the sitemap.
+
+- name: Banque Heritage
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.banque-heritage.ch/
+  active: true
+  notes: Site has a self-signed TLS certificate, plain clients cannot connect.
+
+- name: Aurora Energy Research
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://auroraer.com/careers/life-at-aurora
+  active: true
+  notes: Careers section lists graduate programmes by city but openings sit behind a SuccessFactors application page without a public feed.
+
+- name: MKS PAMP
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.mks-pamp.com/careers
+  active: true
+  notes: Site unreachable through the proxy (502).
+
+- name: Metalor
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://metalor.com/
+  active: true
+  notes: Vacancies are only advertised through a jobup.ch company page; no careers feed on metalor.com.
+
+- name: Antofagasta
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.antofagasta.co.uk/careers/
+  active: true
+  notes: Static careers pages, no ATS or vacancy listing in the HTML.
+
+- name: Poten & Partners
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.poten.com/
+  active: true
+  notes: No careers page (404) and no vacancy list on the site.
+
+- name: Eramet
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.eramet.com/sitemap.xml
+    job_url_pattern: "jobs\\.eramet\\.com/job/(Paris|Courbevoie|London|Londres|Gen%C3%A8ve|Geneve|Luxembourg)-"
+    max_new_pages: 40
+  careers_url: https://jobs.eramet.com/
+  active: true
+  notes: SuccessFactors portal (~95 jobs, mostly mining and plant sites); slug starts with the city, so only head-office and target-city pages are opened.
+
+- name: Atradius
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://careers.atradius.com/en/vacancies
+  active: true
+  notes: careers.atradius.com vacancies page is a JavaScript app (sitemap lists no jobs); atradius.com answers "unavailable".

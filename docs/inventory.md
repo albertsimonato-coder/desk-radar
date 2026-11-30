@@ -1007,3 +1007,36 @@ Manual (no feed reachable without a browser, or rate-limited):
 | Orlen | Static careers pages, no ATS or feed link. | No listings. |
 | MOL Group | career.molgroup.info resets the connection. | Unreachable. |
 | Stolt-Nielsen | Cloudflare 403. | Bot protection. |
+
+## Added on 2026-11-30 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Clairfield International through Atradius (20 rows). Syz Group was already in the registry as Bank Syz and did not use a slot. Plain HTTP only. "Postings" is the count the run log printed after the scope filter, so it equals the in-scope count. The backlog still holds more than 60 rows, so it was not replenished.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Union Bancaire Privée | oracle (custom) | host `iaadtu.fa.ocs.oraclecloud.eu`, site `CX_1` | 22 | 22 | Oracle HCM site linked from the careers page. |
+| Cornèr Banca | sitemap (Recruitee) | `jobs.corner.ch/o/` pages | 12 | 12 | Lugano and Zurich roles; closed postings skipped by the pattern. |
+| Eramet | sitemap (SuccessFactors) | `jobs.eramet.com/job/` Paris, Courbevoie, London, Geneva, Luxembourg slugs | 1 | 1 | ~95 jobs on the board, mostly mining and plant sites; 3 Paris pages opened. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Clairfield International | Vacancies on join.com/companies/clairfieldcom. | JavaScript app, no feed. |
+| Carnegie Investment Bank | SuccessFactors portal jobs.carnegie.se; sitemap empty today (adapter errors on zero URLs). | Retry when jobs appear. |
+| Cambridge Corporate Finance | Site answers 502 through the proxy. | Unreachable. |
+| Mubadala Capital | mubadalacapital.ae/careers answers 404; Mubadala group page has no ATS link. | No listings. |
+| Verdane | Site answers 403. | Bot protection. |
+| Alvarium | TLS handshake fails. | Unreachable. |
+| Abénex | No careers page. | No listings. |
+| Palamon Capital Partners | No careers page, 9 MB homepage without jobs link. | No listings. |
+| Bank J. Safra Sarasin | No careers link in the HTML, careers paths 404. | No listings. |
+| Reyl & Cie | reyl.com redirects to Intesa Sanpaolo Wealth Management (intesasanpaolowm.ch); no careers page. | No listings. |
+| Banque Heritage | Self-signed TLS certificate. | Unreachable. |
+| Aurora Energy Research | Graduate programmes listed per city; applications on SuccessFactors without a public feed. | No feed. |
+| MKS PAMP | Site answers 502. | Unreachable. |
+| Metalor | Jobs only on a jobup.ch company page. | Out of scope source. |
+| Antofagasta | Static careers pages. | No listings. |
+| Poten & Partners | No careers page. | No listings. |
+| Atradius | careers.atradius.com vacancies page is a JavaScript app; sitemap has no jobs. | JavaScript portal, no feed. |
+
