@@ -6815,3 +6815,187 @@
   careers_url: https://careers.atradius.com/en/vacancies
   active: true
   notes: careers.atradius.com vacancies page is a JavaScript app (sitemap lists no jobs); atradius.com answers "unavailable".
+
+# ---- Added 2026-12-01 (evening routine) ----
+- name: Allianz Trade
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.allianz-trade.com/en_global/careers.html
+  active: true
+  notes: Jobs are on the Allianz group Phenom site careers.allianz.com (already scanned through the Allianz Global Investors entry with the country filter); careers.allianz-trade.com answers 502.
+
+- name: QBE
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.qbe.com/careers
+  active: true
+  notes: qbe.com answers 403 to non-browser clients.
+
+- name: Markel
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: markelcorp
+    wd: wd5
+    site: GlobalCareers
+  careers_url: https://www.markel.com/about-us/careers
+  active: true
+  notes: Workday site linked from the Markel careers page (global board).
+
+- name: Canopius
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-exnr-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+  careers_url: https://jobs.canopius.com
+  active: true
+  notes: Oracle HCM Cloud site behind jobs.canopius.com, read through its REST API.
+
+- name: Chaucer
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.chaucergroup.com/
+  active: true
+  notes: chaucergroup.com/careers answers 404 and has no careers link; jobs.chaucergroup.com fails TLS verification.
+
+- name: PartnerRe
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.partnerre.com/sitemap.xml
+    job_url_pattern: "careers\\.partnerre\\.com/job/(Dublin|London|Zurich|Z%C3%BCrich|Paris|Luxembourg|Milan|Geneva)-"
+    url_location_regex: "/job/([A-Za-z%0-9]+)-"
+    max_new_pages: 40
+  careers_url: https://careers.partnerre.com/
+  active: true
+  notes: SuccessFactors portal; the slug starts with the city, so only target-city pages are opened.
+
+- name: RenaissanceRe
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.renre.com/careers/
+  active: true
+  notes: renre.com answers 403 to non-browser clients.
+
+- name: Chubb
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_2001
+  careers_url: https://www.chubb.com/careers
+  active: true
+  notes: Oracle HCM Cloud site CX_2001 that chubb.com/careers redirects to, read through its REST API (global board).
+
+- name: AXA XL
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://careers.axa.com/
+  active: true
+  notes: AXA group careers site (iCIMS/Jibe, careers.axa.com) is shared with every AXA entity and axaxl.com/careers answers 404; not scanned until a country filter is checked.
+
+- name: Baloise
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://careers.baloise.com/de_DE/careers
+  active: true
+  notes: Avature portal; baloise.com answers 406 to plain HTTP clients and the listing has no location in the HTML.
+
+- name: Poste Italiane
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.posteitaliane.it/en/careers
+  active: true
+  notes: Oracle HCM site on carriere.posteitaliane.it (CX_3001), whose TLS certificate fails verification here.
+
+- name: Nexi
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.nexigroup.com/en/careers/
+  active: true
+  notes: nexigroup.com/en/careers answers 404 and careers.nexigroup.com answers 502.
+
+- name: Odey Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.odey.com/
+  active: true
+  notes: No careers page or vacancies list on odey.com.
+
+- name: Third Point
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.thirdpoint.com/
+  active: true
+  notes: No vacancies list; the site only gives recruiting@thirdpoint.com.
+
+- name: Magnetar Capital
+  priority: 2
+  group: asset_manager
+  ats: greenhouse
+  config:
+    board: magnetar
+  careers_url: https://www.magnetar.com/careers
+  active: true
+  notes: Greenhouse board embedded in magnetar.com/careers (5 roles, all Evanston at the moment).
+
+- name: Anchorage Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.anchoragecap.com/
+  active: true
+  notes: No careers page (anchoragecap.com/careers answers 500). The Lever board `anchorage` belongs to Anchorage Digital, a different employer.
+
+- name: Hudson Bay Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.hudsonbaycapital.com/careers
+  active: true
+  notes: Careers page has no vacancies list, only careers@hudsonbaycapital.com.
+
+- name: Sona Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sonaasset.com/careers
+  active: true
+  notes: sonaasset.com answers 502 through the proxy. The Ashby board `sona` is Sona (workforce software), a different employer.
+
+- name: Quilter
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.quilter.com/about-us/careers/
+  active: true
+  notes: quilter.com and careers.quilter.com answer 403 to non-browser clients. The Ashby board `quilter` is a different company.
+
+- name: Hargreaves Lansdown
+  priority: 2
+  group: asset_manager
+  ats: workday
+  config:
+    tenant: hargreaveslansdown
+    wd: wd3
+    site: HargreavesLansdown
+  careers_url: https://careers.hl.co.uk/
+  active: true
+  notes: Workday site linked from careers.hl.co.uk (mostly Bristol roles).

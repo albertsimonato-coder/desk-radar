@@ -22,11 +22,19 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Greenhill | boutique | 1 |  |
+| Vermilion Partners | boutique | 1 |  |
+| Arcano | boutique | 1 |  |
+| Leonardo & Co | boutique | 1 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Sofina | asset_manager | 1 |  |
+| Napier Park | asset_manager | 1 |  |
+| CDPQ | asset_manager | 1 |  |
+| GIC | asset_manager | 1 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,42 +47,48 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| BGC Partners | bank | 1 |  |
+| Cenkos Securities | bank | 1 |  |
+| Numis | bank | 1 |  |
+| Eurex | exchange | 1 |  |
+| Baader Bank | bank | 1 |  |
+| Virtu Financial | prop_trading | 1 |  |
+| Hong Kong Exchanges and Clearing | exchange | 2 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Engelhart CTP | commodities | 1 |  |
+| Olam | commodities | 1 |  |
+| ECOM Agroindustrial | commodities | 1 |  |
+| Vopak | commodities | 2 |  |
+| Engie | commodities | 2 |  |
+| OMV | commodities | 2 |  |
+| Harbour Energy | commodities | 2 |  |
+| Ineos | commodities | 2 |  |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Allianz Trade | corporate | 2 |  |
-| QBE | corporate | 2 |  |
-| Markel | corporate | 2 |  |
-| Canopius | corporate | 2 |  |
-| Chaucer | corporate | 2 |  |
-| PartnerRe | corporate | 2 |  |
-| RenaissanceRe | corporate | 2 |  |
-| Chubb | corporate | 2 |  |
-| AXA XL | corporate | 2 |  |
-| Baloise | corporate | 2 |  |
-| Poste Italiane | corporate | 2 |  |
-| Nexi | corporate | 2 |  |
+| Fitch Ratings | corporate | 2 |  |
+| Scope Ratings | corporate | 2 |  |
+| European Stability Mechanism | bank | 2 |  |
+| SCOR | corporate | 2 |  |
+| Aviva | corporate | 2 |  |
+| NN Group | corporate | 2 |  |
+| Ageas | corporate | 2 |  |
+| Lancashire | corporate | 2 |  |
+| Aspen Insurance | corporate | 2 |  |
+| Arch Capital | corporate | 2 |  |
+| Convex | corporate | 2 |  |
+| Fidelis | corporate | 2 |  |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Millennium Management | asset_manager | 2 | |
-| Odey Asset Management | asset_manager | 2 | |
-| Third Point | asset_manager | 2 | |
-| Magnetar Capital | asset_manager | 2 | |
-| Anchorage Capital | asset_manager | 2 | |
-| Hudson Bay Capital | asset_manager | 2 | |
-| Sona Asset Management | asset_manager | 2 | |
-| Quilter | asset_manager | 2 | |
-| Hargreaves Lansdown | asset_manager | 2 | |
 | Edmond de Rothschild | asset_manager | 2 | |
 | Bordier | asset_manager | 2 | |
 | Marathon Asset Management | asset_manager | 2 | |
@@ -101,6 +115,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Coutts | asset_manager | 2 |  |
 | Capital Fund Management | asset_manager | 2 |  |
 | AXA Investment Managers | asset_manager | 2 |  |
+| Arrowgrass Capital | asset_manager | 2 |  |
+| Quoniam | asset_manager | 2 |  |
+| GAM Investments | asset_manager | 2 |  |
+| Eurizon | asset_manager | 2 |  |
+| Anima Holding | asset_manager | 2 |  |
 
 ## Tier 8: consulting and other finance
 
@@ -738,3 +757,24 @@ registry" means it was there before.
 | Poten & Partners | 2026-11-30 | manual (no careers page) |
 | Eramet | 2026-11-30 | live (SuccessFactors sitemap, Paris pages only; 1 in scope) |
 | Atradius | 2026-11-30 | manual (JavaScript vacancies app, no feed) |
+| Allianz Trade | 2026-12-01 | manual (jobs sit on the Allianz group Phenom site already scanned via Allianz Global Investors) |
+| QBE | 2026-12-01 | manual (403 to non-browser clients) |
+| Markel | 2026-12-01 | live (Workday markelcorp/GlobalCareers; ~120 roles worldwide) |
+| Canopius | 2026-12-01 | live (Oracle HCM REST API) |
+| Chaucer | 2026-12-01 | manual (no careers page, jobs host fails TLS) |
+| PartnerRe | 2026-12-01 | live (SuccessFactors sitemap, target-city pages only; 7 in scope) |
+| RenaissanceRe | 2026-12-01 | manual (403 to non-browser clients) |
+| Chubb | 2026-12-01 | live (Oracle HCM REST API CX_2001; 26 in scope) |
+| AXA XL | 2026-12-01 | manual (shared AXA group Jibe site, axaxl.com careers 404) |
+| Baloise | 2026-12-01 | manual (Avature portal, baloise.com answers 406) |
+| Poste Italiane | 2026-12-01 | manual (Oracle HCM portal with broken TLS certificate) |
+| Nexi | 2026-12-01 | manual (careers page 404 / portal 502) |
+| Odey | 2026-12-01 | manual (no careers page) |
+| Third Point | 2026-12-01 | manual (no vacancies list, email only) |
+| Magnetar Capital | 2026-12-01 | live (Greenhouse; 2 in scope) |
+| Anchorage Capital | 2026-12-01 | manual (no careers page) |
+| Hudson Bay Capital | 2026-12-01 | manual (no vacancies list, email only) |
+| Sona Asset Management | 2026-12-01 | manual (site answers 502) |
+| Quilter | 2026-12-01 | manual (403 to non-browser clients) |
+| Hargreaves Lansdown | 2026-12-01 | live (Workday HargreavesLansdown; board empty today) |
+| Millennium Management | 2026-12-01 | already in registry (as Millennium, manual: Eightfold) |

@@ -1040,3 +1040,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Poten & Partners | No careers page. | No listings. |
 | Atradius | careers.atradius.com vacancies page is a JavaScript app; sitemap has no jobs. | JavaScript portal, no feed. |
 
+
+## Added on 2026-12-01 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Allianz Trade through Nexi (Tier 6), then Odey through Hargreaves Lansdown (Tier 7). Millennium Management was already in the registry (as Millennium) and did not use a slot. Plain HTTP only. "Postings" is the count the run log printed after the scope filter, so it equals the in-scope count. The backlog fell below 60 rows (51), so 40 new candidates were appended to Tiers 1, 2, 4, 5, 6 and 7.
+
+Workday answered HTTP 429 to the adapter's HTTP client all evening, for existing tenants too (Barclays), although the same endpoints answer 200 to curl. Markel and Hargreaves Lansdown could therefore not be run through the adapter; their configs were checked with direct API calls.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Markel | workday | `markelcorp` / wd5 / `GlobalCareers` | 120 (curl) | not run | Adapter run blocked by the Workday 429 described above; API total 120 worldwide, UK roles in Birmingham, Croydon, Leeds, London. |
+| Canopius | oracle (custom) | host `fa-exnr-saasfaprod1.fa.ocs.oraclecloud.com`, site `CX_1` | 4 | 4 | Oracle HCM site behind jobs.canopius.com. |
+| PartnerRe | sitemap (SuccessFactors) | `careers.partnerre.com/job/` target-city slugs | 7 | 7 | Dublin, London, Zurich, Paris, Luxembourg, Milan and Geneva pages only. |
+| Chubb | oracle (custom) | host `fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com`, site `CX_2001` | 26 | 26 | chubb.com/careers redirects to this Oracle HCM site. |
+| Magnetar Capital | greenhouse | board `magnetar` | 2 | 2 | 5 roles on the board, all Evanston. |
+| Hargreaves Lansdown | workday | `hargreaveslansdown` / wd3 / `HargreavesLansdown` | 0 | 0 | API answers total 0 today although careers.hl.co.uk still links old Workday jobs. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Allianz Trade | Jobs are on the Allianz group Phenom site careers.allianz.com (already covered by the Allianz Global Investors entry); careers.allianz-trade.com answers 502. | Duplicate of an existing source. |
+| QBE | qbe.com answers 403. | Bot protection. |
+| Chaucer | chaucergroup.com/careers 404; jobs.chaucergroup.com fails TLS. | Unreachable. |
+| RenaissanceRe | renre.com answers 403. | Bot protection. |
+| AXA XL | axaxl.com/careers 404; AXA group jobs are on careers.axa.com (iCIMS/Jibe, all AXA entities). | Needs an AXA XL filter in the Jibe adapter. |
+| Baloise | Avature portal careers.baloise.com; baloise.com answers 406. | No location in the listing. |
+| Poste Italiane | Oracle HCM portal carriere.posteitaliane.it (CX_3001) with a failing TLS certificate. | Unreachable. |
+| Nexi | nexigroup.com/en/careers 404; careers.nexigroup.com 502. | Unreachable. |
+| Odey Asset Management | No careers page. | No listings. |
+| Third Point | No vacancies list, recruiting@thirdpoint.com only. | No listings. |
+| Anchorage Capital | No careers page (500). Lever board `anchorage` is Anchorage Digital, not this employer. | No listings. |
+| Hudson Bay Capital | Careers page has an email address only. | No listings. |
+| Sona Asset Management | Site answers 502. Ashby board `sona` is a different company. | Unreachable. |
+| Quilter | quilter.com answers 403. Ashby board `quilter` is a different company. | Bot protection. |
