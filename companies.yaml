@@ -6999,3 +6999,197 @@
   careers_url: https://careers.hl.co.uk/
   active: true
   notes: Workday site linked from careers.hl.co.uk (mostly Bristol roles).
+
+- name: Vermilion Partners
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.vermilionpartners.com/
+  active: true
+  notes: Site is a 114-byte JavaScript redirect to a parked "/lander" page; no careers page or ATS link.
+
+- name: Arcano
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.arcano.com/en/careers
+  active: true
+  notes: arcano.com resets the connection for plain HTTP clients (Connection reset by peer); no feed reachable.
+
+- name: Leonardo & Co
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.houlihanlokey.com/careers
+  active: true
+  notes: Leonardo & Co (Italian M&A boutique) was absorbed by Houlihan Lokey and has no careers site of its own; hires on the Houlihan Lokey portal (entry Houlihan Lokey). leonardo.com is the unrelated defence group.
+
+- name: Sofina
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sofinagroup.com/en/careers
+  active: true
+  notes: Careers page is editorial (no vacancy list, no ATS link); applications by email.
+
+- name: Napier Park
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.napierpark.com/careers
+  active: true
+  notes: napierpark.com answers 502 through the proxy; Greenhouse, Lever, Ashby and SmartRecruiters slugs checked, none exist.
+
+- name: CDPQ
+  priority: 1
+  group: asset_manager
+  ats: workday
+  config:
+    tenant: cdpq
+    wd: wd10
+    site: CDPQ
+  careers_url: https://www.lacaisse.com/en/careers
+  active: true
+  notes: Workday site linked from lacaisse.com (cdpq.wd10); 26 roles worldwide, mostly Montreal (no country facet exists). A second site CDPQ-recrutement-universitaire holds campus roles.
+
+- name: GIC
+  priority: 1
+  group: asset_manager
+  ats: sitemap
+  config:
+    rss_url: https://careers.gic.com.sg/sitemap.xml
+    job_url_pattern: "careers\\.gic\\.com\\.sg/job/"
+  careers_url: https://careers.gic.com.sg/
+  active: true
+  notes: SuccessFactors portal; careers.gic.com.sg/sitemap.xml is an RSS feed with title, link and location per opening (London and Zurich offices, 2027 summer programmes).
+
+- name: Baader Bank
+  priority: 1
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls: [https://www.baaderbank.de/karriere]
+    job_url_pattern: "baaderbank\\.de/career/"
+  careers_url: https://www.baaderbank.de/karriere
+  active: true
+  notes: Own CMS; vacancies are server-rendered links /career/<slug> on the karriere page (Unterschleissheim and Frankfurt, a few roles).
+
+- name: Hong Kong Exchanges and Clearing
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.hkexgroup.com/About-HKEX/Careers-at-HKEX?sc_lang=en
+  active: true
+  notes: Careers section is editorial; vacancies sit on a separate portal that answers 502 through the proxy. HKEX is Hong Kong based (London office only).
+
+- name: ECOM Agroindustrial
+  priority: 1
+  group: commodities
+  ats: sitemap
+  config:
+    rss_url: https://ecomtradinggroup.teamtailor.com/jobs.rss
+    job_url_pattern: "ecomgroup\\.com/jobs/"
+  careers_url: https://ecomgroup.com/careers
+  active: true
+  notes: Teamtailor career site (ecomtradinggroup); jobs.rss lists every opening in one request (Geneva, London and origin offices).
+
+- name: Vopak
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    rss_url: https://www.careersatvopak.com/jobs.rss
+    job_url_pattern: "careersatvopak\\.com/jobs/"
+  careers_url: https://www.careersatvopak.com/
+  active: true
+  notes: Teamtailor career site; jobs.rss lists every opening worldwide (mostly operations, Rotterdam and Asia).
+
+- name: Harbour Energy
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.harbourenergy.com/sitemap.xml
+    job_url_pattern: "careers\\.harbourenergy\\.com/job/(London|Aberdeen|Dublin|Paris|Geneva|Zurich|Milan|Luxembourg)-"
+    url_location_regex: "/job/([A-Za-z%0-9]+)-"
+    max_new_pages: 40
+  careers_url: https://careers.harbourenergy.com/
+  active: true
+  notes: SuccessFactors portal; slugs start with the city, so only UK/target-city pages are opened.
+
+- name: Ineos
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.ineos.com/sitemap.xml
+    job_url_pattern: "careers\\.ineos\\.com/jobs/[^/]*[0-9]+/details"
+    max_new_pages: 60
+  careers_url: https://careers.ineos.com/
+  active: true
+  notes: Own careers site (careers.ineos.com), job pages listed in its sitemap; mostly plant and engineering roles, scope filter drops them.
+
+- name: European Stability Mechanism
+  priority: 2
+  group: bank
+  ats: custom
+  config:
+    kind: oracle
+    host: ebuz.fa.em2.oraclecloud.com
+    site: CX
+  careers_url: https://www.esm.europa.eu/careers/vacancies
+  active: true
+  notes: Oracle HCM site behind vacancies.esm.europa.eu, read through its REST API (Luxembourg roles).
+
+- name: SCOR
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-errt-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_2001
+  careers_url: https://www.scor.com/en/careers
+  active: true
+  notes: Oracle HCM Cloud site CX_2001 linked from scor.com/en/careers, read through its REST API (global board, ~170 roles).
+
+- name: Aviva
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.aviva.com/careers/
+  active: true
+  notes: careers.aviva.co.uk answers 403 to non-browser clients; no ATS link on aviva.com.
+
+- name: NN Group
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.nn-careers.com/en/vacancies
+  active: true
+  notes: nn-careers.com vacancies are a JavaScript search (adobeDataLayer shell), sitemap has no job pages; no feed found.
+
+- name: Ageas
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.ageas.com/careers
+  active: true
+  notes: ageas.com answers 403 to non-browser clients.
+
+- name: Lancashire
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.lancashiregroup.com/en/careers.html
+  active: true
+  notes: Careers page is a 1.8 kB JavaScript shell with no vacancy list or ATS link.
+
+- name: Aspen Insurance
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.aspen.co/
+  active: true
+  notes: aspen.co now redirects to sompo.com (Sompo acquired Aspen) and answers 403; careers.aspen.co answers 502; no feed reachable.

@@ -1074,3 +1074,36 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Hudson Bay Capital | Careers page has an email address only. | No listings. |
 | Sona Asset Management | Site answers 502. Ashby board `sona` is a different company. | Unreachable. |
 | Quilter | quilter.com answers 403. Ashby board `quilter` is a different company. | Bot protection. |
+
+
+## Added on 2026-12-02 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Greenhill through Lancashire (Tiers 1, 2, 4, 5, 6), plus Aspen Insurance to fill the 20 slots. Twelve rows were already in the registry and did not use a slot: Greenhill (Mizuho EMEA), Cenkos Securities (merged into Cavendish), Numis (Deutsche Bank), BGC Partners (BGC Group), Eurex, Virtu Financial, Engelhart CTP, Olam (Olam Agri), Engie (ENGIE GEMS), OMV (OMV Trading), Fitch Ratings and Scope Ratings. Plain HTTP only. "Postings" is the raw count where the source reports one; "In scope" is the count the run log printed after the scope filter. The backlog had fallen to 57 rows, so 40 new candidates were appended to Tiers 1, 2, 4, 5, 6 and 7.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| CDPQ | workday | `cdpq` / wd10 / `CDPQ` | 26 | 0 | Linked from lacaisse.com; no country facet exists, Montreal roles dropped by scope. A campus site `CDPQ-recrutement-universitaire` also exists. |
+| GIC | sitemap (RSS) | careers.gic.com.sg/sitemap.xml (an RSS feed) | feed | 4 | SuccessFactors; title, link and location straight from the feed. |
+| Baader Bank | sitemap (index page) | www.baaderbank.de/karriere, links `/career/<slug>` | 5 | 3 | Own CMS, server-rendered links. |
+| ECOM Agroindustrial | sitemap (RSS) | ecomtradinggroup.teamtailor.com/jobs.rss | feed | 33 | Teamtailor; job links point at careerseurope.ecomgroup.com. |
+| Vopak | sitemap (RSS) | www.careersatvopak.com/jobs.rss | feed | 15 | Teamtailor, worldwide board. |
+| Harbour Energy | sitemap (SuccessFactors) | careers.harbourenergy.com/sitemap.xml, city slugs | n/a | 2 | UK and target-city pages only. |
+| Ineos | sitemap | careers.ineos.com/sitemap.xml | ~130 | 4 | Own careers site, mostly plant roles; 126 job pages still to open over the next runs. |
+| European Stability Mechanism | oracle (custom) | host `ebuz.fa.em2.oraclecloud.com`, site `CX` | 4 | 2 | Oracle HCM behind vacancies.esm.europa.eu. |
+| SCOR | oracle (custom) | host `fa-errt-saasfaprod1.fa.ocs.oraclecloud.com`, site `CX_2001` | 174 | 19 | Linked from scor.com/en/careers. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Vermilion Partners | Homepage is a JavaScript redirect to a parked "/lander" page. | No careers page. |
+| Arcano | arcano.com resets the connection for plain clients. | Unreachable. |
+| Leonardo & Co | Absorbed by Houlihan Lokey; leonardo.com is the unrelated defence group. | No careers site of its own. |
+| Sofina | Editorial careers page, no vacancy list or ATS link. | No listings. |
+| Napier Park | Site answers 502; no board on Greenhouse, Lever, Ashby or SmartRecruiters. | Unreachable. |
+| Hong Kong Exchanges and Clearing | Editorial careers section; vacancy portal answers 502. | Unreachable. |
+| Aviva | careers.aviva.co.uk answers 403. | Bot protection. |
+| NN Group | nn-careers.com vacancies are a JavaScript search, sitemap has no job pages. | JavaScript portal, no feed. |
+| Ageas | ageas.com answers 403. | Bot protection. |
+| Lancashire | Careers page is a 1.8 kB JavaScript shell. | No listings. |
+| Aspen Insurance | aspen.co redirects to Sompo and answers 403; careers.aspen.co answers 502. | Bot protection / unreachable. |

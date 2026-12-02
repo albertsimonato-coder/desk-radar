@@ -22,19 +22,22 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Greenhill | boutique | 1 |  |
-| Vermilion Partners | boutique | 1 |  |
-| Arcano | boutique | 1 |  |
-| Leonardo & Co | boutique | 1 |  |
+| Altium Capital | boutique | 1 |  |
+| Quayle Munro | boutique | 1 |  |
+| IMAP | boutique | 1 |  |
+| Hanover Partners | boutique | 1 |  |
+| Ricerca Finanziaria | boutique | 1 |  |
+| Sodali & Co | advisory | 1 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sofina | asset_manager | 1 |  |
-| Napier Park | asset_manager | 1 |  |
-| CDPQ | asset_manager | 1 |  |
-| GIC | asset_manager | 1 |  |
+| Keensight Capital | asset_manager | 1 |  |
+| Chenavari Investment Managers | asset_manager | 1 |  |
+| M&G Investments | asset_manager | 1 |  |
+| MetLife Investment Management | asset_manager | 1 |  |
+| AllianceBernstein | asset_manager | 1 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -47,43 +50,36 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| BGC Partners | bank | 1 |  |
-| Cenkos Securities | bank | 1 |  |
-| Numis | bank | 1 |  |
-| Eurex | exchange | 1 |  |
-| Baader Bank | bank | 1 |  |
-| Virtu Financial | prop_trading | 1 |  |
-| Hong Kong Exchanges and Clearing | exchange | 2 |  |
+| Allfunds | exchange | 1 |  |
+| Oanda | bank | 2 |  |
+| Admiral Markets | bank | 2 |  |
+| ADM Investor Services | bank | 2 |  |
+| Mako Group | prop_trading | 1 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Engelhart CTP | commodities | 1 |  |
-| Olam | commodities | 1 |  |
-| ECOM Agroindustrial | commodities | 1 |  |
-| Vopak | commodities | 2 |  |
-| Engie | commodities | 2 |  |
-| OMV | commodities | 2 |  |
-| Harbour Energy | commodities | 2 |  |
-| Ineos | commodities | 2 |  |
+| Gibson Shipbrokers | commodities | 2 |  |
+| CMB.TECH | commodities | 2 |  |
+| Enel Trade | commodities | 2 |  |
+| Tamoil | commodities | 2 |  |
+| Oiltanking | commodities | 2 |  |
+| Marubeni | commodities | 2 |  |
+| Itochu | commodities | 2 |  |
+| Toyota Tsusho | commodities | 2 |  |
+| Touton | commodities | 2 |  |
+| Barry Callebaut | commodities | 2 |  |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Fitch Ratings | corporate | 2 |  |
-| Scope Ratings | corporate | 2 |  |
-| European Stability Mechanism | bank | 2 |  |
-| SCOR | corporate | 2 |  |
-| Aviva | corporate | 2 |  |
-| NN Group | corporate | 2 |  |
-| Ageas | corporate | 2 |  |
-| Lancashire | corporate | 2 |  |
-| Aspen Insurance | corporate | 2 |  |
 | Arch Capital | corporate | 2 |  |
 | Convex | corporate | 2 |  |
 | Fidelis | corporate | 2 |  |
+| FTSE Russell | corporate | 2 |  |
+| CreditSights | corporate | 2 |  |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
@@ -120,6 +116,18 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | GAM Investments | asset_manager | 2 |  |
 | Eurizon | asset_manager | 2 |  |
 | Anima Holding | asset_manager | 2 |  |
+| Ashmore Group | asset_manager | 2 |  |
+| Premier Miton | asset_manager | 2 |  |
+| Nomura Asset Management | asset_manager | 2 |  |
+| UBS Asset Management | asset_manager | 2 |  |
+| DNCA Finance | asset_manager | 2 |  |
+| La Française | asset_manager | 2 |  |
+| Moneta Asset Management | asset_manager | 2 |  |
+| Fideuram Asset Management | asset_manager | 2 |  |
+| Stenham | asset_manager | 2 |  |
+| Rahn+Bodmer | asset_manager | 2 |  |
+| Winton Group | asset_manager | 2 |  |
+| Gonet | asset_manager | 2 |  |
 
 ## Tier 8: consulting and other finance
 
@@ -778,3 +786,35 @@ registry" means it was there before.
 | Quilter | 2026-12-01 | manual (403 to non-browser clients) |
 | Hargreaves Lansdown | 2026-12-01 | live (Workday HargreavesLansdown; board empty today) |
 | Millennium Management | 2026-12-01 | already in registry (as Millennium, manual: Eightfold) |
+| Greenhill | 2026-12-02 | already in registry (greenhill.com redirects to Mizuho; entry Mizuho EMEA) |
+| Vermilion Partners | 2026-12-02 | manual (parked JavaScript redirect page, no careers page) |
+| Arcano | 2026-12-02 | manual (site resets plain HTTP clients) |
+| Leonardo & Co | 2026-12-02 | manual (absorbed by Houlihan Lokey, no careers site of its own) |
+| Sofina | 2026-12-02 | manual (editorial careers page, no vacancy list) |
+| Napier Park | 2026-12-02 | manual (site 502 through the proxy) |
+| CDPQ | 2026-12-02 | live (Workday cdpq wd10, 26 roles, 0 in scope) |
+| GIC | 2026-12-02 | live (SuccessFactors RSS feed, 4 in scope) |
+| BGC Partners | 2026-12-02 | already in registry (entry BGC Group) |
+| Cenkos Securities | 2026-12-02 | already in registry (merged into Cavendish; entry Cavendish) |
+| Numis | 2026-12-02 | already in registry (hires on the Deutsche Bank portal, entry Deutsche Numis / Deutsche Bank) |
+| Eurex | 2026-12-02 | already in registry (entry Eurex / Deutsche Börse) |
+| Baader Bank | 2026-12-02 | live (server-rendered career links, 3 in scope) |
+| Virtu Financial | 2026-12-02 | already in registry |
+| Hong Kong Exchanges and Clearing | 2026-12-02 | manual (editorial careers section, vacancy portal 502) |
+| Engelhart CTP | 2026-12-02 | already in registry (entry Engelhart Commodities Trading Partners) |
+| Olam | 2026-12-02 | already in registry (entry Olam Agri) |
+| ECOM Agroindustrial | 2026-12-02 | live (Teamtailor RSS, 33 in scope) |
+| Vopak | 2026-12-02 | live (Teamtailor RSS, 15 in scope) |
+| Engie | 2026-12-02 | already in registry (entry ENGIE Global Energy Management & Sales) |
+| OMV | 2026-12-02 | already in registry (entry OMV Trading) |
+| Harbour Energy | 2026-12-02 | live (SuccessFactors sitemap, target-city pages, 2 in scope) |
+| Ineos | 2026-12-02 | live (own sitemap, 4 in scope) |
+| Fitch Ratings | 2026-12-02 | already in registry |
+| Scope Ratings | 2026-12-02 | already in registry |
+| European Stability Mechanism | 2026-12-02 | live (Oracle HCM REST API, 2 in scope) |
+| SCOR | 2026-12-02 | live (Oracle HCM REST API, 174 roles, 19 in scope) |
+| Aviva | 2026-12-02 | manual (careers site 403 to plain clients) |
+| NN Group | 2026-12-02 | manual (JavaScript vacancy search, no feed) |
+| Ageas | 2026-12-02 | manual (403 to non-browser clients) |
+| Lancashire | 2026-12-02 | manual (JavaScript shell careers page, no vacancy list) |
+| Aspen Insurance | 2026-12-02 | manual (acquired by Sompo; site 403 / 502) |
