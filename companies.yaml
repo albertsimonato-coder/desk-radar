@@ -7193,3 +7193,168 @@
   careers_url: https://www.aspen.co/
   active: true
   notes: aspen.co now redirects to sompo.com (Sompo acquired Aspen) and answers 403; careers.aspen.co answers 502; no feed reachable.
+
+# ---- Added 2026-12-03 (evening routine) ---------------------------------------
+- name: Altium Capital
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.altiumcapital.com/
+  active: true
+  notes: altiumcapital.com resets the connection for plain HTTP clients; no ATS board found on Greenhouse, Lever, Ashby, SmartRecruiters or Workable.
+
+- name: Quayle Munro
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.quaylemunro.com/
+  active: true
+  notes: Acquired by Houlihan Lokey; quaylemunro.com redirects to hl.com and has no careers page of its own (see the Houlihan Lokey entry).
+
+- name: IMAP
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.imap.com/en
+  active: true
+  notes: Nav links a Careers at IMAP page that answers 404; no vacancy list or ATS link found.
+
+- name: Hanover Partners
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://hanoverpartners.com/
+  active: true
+  notes: WordPress site with no careers or jobs page and no ATS link; nothing to read.
+
+- name: Ricerca Finanziaria
+  priority: 1
+  group: boutique
+  ats: manual
+  careers_url: https://www.ricercafinanziaria.it/
+  active: true
+  notes: ricercafinanziaria.it resets the connection for plain HTTP clients; no careers page reachable.
+
+- name: Sodali & Co
+  priority: 1
+  group: advisory
+  ats: manual
+  careers_url: https://sodali.com/careers
+  active: true
+  notes: Careers page lists roles only as LinkedIn job links; no ATS feed.
+
+- name: Keensight Capital
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://keensight.com/
+  active: true
+  notes: Site has no careers page (/careers answers 404) and no ATS link.
+
+- name: Chenavari Investment Managers
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.chenavari.com/careers/
+  active: true
+  notes: WordPress careers page is a hiring-process text plus a spontaneous application form; no vacancy list.
+
+- name: MetLife Investment Management
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://investment-management.metlife.com/careers
+  active: true
+  notes: metlife.com and investment-management.metlife.com answer 403 or 502 to plain HTTP clients.
+
+- name: AllianceBernstein
+  priority: 1
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.alliancebernstein.com/corporate/en/careers.html
+  active: true
+  notes: Workday (tenant abglobal, wd1, site alliancebernsteincareers) linked from the careers page, but the CXS API answers 429 behind a Cloudflare challenge to plain clients; retry later.
+
+- name: Allfunds
+  priority: 1
+  group: exchange
+  ats: manual
+  careers_url: https://allfunds.com/en/careers
+  active: true
+  notes: Workday (tenant allfunds, wd103, site Allfunds_External_Career_Site, found in the careers script bundle) but the CXS API answers 429 behind a Cloudflare challenge to plain clients; retry later.
+
+- name: Oanda
+  priority: 2
+  group: bank
+  ats: workday
+  config:
+    tenant: oanda
+    wd: wd10
+    site: External
+  careers_url: https://www.oanda.com/group/join-oanda/
+  active: true
+  notes: Workday linked from the careers page (~30 roles, mostly Warsaw, Krakow, Singapore and North America).
+
+- name: Admiral Markets
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://admiralmarkets.com/about-us/careers
+  active: true
+  notes: admiralmarkets.com answers 403 to plain HTTP clients.
+
+- name: ADM Investor Services
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.admis.co.uk/
+  active: true
+  notes: admis.co.uk homepage has no careers link and /careers does not connect; no ATS board found.
+
+- name: Gibson Shipbrokers
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.gibsonshipbrokers.com/
+  active: true
+  notes: gibsonshipbrokers.com does not answer plain HTTP clients (connection error); no ATS board found.
+
+- name: CMB.TECH
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://cmb.tech/vacancies
+  active: true
+  notes: Own CMS vacancy page (about 3 roles, Recruitee behind it, cmbtech.recruitee.com) but cmb.tech answers 520 to the adapter's User-Agent; only a few shipping and technical roles anyway.
+
+- name: Tamoil
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.tamoil.com/
+  active: true
+  notes: tamoil.com has no careers page (/en/careers answers 404) and no ATS link.
+
+- name: Oiltanking
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.oiltanking.com/
+  active: true
+  notes: oiltanking.com is a one-page site with no careers section or vacancy list.
+
+- name: Marubeni
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.marubeni.com/en/recruit/
+  active: true
+  notes: marubeni.com/en/recruit answers 403 to plain HTTP clients.
+
+- name: Itochu
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://career.itochu.co.jp/group/
+  active: true
+  notes: Japanese new-graduate recruiting pages only; no vacancy list or feed for the EMEA offices.

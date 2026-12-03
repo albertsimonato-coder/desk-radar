@@ -22,22 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Altium Capital | boutique | 1 |  |
-| Quayle Munro | boutique | 1 |  |
-| IMAP | boutique | 1 |  |
-| Hanover Partners | boutique | 1 |  |
-| Ricerca Finanziaria | boutique | 1 |  |
-| Sodali & Co | advisory | 1 |  |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Keensight Capital | asset_manager | 1 |  |
-| Chenavari Investment Managers | asset_manager | 1 |  |
-| M&G Investments | asset_manager | 1 |  |
-| MetLife Investment Management | asset_manager | 1 |  |
-| AllianceBernstein | asset_manager | 1 |  |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -50,23 +39,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Allfunds | exchange | 1 |  |
-| Oanda | bank | 2 |  |
-| Admiral Markets | bank | 2 |  |
-| ADM Investor Services | bank | 2 |  |
-| Mako Group | prop_trading | 1 |  |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Gibson Shipbrokers | commodities | 2 |  |
-| CMB.TECH | commodities | 2 |  |
-| Enel Trade | commodities | 2 |  |
-| Tamoil | commodities | 2 |  |
-| Oiltanking | commodities | 2 |  |
-| Marubeni | commodities | 2 |  |
-| Itochu | commodities | 2 |  |
 | Toyota Tsusho | commodities | 2 |  |
 | Touton | commodities | 2 |  |
 | Barry Callebaut | commodities | 2 |  |
@@ -818,3 +795,26 @@ registry" means it was there before.
 | Ageas | 2026-12-02 | manual (403 to non-browser clients) |
 | Lancashire | 2026-12-02 | manual (JavaScript shell careers page, no vacancy list) |
 | Aspen Insurance | 2026-12-02 | manual (acquired by Sompo; site 403 / 502) |
+| Altium Capital | 2026-12-03 | manual (site resets plain HTTP connections) |
+| Quayle Munro | 2026-12-03 | manual (absorbed by Houlihan Lokey, no careers page) |
+| IMAP | 2026-12-03 | manual (careers page 404, no vacancy list) |
+| Hanover Partners | 2026-12-03 | manual (no careers page) |
+| Ricerca Finanziaria | 2026-12-03 | manual (site resets plain HTTP connections) |
+| Sodali & Co | 2026-12-03 | manual (roles only as LinkedIn links) |
+| Keensight Capital | 2026-12-03 | manual (no careers page) |
+| Chenavari Investment Managers | 2026-12-03 | manual (application form only, no vacancy list) |
+| M&G Investments | 2026-12-03 | already in registry (as M&G) |
+| MetLife Investment Management | 2026-12-03 | manual (403 / 502 to plain clients) |
+| AllianceBernstein | 2026-12-03 | manual (Workday behind a Cloudflare 429 challenge; retry later) |
+| Allfunds | 2026-12-03 | manual (Workday behind a Cloudflare 429 challenge; retry later) |
+| Oanda | 2026-12-03 | live (Workday, 32 roles, 5 in scope) |
+| Admiral Markets | 2026-12-03 | manual (403 to plain clients) |
+| ADM Investor Services | 2026-12-03 | manual (no careers page reachable) |
+| Mako Group | 2026-12-03 | already in registry (as Mako) |
+| Gibson Shipbrokers | 2026-12-03 | manual (site does not answer plain clients) |
+| CMB.TECH | 2026-12-03 | manual (server-rendered vacancies but 520 to the adapter's User-Agent; Recruitee has ~3 roles) |
+| Enel Trade | 2026-12-03 | already in registry (as ENEL) |
+| Tamoil | 2026-12-03 | manual (no careers page) |
+| Oiltanking | 2026-12-03 | manual (one-page site, no careers section) |
+| Marubeni | 2026-12-03 | manual (403 to plain clients) |
+| Itochu | 2026-12-03 | manual (Japanese new-graduate pages only, no vacancy feed) |

@@ -1107,3 +1107,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Ageas | ageas.com answers 403. | Bot protection. |
 | Lancashire | Careers page is a 1.8 kB JavaScript shell. | No listings. |
 | Aspen Insurance | aspen.co redirects to Sompo and answers 403; careers.aspen.co answers 502. | Bot protection / unreachable. |
+
+## Added on 2026-12-03 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Altium Capital through Itochu (Tiers 1, 2, 4, 5). Three rows were already in the registry and did not use a slot: M&G Investments (M&G), Mako Group (Mako) and Enel Trade (ENEL, Enel group). Plain HTTP only. "Postings" is the raw count the source reported; "In scope" is the count the run log printed after the scope filter. The backlog still holds 76 rows, so no new candidates were appended. Cloudflare answered 429 or 520 to the Workday and CMS endpoints below; those are recorded as manual and worth a retry on a later evening.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Oanda | workday | `oanda` / wd10 / `External` | 32 | 5 | Linked from oanda.com/group/join-oanda; roles mostly Warsaw, Krakow, Singapore and North America. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Altium Capital | altiumcapital.com resets the connection for plain clients; no ATS board found. | Unreachable. |
+| Quayle Munro | Redirects to hl.com (Houlihan Lokey). | No careers site of its own. |
+| IMAP | Nav links a Careers at IMAP page that answers 404. | No listings. |
+| Hanover Partners | WordPress site with no careers page. | No careers page. |
+| Ricerca Finanziaria | Site resets the connection for plain clients. | Unreachable. |
+| Sodali & Co | Careers page lists roles only as LinkedIn links. | No feed. |
+| Keensight Capital | No careers page (404). | No careers page. |
+| Chenavari Investment Managers | Careers page is process text plus a spontaneous application form. | No listings. |
+| MetLife Investment Management | metlife.com 403, investment-management.metlife.com 502. | Bot protection / unreachable. |
+| AllianceBernstein | Workday `abglobal` / wd1 / `alliancebernsteincareers` found on the careers page; CXS API answers 429 behind a Cloudflare challenge. | Bot protection; retry later. |
+| Allfunds | Workday `allfunds` / wd103 / `Allfunds_External_Career_Site` found in the careers script bundle; CXS API answers 429 behind a Cloudflare challenge. | Bot protection; retry later. |
+| Admiral Markets | admiralmarkets.com answers 403. | Bot protection. |
+| ADM Investor Services | Homepage has no careers link; /careers does not connect. | No careers page. |
+| Gibson Shipbrokers | Site does not answer plain clients. | Unreachable. |
+| CMB.TECH | cmb.tech/vacancies is server-rendered (about 3 roles, Recruitee `cmbtech` behind it) but answers 520 to the adapter's User-Agent. | Bot protection; few roles anyway. |
+| Tamoil | No careers page (404). | No careers page. |
+| Oiltanking | One-page site, no careers section. | No listings. |
+| Marubeni | /en/recruit answers 403. | Bot protection. |
+| Itochu | Japanese new-graduate recruiting pages only. | No EMEA vacancy feed. |
