@@ -7358,3 +7358,182 @@
   careers_url: https://career.itochu.co.jp/group/
   active: true
   notes: Japanese new-graduate recruiting pages only; no vacancy list or feed for the EMEA offices.
+
+# ---- Added 2026-12-04 (evening routine) ---------------------------------------
+- name: Toyota Tsusho
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.toyota-tsusho.com/english/
+  active: true
+  notes: No careers or vacancy page on the English site (/english/careers and /english/recruit answer 404); no ATS link found.
+
+- name: Touton
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://touton.com/careers
+  active: true
+  notes: Careers page is a text block with an application button; no vacancy list or ATS link.
+
+- name: Barry Callebaut
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.barry-callebaut.com/en/careers
+  active: true
+  notes: barry-callebaut.com answers 403 to plain clients; no feed reachable.
+
+- name: Arch Capital
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.archgroup.com/careers
+  active: true
+  notes: Workday site archgroup.wd1.myworkdayjobs.com/careers found on the careers page, but the CXS API answers 429 (Cloudflare challenge) to plain clients; retry later.
+
+- name: Convex
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://convexin.com/life-at-convex/careers/
+  active: true
+  notes: Pinpoint board (convexin.pinpointhq.com, /postings.json answers) but no Pinpoint adapter and no second employer on it; keep manual until one exists.
+
+- name: Pelagos Insurance Capital (Fidelis)
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.pelagosinsurancecapital.com/careers-culture/
+    job_url_pattern: "pelagosinsurancecapital\\.com/careers/[a-z0-9-]+/?$"
+  careers_url: https://www.pelagosinsurancecapital.com/careers-culture/
+  active: true
+  notes: Fidelis Insurance Group rebranded to Pelagos; WordPress site, vacancies linked from the careers page, job pages carry JSON-LD.
+
+- name: CreditSights
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.creditsights.com/
+  active: true
+  notes: creditsights.com has no careers page (404); hiring runs through Fitch Group.
+
+- name: Edmond de Rothschild
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.edmond-de-rothschild.com/en/careers
+  active: true
+  notes: Careers page links to a JobTeaser company page (JavaScript, no feed).
+
+- name: Bordier
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bordier.com/
+  active: true
+  notes: No careers link on the homepage or /en/careers (404).
+
+- name: Marathon Asset Management
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.marathonfund.com/careers
+    index_item_regex: '<div class="job">\s*<div>(?P<department>[^:<]+?)\s*:\s*(?P<location>[^<]+?)</div>\s*<a href="(?P<url>https://careers-marathonfund\.icims\.com/jobs/\d+/[^"]+)"[^>]*>(?P<title>[^<]+)</a>'
+    fetch_pages: false
+    job_url_pattern: "careers-marathonfund\\.icims\\.com/jobs/\\d+/"
+  careers_url: https://www.marathonfund.com/careers
+  active: true
+  notes: iCIMS portal behind a server-rendered listing on marathonfund.com/careers (department, location and title read from the listing; job pages are not readable without the iframe). Mostly New York, some London.
+
+- name: Royal London Asset Management
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.royallondon.com/sitemap.xml
+    job_url_pattern: "jobs\\.royallondon\\.com/job/"
+    max_new_pages: 40
+  careers_url: https://jobs.royallondon.com/
+  active: true
+  notes: SuccessFactors portal of the whole Royal London Group (RLAM hires on it); sitemap lists every UK and Dublin job.
+
+- name: Insight Investment
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.insightinvestment.com/
+  active: true
+  notes: No careers page on insightinvestment.com (/careers answers 404); BNY group hiring, see the BNY entry.
+
+- name: Mondrian Investment Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.mondrian.com/careers/
+  active: true
+  notes: Careers and graduate programme pages are static text with no vacancy list or ATS link.
+
+- name: Brooks Macdonald
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.brooksmacdonald.com/careers
+  active: true
+  notes: brooksmacdonald.com answers 403 to plain clients.
+
+- name: Kempen (Van Lanschot Kempen)
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://careers.vanlanschotkempen.com/en-nl/vacancies
+  active: true
+  notes: Next.js careers site; the vacancy list is rendered client side, no feed found.
+
+- name: Fundsmith
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.fundsmith.co.uk/
+  active: true
+  notes: No careers page or vacancy list on the site.
+
+- name: Bridgewater Associates
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bridgewater.com/working-at-bridgewater/job-openings
+  active: true
+  notes: Job openings list is client rendered; the .rss link answers but is an empty channel dated 2023.
+
+- name: Dimensional Fund Advisors
+  priority: 2
+  group: asset_manager
+  ats: ashby
+  config:
+    board: dimensional
+  careers_url: https://careers.dimensional.com
+  active: true
+  notes: Ashby board found by probing (13 roles, San Francisco and Shenzhen today).
+
+- name: Impax Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://impaxassetmanagement.careers.hibob.com/
+  active: true
+  notes: HiBob careers site; /api/job-ad answers with companyIdentifier header but there is no HiBob adapter and no second employer on it.
+
+- name: Artemis Investment Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.artemisfunds.com/en-gb/individual/about/careers/
+  active: true
+  notes: Careers page is text only, no vacancy list or ATS link found.

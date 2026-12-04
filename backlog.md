@@ -22,11 +22,23 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Cairn Corporate Finance | boutique | 2 | |
+| Carlsquare | boutique | 2 | |
+| Marlin & Associates | boutique | 2 | |
+| Gleacher Shacklock | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| HIG Capital | asset_manager | 2 | |
+| Lone Star Funds | asset_manager | 2 | |
+| Castlelake | asset_manager | 2 | |
+| Carlyle AlpInvest | asset_manager | 2 | |
+| MV Credit | asset_manager | 2 | |
+| Equistone Partners Europe | asset_manager | 2 | |
+| Partners Capital | asset_manager | 2 | |
+| Palatine Private Equity | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,45 +51,37 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Sumitomo Mitsui Trust Bank | bank | 2 | |
+| Rothschild & Co Wealth Management | bank | 2 | |
+| AlphaValue | bank | 2 | |
+| Oriel Securities | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Toyota Tsusho | commodities | 2 |  |
-| Touton | commodities | 2 |  |
-| Barry Callebaut | commodities | 2 |  |
+| Phibro | commodities | 2 | |
+| Orion Commodities | commodities | 2 | |
+| Pavilion Energy | commodities | 2 | |
+| Aegean Marine Petroleum | commodities | 2 | |
+| Neumann Kaffee Gruppe | commodities | 2 | |
+| Volcafe | commodities | 2 | |
+| ArcelorMittal | commodities | 2 | |
+| Tata Steel Europe | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Arch Capital | corporate | 2 |  |
-| Convex | corporate | 2 |  |
-| Fidelis | corporate | 2 |  |
-| FTSE Russell | corporate | 2 |  |
-| CreditSights | corporate | 2 |  |
+| Axioma | corporate | 2 | |
+| Clearwater Analytics | corporate | 2 | |
+| Murex | corporate | 2 | |
+| Numerix | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Edmond de Rothschild | asset_manager | 2 | |
-| Bordier | asset_manager | 2 | |
-| Marathon Asset Management | asset_manager | 2 | |
-| Lazard Asset Management | asset_manager | 2 | |
-| Royal London Asset Management | asset_manager | 2 | |
-| Insight Investment | asset_manager | 2 | |
-| Newton Investment Management | asset_manager | 2 | |
-| Mondrian Investment Partners | asset_manager | 2 | |
-| Brooks Macdonald | asset_manager | 2 | |
-| Kempen | asset_manager | 2 | |
-| Pictet Asset Management | asset_manager | 2 | |
-| Fundsmith | asset_manager | 2 | |
-| Bridgewater Associates | asset_manager | 2 |  |
-| Dimensional Fund Advisors | asset_manager | 2 |  |
-| Impax Asset Management | asset_manager | 2 |  |
-| Artemis Investment Management | asset_manager | 2 |  |
 | Aegon Asset Management | asset_manager | 2 |  |
 | Troy Asset Management | asset_manager | 2 |  |
 | Mirova | asset_manager | 2 |  |
@@ -105,6 +109,14 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Rahn+Bodmer | asset_manager | 2 |  |
 | Winton Group | asset_manager | 2 |  |
 | Gonet | asset_manager | 2 |  |
+| Union Investment | asset_manager | 2 | |
+| Brewin Dolphin | asset_manager | 2 | |
+| Sarasin & Partners | asset_manager | 2 | |
+| Sycomore Asset Management | asset_manager | 2 | |
+| Epsilon SGR | asset_manager | 2 | |
+| Alken Asset Management | asset_manager | 2 | |
+| Banor SIM | asset_manager | 2 | |
+| Arca Fondi SGR | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -135,6 +147,10 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Broadridge | corporate | 2 |  |
 | Preqin | corporate | 2 |  |
 | Datasite | corporate | 2 |  |
+| Strategy& | advisory | 2 | |
+| Brunswick Group | advisory | 2 | |
+| FGS Global | advisory | 2 | |
+| Novantas | advisory | 2 | |
 
 ## Processed
 
@@ -818,3 +834,28 @@ registry" means it was there before.
 | Oiltanking | 2026-12-03 | manual (one-page site, no careers section) |
 | Marubeni | 2026-12-03 | manual (403 to plain clients) |
 | Itochu | 2026-12-03 | manual (Japanese new-graduate pages only, no vacancy feed) |
+| Toyota Tsusho | 2026-12-04 | manual (no careers or vacancy page on the English site (/english/careers and /english/recruit answer 404)) |
+| Touton | 2026-12-04 | manual (careers page is a text block with an application button) |
+| Barry Callebaut | 2026-12-04 | manual (barry-callebaut.com answers 403 to plain clients) |
+| Arch Capital | 2026-12-04 | manual (workday site archgroup.wd1.myworkdayjobs.com/careers found on the careers page, but the CXS API answers 429 (Cloudflare challenge) to plain clients) |
+| Convex | 2026-12-04 | manual (pinpoint board (convexin.pinpointhq.com, /postings.json answers) but no Pinpoint adapter and no second employer on it) |
+| Fidelis | 2026-12-04 | live (WordPress careers page, 3 roles, 3 in scope) |
+| FTSE Russell | 2026-12-04 | already in registry (hires via the LSEG careers portal, entry LSEG) |
+| CreditSights | 2026-12-04 | manual (creditsights.com has no careers page (404)) |
+| Edmond de Rothschild | 2026-12-04 | manual (careers page links to a JobTeaser company page (JavaScript, no feed)) |
+| Bordier | 2026-12-04 | manual (no careers link on the homepage or /en/careers (404)) |
+| Marathon Asset Management | 2026-12-04 | live (iCIMS behind a server-rendered listing, 14 roles, 0 in scope) |
+| Lazard Asset Management | 2026-12-04 | already in registry (hires via the Lazard portal, entry Lazard) |
+| Royal London Asset Management | 2026-12-04 | live (SuccessFactors sitemap of Royal London Group, 36 roles, 9 in scope) |
+| Insight Investment | 2026-12-04 | manual (no careers page on insightinvestment.com (/careers answers 404)) |
+| Newton Investment Management | 2026-12-04 | already in registry (hires via the BNY portal, entry BNY) |
+| Mondrian Investment Partners | 2026-12-04 | manual (careers and graduate programme pages are static text with no vacancy list or ATS link) |
+| Brooks Macdonald | 2026-12-04 | manual (brooksmacdonald.com answers 403 to plain clients) |
+| Kempen | 2026-12-04 | manual (next.js careers site) |
+| Pictet Asset Management | 2026-12-04 | already in registry (hires via the Pictet portal, entry Pictet) |
+| Fundsmith | 2026-12-04 | manual (no careers page or vacancy list on the site) |
+| Bridgewater Associates | 2026-12-04 | manual (job openings list is client rendered) |
+| Dimensional Fund Advisors | 2026-12-04 | live (Ashby, 13 roles, 0 in scope) |
+| Impax Asset Management | 2026-12-04 | manual (hiBob careers site) |
+| Artemis Investment Management | 2026-12-04 | manual (careers page is text only, no vacancy list or ATS link found) |
+

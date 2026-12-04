@@ -1139,3 +1139,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Oiltanking | One-page site, no careers section. | No listings. |
 | Marubeni | /en/recruit answers 403. | Bot protection. |
 | Itochu | Japanese new-graduate recruiting pages only. | No EMEA vacancy feed. |
+
+## Added on 2026-12-04 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Toyota Tsusho through Artemis Investment Management (Tiers 5, 6 and 7). Four rows were already in the registry and did not use a slot: FTSE Russell (LSEG), Lazard Asset Management (Lazard), Pictet Asset Management (Pictet) and Newton Investment Management (BNY). Plain HTTP only. "Postings" is the raw count the source reported; "In scope" is the count kept by the scope filter. Tier 3 stays dropped. After processing, 52 rows were left in the tier tables, so 40 new candidates were appended (Tiers 1, 2, 4, 5, 6, 7 and 8).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Pelagos Insurance Capital (Fidelis) | sitemap (listing links) | careers-culture page of pelagosinsurancecapital.com | 3 | 3 | Fidelis rebranded to Pelagos; WordPress job pages with JSON-LD. |
+| Marathon Asset Management | sitemap (listing only) | marathonfund.com/careers, iCIMS `careers-marathonfund` | 14 | 0 | iCIMS job pages need the iframe, so title, department and location are read from the server-rendered list; mostly New York. |
+| Royal London Asset Management | sitemap | jobs.royallondon.com/sitemap.xml | 36 | 9 | Whole Royal London Group SuccessFactors board (UK, Dublin); RLAM hires on it. |
+| Dimensional Fund Advisors | ashby | board `dimensional` | 13 | 0 | San Francisco and Shenzhen only today. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Toyota Tsusho | No careers or vacancy page on the English site (/english/careers and /english/recruit answer 404); no ATS link found. | No careers page. |
+| Touton | Careers page is a text block with an application button; no vacancy list or ATS link. | No vacancy list. |
+| Barry Callebaut | barry-callebaut.com answers 403 to plain clients; no feed reachable. | Bot protection (403). |
+| Arch Capital | Workday site archgroup.wd1.myworkdayjobs.com/careers found on the careers page, but the CXS API answers 429 (Cloudflare challenge) to plain clients; retry later. | Bot protection (429); Workday site `archgroup` / wd1 / `careers` known, retry later. |
+| Convex | Pinpoint board (convexin.pinpointhq.com, /postings.json answers) but no Pinpoint adapter and no second employer on it; keep manual until one exists. | Needs a Pinpoint adapter (`/postings.json` works); only one employer so far. |
+| CreditSights | creditsights.com has no careers page (404); hiring runs through Fitch Group. | No careers page. |
+| Edmond de Rothschild | Careers page links to a JobTeaser company page (JavaScript, no feed). | JobTeaser, JavaScript. |
+| Bordier | No careers link on the homepage or /en/careers (404). | No careers page. |
+| Insight Investment | No careers page on insightinvestment.com (/careers answers 404); BNY group hiring, see the BNY entry. | No careers page. |
+| Mondrian Investment Partners | Careers and graduate programme pages are static text with no vacancy list or ATS link. | No vacancy list. |
+| Brooks Macdonald | brooksmacdonald.com answers 403 to plain clients. | Bot protection (403). |
+| Kempen (Van Lanschot Kempen) | Next.js careers site; the vacancy list is rendered client side, no feed found. | Client-rendered Next.js list. |
+| Fundsmith | No careers page or vacancy list on the site. | No careers page. |
+| Bridgewater Associates | Job openings list is client rendered; the .rss link answers but is an empty channel dated 2023. | Client-rendered list, empty RSS. |
+| Impax Asset Management | HiBob careers site; /api/job-ad answers with companyIdentifier header but there is no HiBob adapter and no second employer on it. | Needs a HiBob adapter (`/api/job-ad` with `companyIdentifier` header works); only one employer so far. |
+| Artemis Investment Management | Careers page is text only, no vacancy list or ATS link found. | No vacancy list. |
