@@ -1171,3 +1171,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Bridgewater Associates | Job openings list is client rendered; the .rss link answers but is an empty channel dated 2023. | Client-rendered list, empty RSS. |
 | Impax Asset Management | HiBob careers site; /api/job-ad answers with companyIdentifier header but there is no HiBob adapter and no second employer on it. | Needs a HiBob adapter (`/api/job-ad` with `companyIdentifier` header works); only one employer so far. |
 | Artemis Investment Management | Careers page is text only, no vacancy list or ATS link found. | No vacancy list. |
+
+## Added on 2026-12-05 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Cairn Corporate Finance through ArcelorMittal (Tiers 1, 2, 4 and 5). Three rows were already in the registry and did not use a slot: Carlyle AlpInvest (The Carlyle Group), Rothschild & Co Wealth Management (Rothschild & Co) and Volcafe (ED&F Man). Plain HTTP only. "Postings" is the raw count the source reported; "In scope" is the count kept by the scope filter. After processing, 69 rows were left in the tier tables, so no new candidates were appended. Tier 3 stays dropped.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Neumann Kaffee Gruppe | workday | `nkg` / wd103 / `nkg` | 10 | 10 | Linked from nkg.net/career; the CXS API answers 429 to a bare curl but the adapter got through. |
+| ArcelorMittal | custom (`oracle`) | `emfg.fa.em4.oraclecloud.com` / `CX_4001` | ~790 | 161 | Oracle HCM site linked from the Luxembourg careers page; global board, kept rows are mostly industrial roles in FR and LU. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Cairn Corporate Finance | No careers page on cairnfin.com (/careers answers 404). | No careers page. |
+| Carlsquare | Personio account carlsquare-gmbh (/xml feed works); German offices only, no Personio adapter. | Needs a Personio adapter; one employer, out of geography. |
+| Marlin & Associates | Site resets the connection for plain clients. | Unreachable. |
+| Gleacher Shacklock | Site fails TLS verification (hostname mismatch). | Unreachable. |
+| HIG Capital | No careers page (/careers answers 404), no ATS link. | No careers page. |
+| Lone Star Funds | No careers page or vacancy list. | No careers page. |
+| Castlelake | Careers page is a spontaneous-CV form only. | No vacancy list. |
+| MV Credit | mvcredit.com redirects to clearlake.com/credit, which answers 403. | Bot protection (403). |
+| Equistone Partners Europe | Homepage has no careers link. | No careers page. |
+| Partners Capital | Site answered 502 through the proxy. | Unreachable today; retry later. |
+| Palatine Private Equity | Site answered 502 through the proxy. | Unreachable today; retry later. |
+| Sumitomo Mitsui Trust Bank | English recruit page is static text for Japanese new-graduate hiring. | No EMEA vacancy feed. |
+| AlphaValue | Tiny homepage with no careers section. | No careers page. |
+| Oriel Securities | Site answered 502 through the proxy. | Unreachable today; retry later. |
+| Phibro | No careers page (404); jobs.pahc.com is Phibro Animal Health, unrelated. | No careers page. |
+| Orion Commodities | No careers page (404). | No careers page. |
+| Pavilion Energy | Acquired by Shell; site redirects to shell.com.sg, no careers page of its own. | No careers site of its own. |
+| Aegean Marine Petroleum | aegeanmarine.com answers 403. | Bot protection (403). |

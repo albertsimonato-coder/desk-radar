@@ -7537,3 +7537,176 @@
   careers_url: https://www.artemisfunds.com/en-gb/individual/about/careers/
   active: true
   notes: Careers page is text only, no vacancy list or ATS link found.
+
+# ---- Added 2026-12-05 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Cairn Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://cairnfin.com/
+  active: true
+  notes: cairnfin.com has no careers page (/careers answers 404); the Aquis partner page only lists a contact email.
+
+- name: Carlsquare
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://carlsquare.com/career/open-positions/
+  active: true
+  notes: Personio account carlsquare-gmbh (the /xml feed works) but there is no Personio adapter and no second employer on it; roles seen are Frankfurt, Munich, Berlin, Hamburg only.
+
+- name: Marlin & Associates
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.marlinandassociates.com/careers
+  active: true
+  notes: Site resets the connection for plain clients; no ATS found.
+
+- name: Gleacher Shacklock
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://gleacher-shacklock.com/
+  active: true
+  notes: Site fails TLS verification (hostname mismatch); no ATS found.
+
+# Private equity, private credit, infrastructure
+- name: HIG Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://hig.com/
+  active: true
+  notes: No careers page (/careers answers 404); no ATS link found.
+
+- name: Lone Star Funds
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lonestarfunds.com/
+  active: true
+  notes: No careers page or vacancy list on the site.
+
+- name: Castlelake
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.castlelake.com/about/careers/
+  active: true
+  notes: Careers page is only a spontaneous-CV form; no vacancy list or ATS link.
+
+- name: MV Credit
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://clearlake.com/credit/
+  active: true
+  notes: mvcredit.com now redirects to clearlake.com/credit, which answers 403 to plain clients.
+
+- name: Equistone Partners Europe
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.equistonepe.com/
+  active: true
+  notes: Homepage has no careers or vacancies link.
+
+- name: Partners Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.partnerscapital.com/careers
+  active: true
+  notes: Site answered 502 through the proxy; careers portal not inspected, retry later.
+
+- name: Palatine Private Equity
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.palatine-pe.com/
+  active: true
+  notes: Site answered 502 through the proxy; careers portal not inspected, retry later.
+
+# Sales and trading, brokers, exchanges, market infrastructure
+- name: Sumitomo Mitsui Trust Bank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.smtb.jp/en/recruit
+  active: true
+  notes: English recruit page is static text for Japanese new-graduate hiring; no EMEA vacancy feed.
+
+- name: AlphaValue
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.alphavalue.com/
+  active: true
+  notes: Two-kilobyte homepage with no careers section.
+
+- name: Oriel Securities
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.oriel.co.uk/
+  active: true
+  notes: Site answered 502 through the proxy; careers not inspected, retry later.
+
+# Commodities trading, energy, metals, agri, shipping
+- name: Phibro
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.phibro.com/
+  active: true
+  notes: No careers page (/careers answers 404); jobs.pahc.com belongs to Phibro Animal Health, an unrelated company.
+
+- name: Orion Commodities
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.orionco.com/
+  active: true
+  notes: No careers page (/careers answers 404).
+
+- name: Pavilion Energy
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.shell.com.sg/
+  active: true
+  notes: Acquired by Shell; pavilionenergy.com redirects to shell.com.sg and has no careers page of its own (Shell Trading is in the registry).
+
+- name: Aegean Marine Petroleum
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.aegeanmarine.com/
+  active: true
+  notes: aegeanmarine.com answers 403 to plain clients.
+
+- name: Neumann Kaffee Gruppe
+  priority: 2
+  group: commodities
+  ats: workday
+  config:
+    tenant: nkg
+    wd: wd103
+    site: nkg
+  careers_url: https://www.nkg.net/career/
+  active: true
+  notes: Workday site linked from nkg.net/career (green coffee trader, Hamburg HQ).
+
+- name: ArcelorMittal
+  priority: 2
+  group: commodities
+  ats: custom
+  config:
+    kind: oracle
+    host: emfg.fa.em4.oraclecloud.com
+    site: CX_4001
+  careers_url: https://luxembourg.arcelormittal.com/en/careers/search-our-jobs
+  active: true
+  notes: Oracle HCM Cloud site CX_4001 linked from the Luxembourg careers page, read through its REST API; global board, mostly industrial roles dropped by scope.

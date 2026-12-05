@@ -22,23 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Cairn Corporate Finance | boutique | 2 | |
-| Carlsquare | boutique | 2 | |
-| Marlin & Associates | boutique | 2 | |
-| Gleacher Shacklock | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| HIG Capital | asset_manager | 2 | |
-| Lone Star Funds | asset_manager | 2 | |
-| Castlelake | asset_manager | 2 | |
-| Carlyle AlpInvest | asset_manager | 2 | |
-| MV Credit | asset_manager | 2 | |
-| Equistone Partners Europe | asset_manager | 2 | |
-| Partners Capital | asset_manager | 2 | |
-| Palatine Private Equity | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -51,22 +39,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sumitomo Mitsui Trust Bank | bank | 2 | |
-| Rothschild & Co Wealth Management | bank | 2 | |
-| AlphaValue | bank | 2 | |
-| Oriel Securities | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Phibro | commodities | 2 | |
-| Orion Commodities | commodities | 2 | |
-| Pavilion Energy | commodities | 2 | |
-| Aegean Marine Petroleum | commodities | 2 | |
-| Neumann Kaffee Gruppe | commodities | 2 | |
-| Volcafe | commodities | 2 | |
-| ArcelorMittal | commodities | 2 | |
 | Tata Steel Europe | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
@@ -858,4 +835,26 @@ registry" means it was there before.
 | Dimensional Fund Advisors | 2026-12-04 | live (Ashby, 13 roles, 0 in scope) |
 | Impax Asset Management | 2026-12-04 | manual (hiBob careers site) |
 | Artemis Investment Management | 2026-12-04 | manual (careers page is text only, no vacancy list or ATS link found) |
-
+| Cairn Corporate Finance | 2026-12-05 | manual (no careers page, /careers answers 404) |
+| Carlsquare | 2026-12-05 | manual (Personio XML feed works but no adapter, German offices only) |
+| Marlin & Associates | 2026-12-05 | manual (site resets the connection) |
+| Gleacher Shacklock | 2026-12-05 | manual (site fails TLS verification) |
+| HIG Capital | 2026-12-05 | manual (no careers page) |
+| Lone Star Funds | 2026-12-05 | manual (no careers page) |
+| Castlelake | 2026-12-05 | manual (spontaneous-CV form only) |
+| Carlyle AlpInvest | 2026-12-05 | already in registry (hires on The Carlyle Group Workday portal) |
+| MV Credit | 2026-12-05 | manual (redirects to clearlake.com/credit, 403) |
+| Equistone Partners Europe | 2026-12-05 | manual (no careers link) |
+| Partners Capital | 2026-12-05 | manual (site 502 through the proxy; retry later) |
+| Palatine Private Equity | 2026-12-05 | manual (site 502 through the proxy; retry later) |
+| Sumitomo Mitsui Trust Bank | 2026-12-05 | manual (Japanese graduate recruiting pages only) |
+| Rothschild & Co Wealth Management | 2026-12-05 | already in registry (entry Rothschild & Co) |
+| AlphaValue | 2026-12-05 | manual (no careers section) |
+| Oriel Securities | 2026-12-05 | manual (site 502 through the proxy; retry later) |
+| Phibro | 2026-12-05 | manual (no careers page) |
+| Orion Commodities | 2026-12-05 | manual (no careers page) |
+| Pavilion Energy | 2026-12-05 | manual (acquired by Shell, no careers page of its own) |
+| Aegean Marine Petroleum | 2026-12-05 | manual (403 to non-browser clients) |
+| Neumann Kaffee Gruppe | 2026-12-05 | live (Workday nkg / wd103 / nkg, 10 postings, 10 kept) |
+| Volcafe | 2026-12-05 | already in registry (careers page links to ED&F Man job pages, entry ED&F Man) |
+| ArcelorMittal | 2026-12-05 | live (Oracle HCM REST API, ~790 postings worldwide, 161 kept, mostly industrial roles) |
