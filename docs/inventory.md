@@ -1203,3 +1203,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Orion Commodities | No careers page (404). | No careers page. |
 | Pavilion Energy | Acquired by Shell; site redirects to shell.com.sg, no careers page of its own. | No careers site of its own. |
 | Aegean Marine Petroleum | aegeanmarine.com answers 403. | Bot protection (403). |
+
+## Added on 2026-12-06 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Tata Steel Europe through Nomura Asset Management (Tiers 5, 6 and 7). Three rows were already in the registry and did not use a slot: GAM Investments (entry GAM), Anima Holding (entry Anima SGR) and AXA Investment Managers (now BNP Paribas Asset Management, entry BNP Paribas). Plain HTTP only. "Postings" is the raw count the source reported (Murex derived from the run totals); "In scope" is the count kept by the scope filter. After processing, 85 rows were left in the tier tables after appending 40 new candidates (Tiers 1, 2, 4, 5, 6 and 7); Tier 3 stays dropped.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Murex | workday | `murex` / wd3 / `MurexCareerPage1` | ~69 | 22 | Linked from murex.com/en/careers; bare curl gets 429 from Cloudflare but the adapter got through after retries. |
+| Numerix | greenhouse | board `numerix` | 10 | 1 | Mostly New York, Tokyo and remote roles. |
+| Capital Fund Management | sitemap | `jobs.cfm.com/sitemap.xml`, pattern `jobs\.cfm\.com/job/` | 24 | 5 | SuccessFactors career site linked from cfm.com/join-us; Paris, London and New York roles, no JSON-LD (title and location from page metadata). |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Tata Steel Europe | tatasteeleurope.com fails TLS verification; tatasteelnederland.com answers 403. | Unreachable / bot protection. |
+| Axioma | axioma.com answered 502 through the proxy. | Unreachable today; retry later. |
+| Clearwater Analytics | cwan.com/company/careers has no job list or ATS link; slug probes on the five open ATS APIs found nothing. | No feed found. |
+| Aegon Asset Management | /en/careers answers a 404 page; no ATS link. | No careers page. |
+| Troy Asset Management | Tiny site with no careers section. | No careers page. |
+| Mirova | /en/careers is 404; no ATS link. | No careers page. |
+| Sand Grove Capital | Wix site with no careers page. | No careers page. |
+| Lindsell Train | No careers page (404). | No careers page. |
+| JO Hambro Capital Management | Connection reset for plain clients. | Unreachable. |
+| Waverton Investment Management | Now part of W1M; w1m.com/careers has no job list or ATS link. | No vacancy list. |
+| Coutts | jobs.coutts.com answers 403. | Bot protection (403). |
+| Arrowgrass Capital | Expired TLS certificate. | Unreachable. |
+| Quoniam | Careers page embeds an Abacus Umantis portal; Frankfurt only, no public feed. | Out of geography, no feed. |
+| Eurizon | Careers page links to no ATS or feed. | No feed found. |
+| Ashmore Group | Static careers page without a job list. | No vacancy list. |
+| Premier Miton | /careers is 404; WordPress site with no vacancy list. | No careers page. |
+| Nomura Asset Management | Japan-based site with no careers link or feed. | No careers page. |

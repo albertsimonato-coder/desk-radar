@@ -7710,3 +7710,176 @@
   careers_url: https://luxembourg.arcelormittal.com/en/careers/search-our-jobs
   active: true
   notes: Oracle HCM Cloud site CX_4001 linked from the Luxembourg careers page, read through its REST API; global board, mostly industrial roles dropped by scope.
+
+# ---- Added 2026-12-06 (evening routine) ---------------------------------------
+# Commodities, market risk, asset managers
+
+- name: Tata Steel Europe
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.tatasteeleurope.com/careers
+  active: true
+  notes: tatasteeleurope.com fails TLS verification and tatasteelnederland.com answers 403 to plain clients.
+
+- name: Axioma
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.axioma.com/careers
+  active: true
+  notes: axioma.com answered 502 through the proxy (SimCorp/Deutsche Boerse group); no feed found.
+
+- name: Clearwater Analytics
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://cwan.com/company/careers/
+  active: true
+  notes: Careers page on cwan.com is server-rendered without a job list or ATS link; slug probes on Greenhouse/Lever/Ashby/Workable/SmartRecruiters found nothing.
+
+- name: Murex
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: murex
+    wd: wd3
+    site: MurexCareerPage1
+  careers_url: https://www.murex.com/en/careers
+  active: true
+  notes: Workday site MurexCareerPage1 linked from murex.com/en/careers (Paris HQ); bare curl is rate-limited with 429.
+
+- name: Numerix
+  priority: 2
+  group: corporate
+  ats: greenhouse
+  config:
+    board: numerix
+  careers_url: https://www.numerix.com/careers
+  active: true
+  notes: Greenhouse board numerix (derivatives analytics vendor; mostly NY, Tokyo, remote roles).
+
+- name: Aegon Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.aegonam.com/en/careers
+  active: true
+  notes: /en/careers answers a 404 page; no careers link or ATS in the server-rendered HTML.
+
+- name: Troy Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.troyasset.com/careers
+  active: true
+  notes: Tiny page (114 bytes), no careers section or job feed.
+
+- name: Mirova
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.mirova.com/en
+  active: true
+  notes: Natixis IM affiliate; /en/careers is 404 and the site shows no careers link or ATS.
+
+- name: Sand Grove Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sandgrove.com
+  active: true
+  notes: Wix site with no careers page or vacancy list.
+
+- name: Lindsell Train
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lindselltrain.com
+  active: true
+  notes: No careers page (404) and no vacancy list on the site.
+
+- name: JO Hambro Capital Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.johcm.com/
+  active: true
+  notes: johcm.co.uk resets the connection and jo-hambro.com is unreachable for plain clients; no feed found.
+
+- name: Waverton Investment Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.w1m.com/careers/
+  active: true
+  notes: Waverton is now part of W1M; w1m.com/careers has no job list or ATS link in its HTML.
+
+- name: Coutts
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: http://jobs.coutts.com
+  active: true
+  notes: jobs.coutts.com answers 403 to plain clients.
+
+- name: Capital Fund Management
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.cfm.com/sitemap.xml
+    job_url_pattern: "jobs\\.cfm\\.com/job/"
+    max_new_pages: 60
+  careers_url: https://www.cfm.com/join-us-cfm-careers/
+  active: true
+  notes: SuccessFactors career site jobs.cfm.com linked from cfm.com/join-us (Paris HQ, London, NY); sitemap lists every job page.
+
+- name: Arrowgrass Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.arrowgrass.com/
+  active: true
+  notes: arrowgrass.com has an expired TLS certificate; no careers page reachable.
+
+- name: Quoniam
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://quoniam.com/karriere/
+  active: true
+  notes: Careers page embeds an Abacus Umantis portal (recruitingapp-5064.de.umantis.com); German listing, no public feed; Frankfurt only.
+
+- name: Eurizon
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.eurizoncapital.com/it-IT/chi-siamo/lavora-con-noi
+  active: true
+  notes: The Italian careers page (lavora con noi) links to no ATS or feed in its HTML (applications go through Intesa Sanpaolo).
+
+- name: Ashmore Group
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.ashmoregroup.com/en-gb/careers
+  active: true
+  notes: Careers page is static with no job list or ATS link.
+
+- name: Premier Miton
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.premiermiton.com/
+  active: true
+  notes: /careers is 404; WordPress site shows no vacancy list or ATS link.
+
+- name: Nomura Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://global.nomura-am.co.jp/
+  active: true
+  notes: Japan-based asset manager (global.nomura-am.co.jp) with no careers link or vacancy feed; Nomura group roles are on the Nomura entry.

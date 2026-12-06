@@ -22,11 +22,23 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Clearsight Advisers | boutique | 2 | |
+| Eastdil Secured | boutique | 2 | |
+| Savills | advisory | 2 | |
+| Knight Frank | advisory | 2 | |
+| Cushman & Wakefield | advisory | 2 | |
+| CBRE | advisory | 2 | |
+| JLL | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Infracapital | asset_manager | 2 | |
+| Dalmore Capital | asset_manager | 2 | |
+| Arjun Infrastructure Partners | asset_manager | 2 | |
+| Synova Capital | asset_manager | 2 | |
+| Penta Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,44 +51,40 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Handelsbanken | bank | 2 | |
+| Landesbank Baden-Württemberg | bank | 2 | |
+| Belfius | bank | 2 | |
+| Portzamparc | bank | 2 | |
+| Aurel BGC | bank | 2 | |
+| Louis Capital Markets | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Tata Steel Europe | commodities | 2 | |
+| Gerald Metals | commodities | 2 | |
+| Klesch Group | commodities | 2 | |
+| Petrogas | commodities | 2 | |
+| Euronav | commodities | 2 | |
+| Verbund | commodities | 2 | |
+| Kuwait Petroleum International | commodities | 2 | |
+| Noble Group | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Axioma | corporate | 2 | |
-| Clearwater Analytics | corporate | 2 | |
-| Murex | corporate | 2 | |
-| Numerix | corporate | 2 | |
+| Sustainalytics | corporate | 2 | |
+| Prudential Regulation Authority | corporate | 2 | |
+| SWIFT | corporate | 2 | |
+| Visa Europe | corporate | 2 | |
+| Mastercard | corporate | 2 | |
+| Gallagher | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Aegon Asset Management | asset_manager | 2 |  |
-| Troy Asset Management | asset_manager | 2 |  |
-| Mirova | asset_manager | 2 |  |
-| Sand Grove Capital | asset_manager | 2 |  |
-| Lindsell Train | asset_manager | 2 |  |
-| JO Hambro Capital Management | asset_manager | 2 |  |
-| Waverton Investment Management | asset_manager | 2 |  |
-| Coutts | asset_manager | 2 |  |
-| Capital Fund Management | asset_manager | 2 |  |
-| AXA Investment Managers | asset_manager | 2 |  |
-| Arrowgrass Capital | asset_manager | 2 |  |
-| Quoniam | asset_manager | 2 |  |
-| GAM Investments | asset_manager | 2 |  |
-| Eurizon | asset_manager | 2 |  |
-| Anima Holding | asset_manager | 2 |  |
-| Ashmore Group | asset_manager | 2 |  |
-| Premier Miton | asset_manager | 2 |  |
-| Nomura Asset Management | asset_manager | 2 |  |
 | UBS Asset Management | asset_manager | 2 |  |
 | DNCA Finance | asset_manager | 2 |  |
 | La Française | asset_manager | 2 |  |
@@ -94,6 +102,15 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Alken Asset Management | asset_manager | 2 | |
 | Banor SIM | asset_manager | 2 | |
 | Arca Fondi SGR | asset_manager | 2 | |
+| Ostrum Asset Management | asset_manager | 2 | |
+| Tobam | asset_manager | 2 | |
+| Ofi Invest | asset_manager | 2 | |
+| Groupama Asset Management | asset_manager | 2 | |
+| Montpensier Finance | asset_manager | 2 | |
+| Ellipsis Asset Management | asset_manager | 2 | |
+| Sloane Robinson | asset_manager | 2 | |
+| Crabel Capital | asset_manager | 2 | |
+| Cubist Systematic Strategies | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -444,7 +461,6 @@ registry" means it was there before.
 | Baillie Gifford | 2026-11-18 | live (Workday, 11 roles by curl; adapter run got 429) |
 | Aviva Investors | 2026-11-18 | live (Workday, adapter run got 429) |
 | Amundi | 2026-11-18 | live (RSS feed read with the sitemap adapter, 6 postings kept) |
-| AXA Investment Managers | 2026-11-18 | already in registry (now BNP Paribas Asset Management, entry BNP Paribas) |
 | Natixis Investment Managers | 2026-11-18 | manual (no careers page, JavaScript group portal) |
 | Eurizon Capital | 2026-11-18 | already in registry (hires on the Intesa Sanpaolo portal, entry Intesa Sanpaolo) |
 | Anima SGR | 2026-11-18 | manual (static page, email applications) |
@@ -858,3 +874,26 @@ registry" means it was there before.
 | Neumann Kaffee Gruppe | 2026-12-05 | live (Workday nkg / wd103 / nkg, 10 postings, 10 kept) |
 | Volcafe | 2026-12-05 | already in registry (careers page links to ED&F Man job pages, entry ED&F Man) |
 | ArcelorMittal | 2026-12-05 | live (Oracle HCM REST API, ~790 postings worldwide, 161 kept, mostly industrial roles) |
+| Tata Steel Europe | 2026-12-06 | manual (tatasteeleurope.com fails TLS, tatasteelnederland.com 403) |
+| Axioma | 2026-12-06 | manual (site 502 through the proxy; retry later) |
+| Clearwater Analytics | 2026-12-06 | manual (careers page has no job list or ATS link) |
+| Murex | 2026-12-06 | live (Workday murex / wd3 / MurexCareerPage1, 22 kept) |
+| Numerix | 2026-12-06 | live (Greenhouse, 10 postings, 1 kept) |
+| Aegon Asset Management | 2026-12-06 | manual (careers page 404, no ATS link) |
+| Troy Asset Management | 2026-12-06 | manual (no careers section) |
+| Mirova | 2026-12-06 | manual (careers page 404, no ATS link) |
+| Sand Grove Capital | 2026-12-06 | manual (Wix site, no careers page) |
+| Lindsell Train | 2026-12-06 | manual (no careers page) |
+| JO Hambro Capital Management | 2026-12-06 | manual (connection reset for plain clients) |
+| Waverton Investment Management | 2026-12-06 | manual (part of W1M; careers page has no job list) |
+| Coutts | 2026-12-06 | manual (jobs.coutts.com answers 403) |
+| Capital Fund Management | 2026-12-06 | live (SuccessFactors sitemap jobs.cfm.com, 24 job pages, 5 kept) |
+| AXA Investment Managers | 2026-11-18 | already in registry (now BNP Paribas Asset Management, entry BNP Paribas) |
+| Arrowgrass Capital | 2026-12-06 | manual (expired TLS certificate) |
+| Quoniam | 2026-12-06 | manual (Umantis portal, Frankfurt only, no public feed) |
+| GAM Investments | 2026-12-06 | already in registry (entry GAM) |
+| Eurizon | 2026-12-06 | manual (careers page has no ATS or feed) |
+| Anima Holding | 2026-12-06 | already in registry (entry Anima SGR) |
+| Ashmore Group | 2026-12-06 | manual (static careers page, no job list) |
+| Premier Miton | 2026-12-06 | manual (careers page 404, no job list) |
+| Nomura Asset Management | 2026-12-06 | manual (Japan-based site, no careers link or feed) |
