@@ -1235,3 +1235,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Ashmore Group | Static careers page without a job list. | No vacancy list. |
 | Premier Miton | /careers is 404; WordPress site with no vacancy list. | No careers page. |
 | Nomura Asset Management | Japan-based site with no careers link or feed. | No careers page. |
+
+## Added on 2026-12-07 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Clearsight Advisers through Kuwait Petroleum International (Tiers 1, 2, 4 and 5; Tier 3 stays dropped). Four rows were already in the registry and did not use a slot: Infracapital (hires on the M&G Workday portal, entry M&G), Landesbank Baden-Württemberg (entry LBBW), Portzamparc (BNP Paribas Portzamparc, entry BNP Paribas) and Gerald Metals (now Gerald Group, entry Gerald Group). Plain HTTP only. "Postings" is the raw count the adapter returned; "In scope" is not split per company tonight (the run log gives only totals: 290 postings kept across the three sources, 1,720 rows dropped by the scope filter, mostly JLL). After processing, 62 rows were left in the tier tables, so no new candidates were appended.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Savills | sitemap (RSS) | `careers.savills.com/jobs.rss`, pattern `careers\.savills\.com/jobs/` | 25 | 25 kept (4 valuation/advisory, 3 sales & trading) | Teamtailor; mostly UK real estate roles. |
+| Knight Frank | workday | `knightfrank` / wd103 / `KF` | 29 | 29 kept (1 sales & trading) | Linked from knightfrank.com/careers; hit 429s from Workday but succeeded after retries. |
+| JLL | workday | `jll` / wd1 / `jllcareers` | 236 | 236 kept (mostly non-finance functions) | Worldwide board linked from jll.com; most of the 1,720 filtered rows came from here. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Clearsight Advisers | clearsightadvisers.com answered 502 through the proxy. | Unreachable; retry later. |
+| Eastdil Secured | Now Eastdil Secured Savills; static careers page with no job list. | No vacancy list. |
+| Cushman & Wakefield | careers.cushmanwakefield.com, ~2,100 roles; sitemap lists ~6,600 URLs with no location, Workday link is internal only. | No location without opening every page. |
+| CBRE | Avature portal; plain clients get an empty HTTP 202 (bot challenge). | Bot protection. |
+| Dalmore Capital | /careers 404, no ATS link. | No careers page. |
+| Arjun Infrastructure Partners | 403 to non-browser clients. | Bot protection. |
+| Synova Capital | Empty 114-byte shell for plain clients. | No careers page. |
+| Penta Capital | /careers 404, no vacancy list. | No careers page. |
+| Handelsbanken | Client-rendered vacancies page, no feed. | JavaScript only. |
+| Belfius | jobs.belfius.be is SuccessFactors with a sitemap, but Belgium only. | Out of geography. |
+| Aurel BGC | 403 to non-browser clients. | Bot protection. |
+| Louis Capital Markets | Site answered 502 through the proxy. | Unreachable; retry later. |
+| Klesch Group | /careers 404, no vacancy list. | No careers page. |
+| Petrogas | Expired TLS certificate. | Unreachable. |
+| Euronav | Now CMB.TECH; careers page has only a Recruitee spontaneous-application form. | No vacancy list. |
+| Verbund | Careers URLs 404, karriere.verbund.com 502. | No ATS found. |
+| Kuwait Petroleum International | WordPress careers page without a job list. | No vacancy list. |

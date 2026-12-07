@@ -7883,3 +7883,175 @@
   careers_url: https://global.nomura-am.co.jp/
   active: true
   notes: Japan-based asset manager (global.nomura-am.co.jp) with no careers link or vacancy feed; Nomura group roles are on the Nomura entry.
+
+- name: Savills
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    rss_url: https://careers.savills.com/jobs.rss
+    job_url_pattern: "careers\\.savills\\.com/jobs/"
+  careers_url: https://careers.savills.com/jobs
+  active: true
+  notes: Teamtailor; the jobs.rss feed lists all openings (mostly UK real estate roles).
+
+- name: Knight Frank
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: knightfrank
+    wd: wd103
+    site: KF
+  careers_url: https://www.knightfrank.com/careers
+  active: true
+  notes: Workday board linked from knightfrank.com/careers.
+
+- name: JLL
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: jll
+    wd: wd1
+    site: jllcareers
+  careers_url: https://www.jll.com/en-gb/careers
+  active: true
+  notes: Workday board linked from jll.com careers (worldwide).
+
+- name: Clearsight Advisers
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.clearsightadvisers.com/
+  active: true
+  notes: clearsightadvisers.com answers 502 through the proxy; no careers page reached. Retry later.
+
+- name: Eastdil Secured
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.eastdilsecured.com/careers/
+  active: true
+  notes: Now Eastdil Secured Savills; careers page is static text with no job list (applications via a link, no feed).
+
+- name: Cushman & Wakefield
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://careers.cushmanwakefield.com/en/jobs/
+  active: true
+  notes: Own careers site, ~2,100 roles worldwide; sitemap lists ~6,600 URLs with no location, so it cannot be scoped without opening every page. Workday link on the page is internal only.
+
+- name: CBRE
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://careers.cbre.com/en_US/careers/SearchJobs
+  active: true
+  notes: Avature portal; plain clients get an empty HTTP 202 (bot challenge), no feed.
+
+- name: Dalmore Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.dalmorecapital.com/
+  active: true
+  notes: /careers answers 404; no careers page or ATS link found.
+
+- name: Arjun Infrastructure Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.arjuninfra.com/careers
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: Synova Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.synovacapital.com/
+  active: true
+  notes: Site returns an empty 114-byte shell to plain clients; no careers page seen.
+
+- name: Penta Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://pentacapital.com/
+  active: true
+  notes: /careers answers 404; WordPress site with no vacancy list.
+
+- name: Handelsbanken
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.handelsbanken.com/en/vacancies
+  active: true
+  notes: Client-rendered vacancies page (Sweden-wide), no feed or ATS link in the HTML.
+
+- name: Belfius
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://jobs.belfius.be
+  active: true
+  notes: SuccessFactors portal with sitemap, but Belgium only (InternalJobs and SeniorExec pages); outside target geography, kept for the record.
+
+- name: Aurel BGC
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.aurel-bgc.com
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: Louis Capital Markets
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.louiscapitalmarkets.com
+  active: true
+  notes: Site answers 502 through the proxy; no careers page reached. Retry later.
+
+- name: Klesch Group
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.klesch.com/
+  active: true
+  notes: /careers answers 404; WordPress site with no vacancy list.
+
+- name: Petrogas
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.petrogas.com/careers
+  active: true
+  notes: Site certificate expired (TLS verification fails); not reachable.
+
+- name: Euronav
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://cmb.tech/careers
+  active: true
+  notes: Euronav is now CMB.TECH; careers page offers only a Recruitee spontaneous-application form, no job list.
+
+- name: Verbund
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.verbund.com/
+  active: true
+  notes: Careers URLs answer 404 and karriere.verbund.com answers 502; no ATS found.
+
+- name: Kuwait Petroleum International
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.kpi.com/en/company/careers/
+  active: true
+  notes: WordPress careers page with no job list or ATS link.

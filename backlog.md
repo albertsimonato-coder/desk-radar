@@ -22,23 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Clearsight Advisers | boutique | 2 | |
-| Eastdil Secured | boutique | 2 | |
-| Savills | advisory | 2 | |
-| Knight Frank | advisory | 2 | |
-| Cushman & Wakefield | advisory | 2 | |
-| CBRE | advisory | 2 | |
-| JLL | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Infracapital | asset_manager | 2 | |
-| Dalmore Capital | asset_manager | 2 | |
-| Arjun Infrastructure Partners | asset_manager | 2 | |
-| Synova Capital | asset_manager | 2 | |
-| Penta Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -51,23 +39,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Handelsbanken | bank | 2 | |
-| Landesbank Baden-Württemberg | bank | 2 | |
-| Belfius | bank | 2 | |
-| Portzamparc | bank | 2 | |
-| Aurel BGC | bank | 2 | |
-| Louis Capital Markets | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Gerald Metals | commodities | 2 | |
-| Klesch Group | commodities | 2 | |
-| Petrogas | commodities | 2 | |
-| Euronav | commodities | 2 | |
-| Verbund | commodities | 2 | |
-| Kuwait Petroleum International | commodities | 2 | |
 | Noble Group | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
@@ -897,3 +873,27 @@ registry" means it was there before.
 | Ashmore Group | 2026-12-06 | manual (static careers page, no job list) |
 | Premier Miton | 2026-12-06 | manual (careers page 404, no job list) |
 | Nomura Asset Management | 2026-12-06 | manual (Japan-based site, no careers link or feed) |
+| Clearsight Advisers | 2026-12-07 | manual (site answers 502 through the proxy) |
+| Eastdil Secured | 2026-12-07 | manual (static careers page, no job list) |
+| Savills | 2026-12-07 | live (Teamtailor RSS, 25 postings) |
+| Knight Frank | 2026-12-07 | live (Workday, 29 postings) |
+| Cushman & Wakefield | 2026-12-07 | manual (own site, ~6,600 sitemap URLs without location) |
+| CBRE | 2026-12-07 | manual (Avature portal, empty 202 bot challenge) |
+| JLL | 2026-12-07 | live (Workday, 236 postings) |
+| Infracapital | 2026-12-07 | already in registry (hires on the M&G Workday portal, entry M&G) |
+| Dalmore Capital | 2026-12-07 | manual (no careers page) |
+| Arjun Infrastructure Partners | 2026-12-07 | manual (403 to non-browser clients) |
+| Synova Capital | 2026-12-07 | manual (empty shell, no careers page) |
+| Penta Capital | 2026-12-07 | manual (no careers page) |
+| Handelsbanken | 2026-12-07 | manual (client-rendered vacancies page, no feed) |
+| Landesbank Baden-Württemberg | 2026-12-07 | already in registry (entry LBBW) |
+| Belfius | 2026-12-07 | manual (SuccessFactors portal, Belgium only) |
+| Portzamparc | 2026-12-07 | already in registry (BNP Paribas Portzamparc, entry BNP Paribas) |
+| Aurel BGC | 2026-12-07 | manual (403 to non-browser clients) |
+| Louis Capital Markets | 2026-12-07 | manual (site answers 502 through the proxy) |
+| Gerald Metals | 2026-12-07 | already in registry (now Gerald Group, entry Gerald Group) |
+| Klesch Group | 2026-12-07 | manual (no careers page) |
+| Petrogas | 2026-12-07 | manual (expired TLS certificate) |
+| Euronav | 2026-12-07 | manual (now CMB.TECH, spontaneous-application form only) |
+| Verbund | 2026-12-07 | manual (careers URLs 404 / 502) |
+| Kuwait Petroleum International | 2026-12-07 | manual (no job list or ATS link) |
