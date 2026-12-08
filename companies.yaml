@@ -8055,3 +8055,181 @@
   careers_url: https://www.kpi.com/en/company/careers/
   active: true
   notes: WordPress careers page with no job list or ATS link.
+
+# ---- Added 2026-12-08 (evening routine) ---------------------------------------
+- name: Noble Group
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.thisisnoble.com/
+  active: true
+  notes: Wound down and restructured (now Noble Group Holdings, Hong Kong); no careers page or vacancy list. Noble Resources is a separate entry.
+
+- name: Sustainalytics
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: morningstar
+    wd: wd5
+    site: morningstar
+  careers_url: https://www.sustainalytics.com/careers
+  active: true
+  notes: Sustainalytics hires through the Morningstar Workday site (~150 roles worldwide; sustainalytics.com/careers answers a bot challenge to plain clients).
+
+- name: Prudential Regulation Authority
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: oracle
+    host: eoff.fa.em1.ukg.oraclecloud.com
+    site: CX_1001
+  careers_url: https://www.bankofengland.co.uk/careers
+  active: true
+  notes: The PRA is part of the Bank of England and hires on its Oracle HCM Cloud recruiting site (read through the public REST API).
+
+- name: SWIFT
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.swift.com/about-us/careers
+  active: true
+  notes: swift.com answers 403 to non-browser clients and careers.swift.com answers 502; no feed found.
+
+- name: Visa Europe
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://usa.visa.com/careers.html
+  active: true
+  notes: visa.com answers 403 and jobs.visa.com resets the connection for plain clients; the Workday guesses (Visa_Careers) answer 404.
+
+- name: Mastercard
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: mastercard
+    wd: wd1
+    site: CorporateCareers
+  careers_url: https://careers.mastercard.com/
+  active: true
+  notes: Workday site linked from the Mastercard careers page (~480 roles worldwide, city-level location facets only, so the scope filter does the narrowing).
+
+- name: Gallagher
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: jibe
+    host: jobs.ajg.com
+  careers_url: https://jobs.ajg.com/
+  active: true
+  notes: iCIMS/Jibe front end (jobs.ajg.com); the /api/jobs JSON is read by the jibe adapter.
+
+- name: DNCA Finance
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.dnca-investments.com/carrieres
+  active: true
+  notes: Careers page (Natixis IM group) is static with no job list or ATS link.
+
+- name: La Française
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lafrancaise-group.com/
+  active: true
+  notes: Site fails TLS verification (hostname mismatch) for plain clients.
+
+- name: Moneta Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.moneta.fr/
+  active: true
+  notes: moneta-am.com resets the connection; moneta.fr has no careers link or job list.
+
+- name: Fideuram Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.fideuram.it/
+  active: true
+  notes: Intesa Sanpaolo group; fideuramassetmanagement.lu answers 502 and fideuram.it has no vacancy list or ATS link.
+
+- name: Stenham
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.stenham.com/
+  active: true
+  notes: Site redirects to a disclaimer page; no careers section or ATS link.
+
+- name: Rahn+Bodmer
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://jobs.rahnbodmer.ch/stellenangebote.html
+  active: true
+  notes: rexx-systems job portal; the vacancy list is filled by JavaScript and the static page lists no postings.
+
+- name: Gonet
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.gonet.ch/
+  active: true
+  notes: Site fails TLS verification for plain clients; no careers page reachable.
+
+- name: Union Investment
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.union-investment.com/karriere
+  active: true
+  notes: Frankfurt-based; /karriere answers 404 and karriere.union-investment.com answers 502. Out of target geography anyway.
+
+- name: Sarasin & Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://sarasinandpartners.com/about-us/join-us/
+  active: true
+  notes: Static join-us page with no vacancy list or ATS link.
+
+- name: Sycomore Asset Management
+  priority: 2
+  group: asset_manager
+  ats: smartrecruiters
+  config:
+    company: SycomoreAssetManagement
+  careers_url: https://sycomore-am.com/
+  active: true
+  notes: SmartRecruiters board linked from the Sycomore site (few roles, mostly Paris; internships).
+
+- name: Epsilon SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.eurizoncapital.com/it-IT
+  active: true
+  notes: epsilonsgr.it redirects to Eurizon Capital, which has no job list (see the Eurizon entry).
+
+- name: Alken Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.alken-am.com/
+  active: true
+  notes: No careers link, vacancy list or ATS on the site.
+
+- name: Banor SIM
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.banorsim.it/
+  active: true
+  notes: Site answered 502 through the proxy; no careers page seen.

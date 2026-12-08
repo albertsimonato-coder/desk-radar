@@ -22,11 +22,27 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Quantuma | advisory | 2 | |
+| Close Brothers Corporate Finance | boutique | 2 | |
+| Trinity Corporate Finance | boutique | 2 | |
+| Sabre Capital | boutique | 2 | |
+| Hampleton Partners | boutique | 2 | |
+| Gambit Corporate Finance | boutique | 2 | |
+| Harwood Capital | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| BC Partners | asset_manager | 2 | |
+| Montagu Private Equity | asset_manager | 2 | |
+| Lyceum Capital | asset_manager | 2 | |
+| Pollen Street Capital | asset_manager | 2 | |
+| Centerbridge Partners | asset_manager | 2 | |
+| Brookfield Asset Management | asset_manager | 2 | |
+| Blue Owl Capital | asset_manager | 2 | |
+| Sagard | asset_manager | 2 | |
+| Pantheon Ventures | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,44 +55,38 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| IMC Trading | prop_trading | 2 | |
+| Cantor Fitzgerald Europe | bank | 2 | |
+| Investec Capital | boutique | 2 | |
+| Equiduct | exchange | 2 | |
+| SIX Digital Exchange | exchange | 2 | |
+| Tradeweb Markets | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Noble Group | commodities | 2 | |
+| Centrica Energy | commodities | 2 | |
+| Taurus Petroleum | commodities | 2 | |
+| Sinochem | commodities | 2 | |
+| Cosco Shipping Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sustainalytics | corporate | 2 | |
-| Prudential Regulation Authority | corporate | 2 | |
-| SWIFT | corporate | 2 | |
-| Visa Europe | corporate | 2 | |
-| Mastercard | corporate | 2 | |
-| Gallagher | corporate | 2 | |
+| Moody's Investors Service | corporate | 2 | |
+| Egan-Jones | corporate | 2 | |
+| Creditreform Rating | corporate | 2 | |
+| Cerved Rating Agency | corporate | 2 | |
+| Banco de España | corporate | 2 | |
+| European Securities and Markets Authority | corporate | 2 | |
+| AMF | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| UBS Asset Management | asset_manager | 2 |  |
-| DNCA Finance | asset_manager | 2 |  |
-| La Française | asset_manager | 2 |  |
-| Moneta Asset Management | asset_manager | 2 |  |
-| Fideuram Asset Management | asset_manager | 2 |  |
-| Stenham | asset_manager | 2 |  |
-| Rahn+Bodmer | asset_manager | 2 |  |
-| Winton Group | asset_manager | 2 |  |
-| Gonet | asset_manager | 2 |  |
-| Union Investment | asset_manager | 2 | |
-| Brewin Dolphin | asset_manager | 2 | |
-| Sarasin & Partners | asset_manager | 2 | |
-| Sycomore Asset Management | asset_manager | 2 | |
-| Epsilon SGR | asset_manager | 2 | |
-| Alken Asset Management | asset_manager | 2 | |
-| Banor SIM | asset_manager | 2 | |
 | Arca Fondi SGR | asset_manager | 2 | |
 | Ostrum Asset Management | asset_manager | 2 | |
 | Tobam | asset_manager | 2 | |
@@ -87,6 +97,8 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Sloane Robinson | asset_manager | 2 | |
 | Crabel Capital | asset_manager | 2 | |
 | Cubist Systematic Strategies | asset_manager | 2 | |
+| Mediolanum | asset_manager | 2 | |
+| Nordea Asset Management | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -121,6 +133,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Brunswick Group | advisory | 2 | |
 | FGS Global | advisory | 2 | |
 | Novantas | advisory | 2 | |
+| Finastra | corporate | 2 | |
+| Temenos | corporate | 2 | |
+| Quantexa | corporate | 2 | |
+| Zanders Treasury | advisory | 2 | |
+| Elixirr | advisory | 2 | |
 
 ## Processed
 
@@ -897,3 +914,26 @@ registry" means it was there before.
 | Euronav | 2026-12-07 | manual (now CMB.TECH, spontaneous-application form only) |
 | Verbund | 2026-12-07 | manual (careers URLs 404 / 502) |
 | Kuwait Petroleum International | 2026-12-07 | manual (no job list or ATS link) |
+| Noble Group | 2026-12-08 | manual (wound down, no careers page) |
+| Sustainalytics | 2026-12-08 | live (Workday on the Morningstar site, 150 postings, 2 in scope) |
+| Prudential Regulation Authority | 2026-12-08 | live (Oracle HCM on the Bank of England site, 18 postings, 0 in scope) |
+| SWIFT | 2026-12-08 | manual (403 / 502, no feed) |
+| Visa Europe | 2026-12-08 | manual (403 and connection reset, Workday guesses 404) |
+| Mastercard | 2026-12-08 | live (Workday, 479 postings, 3 in scope) |
+| Gallagher | 2026-12-08 | live (iCIMS/Jibe API, ~1,160 postings, 217 in scope) |
+| UBS Asset Management | 2026-12-08 | already in registry (hires on the UBS portal, entry UBS) |
+| DNCA Finance | 2026-12-08 | manual (static careers page, no feed) |
+| La Française | 2026-12-08 | manual (TLS hostname mismatch) |
+| Moneta Asset Management | 2026-12-08 | manual (connection reset, no careers page) |
+| Fideuram Asset Management | 2026-12-08 | manual (502, no vacancy list) |
+| Stenham | 2026-12-08 | manual (no careers section) |
+| Rahn+Bodmer | 2026-12-08 | manual (rexx portal filled by JavaScript, no feed) |
+| Winton Group | 2026-12-08 | already in registry (entry Winton, Greenhouse) |
+| Gonet | 2026-12-08 | manual (TLS verification fails) |
+| Union Investment | 2026-12-08 | manual (careers 404 / 502, Frankfurt anyway) |
+| Brewin Dolphin | 2026-12-08 | already in registry (now RBC Wealth Management UK, hires on jobs.rbc.com, entry RBC) |
+| Sarasin & Partners | 2026-12-08 | manual (static join-us page, no feed) |
+| Sycomore Asset Management | 2026-12-08 | live (SmartRecruiters, 2 postings, 1 in scope) |
+| Epsilon SGR | 2026-12-08 | manual (redirects to Eurizon, no job list) |
+| Alken Asset Management | 2026-12-08 | manual (no careers page) |
+| Banor SIM | 2026-12-08 | manual (site 502) |

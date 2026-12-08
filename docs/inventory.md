@@ -1267,3 +1267,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Euronav | Now CMB.TECH; careers page has only a Recruitee spontaneous-application form. | No vacancy list. |
 | Verbund | Careers URLs 404, karriere.verbund.com 502. | No ATS found. |
 | Kuwait Petroleum International | WordPress careers page without a job list. | No vacancy list. |
+
+## Added on 2026-12-08 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Noble Group through Alken Asset Management and Banor SIM (Tiers 5 to 7; Tier 3 stays dropped). Three rows were already in the registry and did not use a slot: UBS Asset Management (hires on the UBS portal, entry UBS), Winton Group (entry Winton) and Brewin Dolphin (now RBC Wealth Management UK, hires on jobs.rbc.com, entry RBC). Plain HTTP only. "Postings" is the raw count the board returned; "In scope" is what survived the scope filter. After processing, 39 rows were left in the tier tables, so 40 new candidates were appended across Tiers 1, 2, 4, 5, 6, 7 and 8.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Sustainalytics | workday | `morningstar` / wd5 / `morningstar` | 150 | 2 | Sustainalytics hires on the Morningstar Workday site; Workday answered 429 several times but succeeded after retries. |
+| Prudential Regulation Authority | custom `oracle` | `eoff.fa.em1.ukg.oraclecloud.com` / `CX_1001` | 18 | 0 | Bank of England Oracle HCM site. |
+| Mastercard | workday | `mastercard` / wd1 / `CorporateCareers` | 479 | 3 | Only city-level location facets, so the scope filter does the narrowing. |
+| Gallagher | custom `jibe` | `jobs.ajg.com` | ~1,160 | 217 | iCIMS/Jibe; mostly insurance broking roles. |
+| Sycomore Asset Management | smartrecruiters | `SycomoreAssetManagement` | 2 | 1 | Paris internship posting. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Noble Group | Wound down and restructured; no careers page. | No careers page. |
+| SWIFT | swift.com answers 403, careers.swift.com 502. | Bot protection / unreachable. |
+| Visa Europe | visa.com 403, jobs.visa.com connection reset; Workday guesses 404. | Bot protection. |
+| DNCA Finance | Static careers page, no job list or ATS link. | No vacancy list. |
+| La Française | TLS hostname mismatch. | Unreachable. |
+| Moneta Asset Management | moneta-am.com resets the connection; no careers link on moneta.fr. | Unreachable. |
+| Fideuram Asset Management | fideuramassetmanagement.lu answers 502; fideuram.it has no job list. | Unreachable / no list. |
+| Stenham | Site redirects to a disclaimer; no careers section. | No careers page. |
+| Rahn+Bodmer | rexx portal whose list is filled by JavaScript. | JavaScript only. |
+| Gonet | TLS verification fails. | Unreachable. |
+| Union Investment | Careers 404 / 502; Frankfurt-based. | Out of geography, no feed. |
+| Sarasin & Partners | Static join-us page. | No vacancy list. |
+| Epsilon SGR | Redirects to Eurizon Capital, which has no job list. | No vacancy list. |
+| Alken Asset Management | No careers link on the site. | No careers page. |
+| Banor SIM | Site answered 502 through the proxy. | Unreachable; retry later. |
