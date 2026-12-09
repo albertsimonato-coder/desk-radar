@@ -8233,3 +8233,172 @@
   careers_url: https://www.banorsim.it/
   active: true
   notes: Site answered 502 through the proxy; no careers page seen.
+
+# ---- Added 2026-12-09 (evening routine) ---------------------------------------
+# Valuation and advisory boutiques, private equity, exchanges, commodities, ratings, asset managers
+- name: Quantuma
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    rss_url: https://careers.k3advisorygroup.com/jobs.rss
+    job_url_pattern: "careers\\.k3advisorygroup\\.com/jobs/"
+  careers_url: https://careers.k3advisorygroup.com/
+  active: true
+  notes: Quantuma is part of K3 Advisory Group; its Teamtailor career site publishes a jobs.rss feed (all group roles, mostly UK; the scope filter narrows them).
+
+- name: Trinity Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.trinitycf.com/
+  active: true
+  notes: trinitycf.com is a parked domain and the firm's own site answered 502 through the proxy; no careers page or ATS found.
+
+- name: Sabre Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.sabrecapital.co.uk/
+  active: true
+  notes: Site answered 502 through the proxy; web search found no careers page or open roles.
+
+- name: Hampleton Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.hampletonpartners.com/careers/
+  active: true
+  notes: Static careers page (analyst internship in Frankfurt, apply by email); no vacancy list or ATS. Frankfurt is out of the target cities.
+
+- name: Gambit Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.gambit-cf.com/
+  active: true
+  notes: Site answered 502 through the proxy; third-party listings show no open roles.
+
+- name: Harwood Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.harwoodcapital.co.uk/
+  active: true
+  notes: Static site with no careers link, vacancy list or ATS.
+
+- name: BC Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bcpartners.com/careers
+  active: true
+  notes: The /careers URL redirects to the homepage (WordPress, no job list, no ATS link).
+
+- name: Lyceum Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lyceumcapital.com/
+  active: true
+  notes: Site returns a 114-byte JavaScript shell; no readable careers page. (The Ashby board named lyceum belongs to an unrelated Berlin company.)
+
+- name: Centerbridge Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.centerbridge.com/culture-and-careers
+  active: true
+  notes: Culture and Careers page has an Open Roles block rendered by JavaScript; only a careers@ email is in the HTML.
+
+- name: Sagard
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sagard.com/real-estate/careers/
+  active: true
+  notes: Careers pages are static; the Portage Greenhouse board (portagecareers) answers 404, so no feed.
+
+- name: Equiduct
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.equiduct.com/careers/
+  active: true
+  notes: WordPress site; the one vacancy (Head of France) is a plain page without JSON-LD and the sitemap/index reader returned zero postings; no feed or ATS.
+
+- name: Taurus Petroleum
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.taurus-petroleum.com/
+  active: true
+  notes: Site answered 502 through the proxy; web search found no careers page.
+
+- name: Sinochem
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.sinochem.com/
+  active: true
+  notes: sinochem.com/en answers 403 to non-browser clients; Chinese state group, no European finance portal found.
+
+- name: Cosco Shipping Trading
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.cosco-shipping-trading.com/
+  active: true
+  notes: Site answered 502 through the proxy; only third-party listings for other COSCO entities found.
+
+- name: Egan-Jones
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://egan-jones.com/careers
+  active: true
+  notes: Careers page is a JavaScript single-page app with a careers@ email; no job feed. US-based.
+
+- name: Creditreform Rating
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.creditreform-rating.de/
+  active: true
+  notes: Site answers 401 to non-browser clients; Neuss (Germany) based.
+
+- name: Cerved Rating Agency
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: cerved
+    wd: wd3
+    site: Cerved
+  careers_url: https://www.cerved.com/lavora-con-noi
+  active: true
+  notes: Cerved Rating Agency hires on the Cerved Group Workday site (cerved.wd3.myworkdayjobs.com/Cerved), Italy only; Workday answers 429 when hit repeatedly.
+
+- name: Banco de España
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/convocatorias-empleo/
+  active: true
+  notes: Static pages listing public-competition calls (convocatorias) in Spanish; no feed, and Madrid is outside the target cities.
+
+- name: AMF
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.amf-france.org/fr/lamf/recrutement
+  active: true
+  notes: Recruitment page shows 'access temporarily unavailable' (security maintenance); static page, no ATS found.
+
+- name: Arca Fondi SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.arcafondi.it/
+  active: true
+  notes: Site is a Salesforce community (490 KB shell); no careers link in the HTML and guessed career paths answer 404.

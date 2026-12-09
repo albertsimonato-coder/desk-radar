@@ -22,27 +22,25 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Quantuma | advisory | 2 | |
-| Close Brothers Corporate Finance | boutique | 2 | |
-| Trinity Corporate Finance | boutique | 2 | |
-| Sabre Capital | boutique | 2 | |
-| Hampleton Partners | boutique | 2 | |
-| Gambit Corporate Finance | boutique | 2 | |
-| Harwood Capital | boutique | 2 | |
+| Dowgate Capital | boutique | 2 | |
+| Allenby Capital | boutique | 2 | |
+| Rothschild Martin Maurel | boutique | 2 | |
+| Ambrosetti | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| BC Partners | asset_manager | 2 | |
-| Montagu Private Equity | asset_manager | 2 | |
-| Lyceum Capital | asset_manager | 2 | |
-| Pollen Street Capital | asset_manager | 2 | |
-| Centerbridge Partners | asset_manager | 2 | |
-| Brookfield Asset Management | asset_manager | 2 | |
-| Blue Owl Capital | asset_manager | 2 | |
-| Sagard | asset_manager | 2 | |
-| Pantheon Ventures | asset_manager | 2 | |
+| Churchill Asset Management | asset_manager | 2 | |
+| Chequers Capital | asset_manager | 2 | |
+| Vision Capital | asset_manager | 2 | |
+| Gilde Buy Out Partners | asset_manager | 2 | |
+| Aurelius | asset_manager | 2 | |
+| Omnes Capital | asset_manager | 2 | |
+| Weinberg Capital Partners | asset_manager | 2 | |
+| Montefiore Investment | asset_manager | 2 | |
+| Seven2 | asset_manager | 2 | |
+| Latour Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -55,39 +53,35 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| IMC Trading | prop_trading | 2 | |
-| Cantor Fitzgerald Europe | bank | 2 | |
-| Investec Capital | boutique | 2 | |
-| Equiduct | exchange | 2 | |
-| SIX Digital Exchange | exchange | 2 | |
-| Tradeweb Markets | exchange | 2 | |
+| Turquoise Global Holdings | exchange | 2 | |
+| Baymarkets | exchange | 2 | |
+| Spectron | bank | 2 | |
+| Leonteq | bank | 2 | |
+| Banca Finnat | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Centrica Energy | commodities | 2 | |
-| Taurus Petroleum | commodities | 2 | |
-| Sinochem | commodities | 2 | |
-| Cosco Shipping Trading | commodities | 2 | |
+| Petraco | commodities | 2 | |
+| Ocean Network Express | commodities | 2 | |
+| Sucres et Denrées | commodities | 2 | |
+| Argor-Heraeus | commodities | 2 | |
+| Valcambi | commodities | 2 | |
+| Metinvest | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Moody's Investors Service | corporate | 2 | |
-| Egan-Jones | corporate | 2 | |
-| Creditreform Rating | corporate | 2 | |
-| Cerved Rating Agency | corporate | 2 | |
-| Banco de España | corporate | 2 | |
-| European Securities and Markets Authority | corporate | 2 | |
-| AMF | corporate | 2 | |
+| ARC Ratings | corporate | 2 | |
+| Prometeia | corporate | 2 | |
+| Autorité de contrôle prudentiel et de résolution | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Arca Fondi SGR | asset_manager | 2 | |
 | Ostrum Asset Management | asset_manager | 2 | |
 | Tobam | asset_manager | 2 | |
 | Ofi Invest | asset_manager | 2 | |
@@ -99,6 +93,13 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Cubist Systematic Strategies | asset_manager | 2 | |
 | Mediolanum | asset_manager | 2 | |
 | Nordea Asset Management | asset_manager | 2 | |
+| Lyxor | asset_manager | 2 | |
+| GAM Systematic | asset_manager | 2 | |
+| Quaestio Capital | asset_manager | 2 | |
+| Oxford Asset Management | asset_manager | 2 | |
+| Kleinwort Hambros | asset_manager | 2 | |
+| Man FRM | asset_manager | 2 | |
+| Bellevue Group | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -138,6 +139,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Quantexa | corporate | 2 | |
 | Zanders Treasury | advisory | 2 | |
 | Elixirr | advisory | 2 | |
+| Nomisma | advisory | 2 | |
+| Begbies Traynor | advisory | 2 | |
+| Cooper Parry | advisory | 2 | |
+| Baker Tilly | advisory | 2 | |
+| Moore Kingston Smith | advisory | 2 | |
 
 ## Processed
 
@@ -937,3 +943,37 @@ registry" means it was there before.
 | Epsilon SGR | 2026-12-08 | manual (redirects to Eurizon, no job list) |
 | Alken Asset Management | 2026-12-08 | manual (no careers page) |
 | Banor SIM | 2026-12-08 | manual (site 502) |
+| Quantuma | 2026-12-09 | live (Teamtailor RSS feed via sitemap adapter, 11 postings kept) |
+| Cerved Rating Agency | 2026-12-09 | live (Workday cerved/Cerved, 4 in scope; Workday rate-limits with 429) |
+| Trinity Corporate Finance | 2026-12-09 | manual (parked domain / site 502) |
+| Sabre Capital | 2026-12-09 | manual (site 502, no careers page found) |
+| Hampleton Partners | 2026-12-09 | manual (static careers page, Frankfurt internship by email) |
+| Gambit Corporate Finance | 2026-12-09 | manual (site 502) |
+| Harwood Capital | 2026-12-09 | manual (static site, no careers page) |
+| BC Partners | 2026-12-09 | manual (no careers page, redirects to homepage) |
+| Lyceum Capital | 2026-12-09 | manual (JavaScript shell site) |
+| Centerbridge Partners | 2026-12-09 | manual (Open Roles block rendered by JavaScript) |
+| Sagard | 2026-12-09 | manual (static careers pages; Portage Greenhouse board 404) |
+| Equiduct | 2026-12-09 | manual (single plain vacancy page, no feed; reader returned 0 postings) |
+| Taurus Petroleum | 2026-12-09 | manual (site 502) |
+| Sinochem | 2026-12-09 | manual (403 to non-browser clients) |
+| Cosco Shipping Trading | 2026-12-09 | manual (site 502) |
+| Egan-Jones | 2026-12-09 | manual (JavaScript single-page app, no feed) |
+| Creditreform Rating | 2026-12-09 | manual (401 to non-browser clients) |
+| Banco de España | 2026-12-09 | manual (static convocatorias pages, Spain only) |
+| AMF | 2026-12-09 | manual (recruitment page down for maintenance, no ATS) |
+| Arca Fondi SGR | 2026-12-09 | manual (Salesforce community shell, no careers link) |
+| Close Brothers Corporate Finance | 2026-12-09 | already in registry (entry Close Brothers, manual) |
+| Montagu Private Equity | 2026-12-09 | already in registry (entry Montagu, manual) |
+| Pollen Street Capital | 2026-12-09 | already in registry (entry Pollen Street, manual) |
+| Brookfield Asset Management | 2026-12-09 | already in registry (entry Brookfield, live on Workday) |
+| Blue Owl Capital | 2026-12-09 | already in registry (entry Blue Owl, manual) |
+| Pantheon Ventures | 2026-12-09 | already in registry (entry Pantheon, live on Greenhouse) |
+| IMC Trading | 2026-12-09 | already in registry (entry IMC, live on Greenhouse) |
+| Cantor Fitzgerald Europe | 2026-12-09 | already in registry (entry Cantor Fitzgerald, manual) |
+| Investec Capital | 2026-12-09 | already in registry (entry Investec, manual) |
+| SIX Digital Exchange | 2026-12-09 | already in registry (hires on the SIX Group portal, entry SIX Group) |
+| Tradeweb Markets | 2026-12-09 | already in registry (entry Tradeweb, manual) |
+| Centrica Energy | 2026-12-09 | already in registry (entry Centrica, live on Workday) |
+| Moody's Investors Service | 2026-12-09 | already in registry (entry Moody's, live) |
+| European Securities and Markets Authority | 2026-12-09 | already in registry (entry ESMA, manual) |

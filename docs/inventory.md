@@ -1299,3 +1299,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Epsilon SGR | Redirects to Eurizon Capital, which has no job list. | No vacancy list. |
 | Alken Asset Management | No careers link on the site. | No careers page. |
 | Banor SIM | Site answered 502 through the proxy. | Unreachable; retry later. |
+
+## Added on 2026-12-09 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Quantuma through Arca Fondi SGR (Tiers 1, 2, 4, 5, 6 and 7; Tier 3 stays dropped). Fourteen rows were already in the registry and did not use a slot: Close Brothers Corporate Finance, Montagu, Pollen Street, Brookfield, Blue Owl, Pantheon, IMC, Cantor Fitzgerald Europe, Investec Capital, SIX Digital Exchange (SIX Group portal), Tradeweb, Centrica Energy, Moody's Investors Service and ESMA. Plain HTTP only. "Postings" is what the source returned and was kept after the scope filter; where the log only prints the kept rows the raw count is not known. After processing, 45 rows were left in the tier tables, so 40 new candidates were appended across Tiers 1, 2, 4, 5, 6, 7 and 8.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Quantuma | sitemap (RSS) | `https://careers.k3advisorygroup.com/jobs.rss` | 11 | 11 | Teamtailor career site of K3 Advisory Group (Quantuma's parent); UK-heavy, mostly non-finance roles. |
+| Cerved Rating Agency | workday | `cerved` / wd3 / `Cerved` | 4 | 4 | Cerved Group Workday site; Italy only. Workday answered 429 repeatedly on detail pages, retries succeeded. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Trinity Corporate Finance | trinitycf.com is parked; the firm's own site answered 502. | Unreachable. |
+| Sabre Capital | Site answered 502; no careers page found by search. | Unreachable. |
+| Hampleton Partners | Static careers page (Frankfurt internship by email). | No vacancy list. |
+| Gambit Corporate Finance | Site answered 502. | Unreachable. |
+| Harwood Capital | Static site with no careers link. | No careers page. |
+| BC Partners | /careers redirects to the homepage; no job list or ATS. | No careers page. |
+| Lyceum Capital | 114-byte JavaScript shell; the Ashby board `lyceum` belongs to an unrelated company. | JavaScript only. |
+| Centerbridge Partners | Open Roles block rendered by JavaScript; careers@ email only. | JavaScript only. |
+| Sagard | Static careers pages; Portage Greenhouse board answers 404. | No feed. |
+| Equiduct | One plain WordPress vacancy page (Head of France) without JSON-LD; the sitemap reader returned 0 postings. | No feed. |
+| Taurus Petroleum | Site answered 502; search found no careers page. | Unreachable. |
+| Sinochem | sinochem.com/en answers 403. | Bot protection. |
+| Cosco Shipping Trading | Site answered 502; only third-party listings for other COSCO entities. | Unreachable. |
+| Egan-Jones | JavaScript single-page app, careers@ email only. | JavaScript only. |
+| Creditreform Rating | Site answers 401 to non-browser clients. | Bot protection. |
+| Banco de España | Static convocatorias pages in Spanish; Madrid is outside target cities. | No feed, out of geography. |
+| AMF | Recruitment page shows a maintenance notice; no ATS link. | Unreachable / no list. |
+| Arca Fondi SGR | Salesforce community shell; no careers link, guessed paths 404. | No careers page found. |
