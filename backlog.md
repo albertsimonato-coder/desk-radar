@@ -22,25 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Dowgate Capital | boutique | 2 | |
-| Allenby Capital | boutique | 2 | |
-| Rothschild Martin Maurel | boutique | 2 | |
-| Ambrosetti | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Churchill Asset Management | asset_manager | 2 | |
-| Chequers Capital | asset_manager | 2 | |
-| Vision Capital | asset_manager | 2 | |
-| Gilde Buy Out Partners | asset_manager | 2 | |
-| Aurelius | asset_manager | 2 | |
-| Omnes Capital | asset_manager | 2 | |
-| Weinberg Capital Partners | asset_manager | 2 | |
-| Montefiore Investment | asset_manager | 2 | |
-| Seven2 | asset_manager | 2 | |
-| Latour Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -53,17 +39,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Turquoise Global Holdings | exchange | 2 | |
-| Baymarkets | exchange | 2 | |
-| Spectron | bank | 2 | |
-| Leonteq | bank | 2 | |
-| Banca Finnat | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Petraco | commodities | 2 | |
 | Ocean Network Express | commodities | 2 | |
 | Sucres et Denrées | commodities | 2 | |
 | Argor-Heraeus | commodities | 2 | |
@@ -977,3 +957,23 @@ registry" means it was there before.
 | Centrica Energy | 2026-12-09 | already in registry (entry Centrica, live on Workday) |
 | Moody's Investors Service | 2026-12-09 | already in registry (entry Moody's, live) |
 | European Securities and Markets Authority | 2026-12-09 | already in registry (entry ESMA, manual) |
+| Dowgate Capital | 2026-12-10 | manual (Five-page WordPress site, no careers or vacancies page) |
+| Allenby Capital | 2026-12-10 | manual (Three-page site, no careers page) |
+| Rothschild Martin Maurel | 2026-12-10 | manual (Hires on the Rothschild & Co careers site, which answers 403 (Cloudflare challenge) to plain HTTP) |
+| Ambrosetti | 2026-12-10 | manual (Static job-opportunities page with no vacancy list or ATS; login-only application flow) |
+| Churchill Asset Management | 2026-12-10 | manual (Five-page WordPress site, no careers page (roles sit on the Nuveen portal)) |
+| Chequers Capital | 2026-12-10 | manual (Static site, no careers page) |
+| Vision Capital | 2026-12-10 | manual (visioncapital.com answers 410 Gone) |
+| Gilde Buy Out Partners | 2026-12-10 | manual (Rebranded Rivean Capital; five-page site with no careers page) |
+| Omnes Capital | 2026-12-10 | manual (Careers page only links to the firm's LinkedIn jobs page (not scraped)) |
+| Weinberg Capital Partners | 2026-12-10 | manual (Static site, no careers page) |
+| Montefiore Investment | 2026-12-10 | manual (Static Talents page with an application form, no vacancy list) |
+| Seven2 | 2026-12-10 | manual (Static Talents section, no vacancy list or ATS) |
+| Latour Capital | 2026-12-10 | manual (Site did not answer; search found no careers page) |
+| Turquoise Global Holdings | 2026-12-10 | manual (Part of LSEG (LSEG Workday entry already live); turquoise.plus did not answer) |
+| Baymarkets | 2026-12-10 | manual (Four-page press-release site, no careers page) |
+| Spectron | 2026-12-10 | manual (Small static site, no careers page or ATS link) |
+| Leonteq | 2026-12-10 | manual (Open-positions page is a 4 KB JavaScript shell with no feed) |
+| Banca Finnat | 2026-12-10 | manual (Recruitment desk is a CV upload form, no vacancy list) |
+| Petraco | 2026-12-10 | manual (114-byte JavaScript shell, no careers page reachable) |
+| Aurelius | 2026-12-10 | live (Workday, 18 postings, 1 in scope) |

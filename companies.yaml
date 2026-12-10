@@ -8402,3 +8402,169 @@
   careers_url: https://www.arcafondi.it/
   active: true
   notes: Site is a Salesforce community (490 KB shell); no careers link in the HTML and guessed career paths answer 404.
+
+# ---- Added 2026-12-10 (evening routine) ---------------------------------------
+# Valuation and advisory boutiques, private equity, exchanges, banks, commodities
+- name: Aurelius
+  priority: 2
+  group: asset_manager
+  ats: workday
+  config:
+    tenant: aureliusinvest
+    wd: wd3
+    site: AURELIUS
+  careers_url: https://career.aurelius-group.com/
+  active: true
+  notes: Aurelius Group career site (WordPress) links to its Workday board aureliusinvest.wd3.myworkdayjobs.com/AURELIUS; London, Munich, Luxembourg and Milan offices.
+
+- name: Dowgate Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://dowgatecapital.co.uk/
+  active: true
+  notes: Corporate broker (London). Five-page WordPress site with no careers or vacancies page; nothing to scan.
+
+- name: Allenby Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.allenbycapital.com/
+  active: true
+  notes: AIM adviser and broker (London). Three-page site without a careers page; nothing to scan.
+
+- name: Rothschild Martin Maurel
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.rothschildandco.com/en-fr/careers/experienced-professionals/vacancies/
+  active: true
+  notes: Hires on the Rothschild & Co careers site, which answers 403 (Cloudflare challenge) to non-browser clients.
+
+- name: Ambrosetti
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.ambrosetti.eu/en/work-with-us/job-opportunities/
+  active: true
+  notes: The European House - Ambrosetti; job-opportunities page is a static text page with no vacancy list or ATS, login-only application flow.
+
+- name: Churchill Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.churchillam.com/
+  active: true
+  notes: Nuveen affiliate (New York, London). Five-page WordPress site with no careers page; roles sit on the Nuveen portal.
+
+- name: Chequers Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.chequerscapital.com/
+  active: true
+  notes: Paris buy-out firm. Static site with no careers page or job feed.
+
+- name: Vision Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.visioncapital.com/
+  active: true
+  notes: Domain answers 410 Gone; no careers page found.
+
+- name: Gilde Buy Out Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://riveancapital.com/
+  active: true
+  notes: Rebranded as Rivean Capital; five-page WordPress site with no careers page or job feed.
+
+- name: Omnes Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.omnescapital.com/culture-and-careers
+  active: true
+  notes: Careers page only links to the firm's LinkedIn jobs page (not scraped); no own feed or ATS.
+
+- name: Weinberg Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.weinbergcapital.com/
+  active: true
+  notes: Static site with no careers page or job feed.
+
+- name: Montefiore Investment
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://montefiore.eu/talents/
+  active: true
+  notes: Talents page is a static text page with an application form; no vacancy list or ATS.
+
+- name: Seven2
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.seven2.eu/
+  active: true
+  notes: Talents section is static; no vacancy list or ATS.
+
+- name: Latour Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.latour-capital.com/
+  active: true
+  notes: Site did not answer (connection failed) and no careers page was found by search.
+
+- name: Turquoise Global Holdings
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.turquoise.plus/
+  active: true
+  notes: Turquoise is part of LSEG (hires on the LSEG Workday site, already in the registry); turquoise.plus did not answer.
+
+- name: Baymarkets
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.baymarkets.com/
+  active: true
+  notes: Four-page site (press releases only) with no careers page; part of the SIX group since 2026 announcement.
+
+- name: Spectron
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.spectron.co.uk/
+  active: true
+  notes: Small commodities broker site (13 KB); no careers page or ATS link.
+
+- name: Leonteq
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.leonteq.com/about-us/careers/open-positions
+  active: true
+  notes: Open-positions page is a 4 KB JavaScript shell with no feed in the HTML (Zurich-based).
+
+- name: Banca Finnat
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancafinnat.it/en/services/76/Recruitment-Desk-Institutional-Site
+  active: true
+  notes: Recruitment desk is a CV upload form with no vacancy list.
+
+- name: Petraco
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.petraco.com/
+  active: true
+  notes: Site is a 114-byte JavaScript shell; no careers page reachable.

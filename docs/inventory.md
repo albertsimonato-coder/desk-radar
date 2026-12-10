@@ -1331,3 +1331,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Banco de España | Static convocatorias pages in Spanish; Madrid is outside target cities. | No feed, out of geography. |
 | AMF | Recruitment page shows a maintenance notice; no ATS link. | Unreachable / no list. |
 | Arca Fondi SGR | Salesforce community shell; no careers link, guessed paths 404. | No careers page found. |
+
+## Added on 2026-12-10 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Dowgate Capital through Petraco (Tiers 1, 2, 4, 5 and 6 as they stood; Tier 3 stays dropped). None of the 20 was already in the registry. Plain HTTP only. After processing, 65 rows were left in the tier tables, so no new candidates were appended. Workday answered 429 repeatedly on detail pages (Cloudflare); the adapter's retries kept the list but not every detail.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Aurelius | workday | `aureliusinvest` / wd3 / `AURELIUS` | 18 | 1 | Linked from career.aurelius-group.com; mostly operating-partner and practice roles, few in target scope. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Dowgate Capital | Five-page WordPress site, no careers or vacancies page. | No careers page. |
+| Allenby Capital | Three-page site, no careers page. | No careers page. |
+| Rothschild Martin Maurel | Hires on the Rothschild & Co careers site, which answers 403 (Cloudflare challenge) to plain HTTP. | Bot protection. |
+| Ambrosetti | Static job-opportunities page with no vacancy list or ATS; login-only application flow. | No feed. |
+| Churchill Asset Management | Five-page WordPress site, no careers page (roles sit on the Nuveen portal). | No careers page. |
+| Chequers Capital | Static site, no careers page. | No careers page. |
+| Vision Capital | visioncapital.com answers 410 Gone. | Unreachable. |
+| Gilde Buy Out Partners | Rebranded Rivean Capital; five-page site with no careers page. | No careers page. |
+| Omnes Capital | Careers page only links to the firm's LinkedIn jobs page (not scraped). | No feed. |
+| Weinberg Capital Partners | Static site, no careers page. | No careers page. |
+| Montefiore Investment | Static Talents page with an application form, no vacancy list. | No vacancy list. |
+| Seven2 | Static Talents section, no vacancy list or ATS. | No vacancy list. |
+| Latour Capital | Site did not answer; search found no careers page. | Unreachable. |
+| Turquoise Global Holdings | Part of LSEG (LSEG Workday entry already live); turquoise.plus did not answer. | Unreachable; covered by LSEG. |
+| Baymarkets | Four-page press-release site, no careers page. | No careers page. |
+| Spectron | Small static site, no careers page or ATS link. | No careers page. |
+| Leonteq | Open-positions page is a 4 KB JavaScript shell with no feed. | JavaScript only. |
+| Banca Finnat | Recruitment desk is a CV upload form, no vacancy list. | No vacancy list. |
+| Petraco | 114-byte JavaScript shell, no careers page reachable. | JavaScript only. |
