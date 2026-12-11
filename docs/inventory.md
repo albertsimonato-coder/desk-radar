@@ -1363,3 +1363,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Leonteq | Open-positions page is a 4 KB JavaScript shell with no feed. | JavaScript only. |
 | Banca Finnat | Recruitment desk is a CV upload form, no vacancy list. | No vacancy list. |
 | Petraco | 114-byte JavaScript shell, no careers page reachable. | JavaScript only. |
+
+## Added on 2026-12-11 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Ocean Network Express through Bain & Company (Tiers 5, 6, 7 and 8 as they stood; Tier 3 stays dropped). Nine rows were already in the registry and did not use a slot: Sucres et Denrées (Sucden), the ACPR (Banque de France), Cubist (Point72), Mediolanum (Banca Mediolanum), Nordea Asset Management (Nordea), Lyxor (Amundi), GAM Systematic (GAM), Kleinwort Hambros (Union Bancaire Privée) and Man FRM (Man Group). Plain HTTP only. After processing, 36 rows were left in the tier tables, so 40 new candidates were appended (Tiers 1, 2, 4, 5, 6, 7, 8).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Ofi Invest | sitemap (listing only) | www.ofi-invest.com/fr/carriere/nos-offres, `index_item_regex`, `fetch_pages: false` | 14 (8 after dedupe) | 2 | Own server-rendered board, Paris and Issy-les-Moulineaux; many internships (stage) and CDIs. Title and city read from the listing. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Ocean Network Express | No ATS link or job list on the 680 KB careers page; careers subdomain answers 502. | JavaScript / unreachable. |
+| Argor-Heraeus | Site resets the connection for plain HTTP clients; no careers page reachable. | Unreachable. |
+| Valcambi | WordPress careers page answers 403 on repeat plain requests; no job feed seen. | Bot protection. |
+| Metinvest | metinvestholding.com careers page is editorial (succession pool, programmes) with no vacancy list; metinvest.com resets the connection. | No vacancy list. |
+| ARC Ratings | Generic join-us page inviting speculative applications. | No vacancy list. |
+| Prometeia | Angular single-page app, no sitemap, no board under the name on Lever, Greenhouse or Workable (Workable answered 429). | JavaScript only. |
+| Ostrum Asset Management | Offers are on recrutement.bpce.fr, a JavaScript app whose robots.txt disallows job paths. | JavaScript only. |
+| Tobam | Static careers page with an editorial block, no job list or ATS link. | No vacancy list. |
+| Groupama Asset Management | Static list of a few offers linking to the Groupama Gan Recrute portal (JavaScript). | JavaScript only. |
+| Montpensier Finance | www host fails TLS; montpensier.com redirects to Montpensier Arbevel, which has no careers page. | No careers page. |
+| Ellipsis Asset Management | One-page 5 KB site. | No careers page. |
+| Sloane Robinson | One-page 3 KB site. | No careers page. |
+| Crabel Capital | Careers page offers only a Future Opportunities talent-community form. | No open positions. |
+| Quaestio Capital | WordPress site; /en/careers is 404; www host has a certificate hostname mismatch. | No careers page. |
+| Oxford Asset Management | Join-us page mentions vacancies and an email address; the WordPress REST API exposes no vacancy type. | No feed. |
+| Bellevue Group | Career page lists no vacancies, spontaneous applications by email. | No vacancy list. |
+| McKinsey & Company | mckinsey.com and its sitemap time out for plain clients. | Bot protection / JavaScript. |
+| Boston Consulting Group | bcg.com answers 403 to non-browser clients, sitemap included. | Bot protection. |
+| Bain & Company | Find-a-role is a JavaScript search; the 3 MB sitemap holds no job URLs. | JavaScript only. |

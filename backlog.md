@@ -22,11 +22,21 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Hannam & Partners | boutique | 2 | |
+| Catalyst Corporate Finance | boutique | 2 | |
+| Banca Leonardo | boutique | 2 | |
+| Sanderson Capital Partners | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Alpha Associates | asset_manager | 2 | |
+| Oquendo Capital | asset_manager | 2 | |
+| Jacobs Holding | asset_manager | 2 | |
+| Cabot Square Capital | asset_manager | 2 | |
+| Bridges Fund Management | asset_manager | 2 | |
+| Generali Real Estate | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,55 +49,52 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Spreadex | bank | 2 | |
+| GFI Group | bank | 2 | |
+| OTC Global Holdings | bank | 2 | |
+| ICE Futures Europe | exchange | 2 | |
+| MTS Markets | exchange | 2 | |
+| Trading Technologies | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ocean Network Express | commodities | 2 | |
-| Sucres et Denrées | commodities | 2 | |
-| Argor-Heraeus | commodities | 2 | |
-| Valcambi | commodities | 2 | |
-| Metinvest | commodities | 2 | |
+| Sahara Energy | commodities | 2 | |
+| Kolmar Group | commodities | 2 | |
+| Sojitz Europe | commodities | 2 | |
+| Wallenius Wilhelmsen | commodities | 2 | |
+| Oxbow Energy | commodities | 2 | |
+| Prax Group | commodities | 2 | |
+| Saras | commodities | 2 | |
+| MSC Mediterranean Shipping | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| ARC Ratings | corporate | 2 | |
-| Prometeia | corporate | 2 | |
-| Autorité de contrôle prudentiel et de résolution | corporate | 2 | |
+| Commission de Surveillance du Secteur Financier | corporate | 2 | |
+| International Swaps and Derivatives Association | corporate | 2 | |
+| European Bank for Reconstruction and Development | corporate | 2 | |
+| Axiom Alternative Investments | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ostrum Asset Management | asset_manager | 2 | |
-| Tobam | asset_manager | 2 | |
-| Ofi Invest | asset_manager | 2 | |
-| Groupama Asset Management | asset_manager | 2 | |
-| Montpensier Finance | asset_manager | 2 | |
-| Ellipsis Asset Management | asset_manager | 2 | |
-| Sloane Robinson | asset_manager | 2 | |
-| Crabel Capital | asset_manager | 2 | |
-| Cubist Systematic Strategies | asset_manager | 2 | |
-| Mediolanum | asset_manager | 2 | |
-| Nordea Asset Management | asset_manager | 2 | |
-| Lyxor | asset_manager | 2 | |
-| GAM Systematic | asset_manager | 2 | |
-| Quaestio Capital | asset_manager | 2 | |
-| Oxford Asset Management | asset_manager | 2 | |
-| Kleinwort Hambros | asset_manager | 2 | |
-| Man FRM | asset_manager | 2 | |
-| Bellevue Group | asset_manager | 2 | |
+| DNCA Investments | asset_manager | 2 | |
+| H2O Asset Management | asset_manager | 2 | |
+| Eleva Capital | asset_manager | 2 | |
+| Notz Stucki | asset_manager | 2 | |
+| Pelham Capital | asset_manager | 2 | |
+| Rubrics Asset Management | asset_manager | 2 | |
+| Hermes Investment Management | asset_manager | 2 | |
+| Montrose Capital | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| McKinsey & Company | advisory | 2 | |
-| Boston Consulting Group | advisory | 2 | |
-| Bain & Company | advisory | 2 | |
 | Oliver Wyman | advisory | 2 | Financial services practice |
 | Roland Berger | advisory | 2 | |
 | L.E.K. Consulting | advisory | 2 | |
@@ -124,6 +131,10 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Cooper Parry | advisory | 2 | |
 | Baker Tilly | advisory | 2 | |
 | Moore Kingston Smith | advisory | 2 | |
+| Wavestone | advisory | 2 | |
+| Management Solutions | advisory | 2 | |
+| Hymans Robertson | advisory | 2 | |
+| SimCorp | corporate | 2 | |
 
 ## Processed
 
@@ -977,3 +988,32 @@ registry" means it was there before.
 | Banca Finnat | 2026-12-10 | manual (Recruitment desk is a CV upload form, no vacancy list) |
 | Petraco | 2026-12-10 | manual (114-byte JavaScript shell, no careers page reachable) |
 | Aurelius | 2026-12-10 | live (Workday, 18 postings, 1 in scope) |
+| Ocean Network Express | 2026-12-11 | manual (careers page has no ATS link or job list; careers subdomain 502) |
+| Sucres et Denrées | 2026-12-11 | already in registry (Sucden, entry Sucden) |
+| Argor-Heraeus | 2026-12-11 | manual (site resets plain HTTP clients) |
+| Valcambi | 2026-12-11 | manual (careers page answers 403 to plain clients) |
+| Metinvest | 2026-12-11 | manual (editorial careers page, no vacancy list; main site resets connection) |
+| ARC Ratings | 2026-12-11 | manual (generic join-us page, no vacancy list) |
+| Prometeia | 2026-12-11 | manual (Angular single-page app, no feed) |
+| Autorité de contrôle prudentiel et de résolution | 2026-12-11 | already in registry (part of Banque de France, entry Banque de France) |
+| Ostrum Asset Management | 2026-12-11 | manual (BPCE group JavaScript portal, no feed) |
+| Tobam | 2026-12-11 | manual (static careers page, no job list) |
+| Ofi Invest | 2026-12-11 | live (own server-rendered job board, 14 roles, 2 in scope) |
+| Groupama Asset Management | 2026-12-11 | manual (static offers linking to JavaScript Groupama Gan Recrute portal) |
+| Montpensier Finance | 2026-12-11 | manual (site fails TLS, no careers page on Montpensier Arbevel) |
+| Ellipsis Asset Management | 2026-12-11 | manual (one-page site, no careers page) |
+| Sloane Robinson | 2026-12-11 | manual (one-page site, no careers page) |
+| Crabel Capital | 2026-12-11 | manual (talent-community form only, no open positions) |
+| Cubist Systematic Strategies | 2026-12-11 | already in registry (hires via Point72, entry Point72) |
+| Mediolanum | 2026-12-11 | already in registry (entry Banca Mediolanum) |
+| Nordea Asset Management | 2026-12-11 | already in registry (hires on the Nordea portal, entry Nordea) |
+| Lyxor | 2026-12-11 | already in registry (merged into Amundi, entry Amundi) |
+| GAM Systematic | 2026-12-11 | already in registry (entry GAM) |
+| Quaestio Capital | 2026-12-11 | manual (no careers page found) |
+| Oxford Asset Management | 2026-12-11 | manual (vacancies by email, no feed) |
+| Kleinwort Hambros | 2026-12-11 | already in registry (now part of Union Bancaire Privée, entry Union Bancaire Privée) |
+| Man FRM | 2026-12-11 | already in registry (part of Man Group, entry Man Group) |
+| Bellevue Group | 2026-12-11 | manual (career page lists no vacancies, email applications) |
+| McKinsey & Company | 2026-12-11 | manual (site times out for plain clients, JavaScript search) |
+| Boston Consulting Group | 2026-12-11 | manual (403 to non-browser clients) |
+| Bain & Company | 2026-12-11 | manual (JavaScript find-a-role search, no feed) |

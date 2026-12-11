@@ -8568,3 +8568,170 @@
   careers_url: https://www.petraco.com/
   active: true
   notes: Site is a 114-byte JavaScript shell; no careers page reachable.
+
+- name: Ocean Network Express
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.one-line.com/en/careers
+  active: true
+  notes: Careers page (680 KB) carries no ATS link or job list; careers.one-line.com answers 502. Shipping line, Singapore HQ.
+
+- name: Argor-Heraeus
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.argor.com/
+  active: true
+  notes: argor.com resets the connection for plain HTTP clients (Swiss precious-metals refiner); no careers page reachable.
+
+- name: Valcambi
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.valcambi.com/careers/
+  active: true
+  notes: Careers page answers 403 to plain clients on repeat requests; WordPress site with no job feed (Swiss refiner, Balerna).
+
+- name: Metinvest
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://metinvestholding.com/en/careers
+  active: true
+  notes: Careers page is editorial (succession pool, programmes) with no vacancy list or ATS link; metinvest.com resets the connection.
+
+- name: ARC Ratings
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://arcratings.com/join-us/
+  active: true
+  notes: Join-us page is generic text inviting speculative applications, no vacancy list or ATS (London-based ratings agency).
+
+- name: Prometeia
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.prometeia.com/en/careers/open-positions
+  active: true
+  notes: Angular single-page app (71 KB shell) with no feed or sitemap; no Lever, Greenhouse or Workable board under the name.
+
+- name: Ostrum Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.ostrum.com/fr/talents
+  active: true
+  notes: Offers are on the BPCE group portal (recrutement.bpce.fr), a JavaScript app with robots.txt disallowing job paths and no feed.
+
+- name: Tobam
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.tobam.fr/careers/
+  active: true
+  notes: Static WordPress careers page (Paris) with a single editorial block, no job list or ATS link.
+
+- name: Groupama Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.groupama-am.com/fra/fr/institutionnel/carriere
+  active: true
+  notes: Static list of a few offers linking to the Groupama Gan Recrute portal, a JavaScript site with no feed.
+
+- name: Montpensier Finance
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://montpensier-arbevel.com/
+  active: true
+  notes: www.montpensier-finance.com fails TLS (unrecognized name); montpensier.com redirects to Montpensier Arbevel, which has no careers page.
+
+- name: Ellipsis Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.ellipsis-am.com/
+  active: true
+  notes: One-page 5 KB site, no careers page or job list.
+
+- name: Sloane Robinson
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sloanerobinson.com/
+  active: true
+  notes: One-page 3 KB site, no careers page or job list.
+
+- name: Crabel Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://crabel.com/careers/
+  active: true
+  notes: Careers page lists only a general Future Opportunities talent-community form, no ATS or open positions.
+
+- name: Quaestio Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.quaestio.it/
+  active: true
+  notes: WordPress site with no careers page (/en/careers is 404); www host also had a certificate hostname mismatch.
+
+- name: Oxford Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.oxam.com/join-us/
+  active: true
+  notes: Join-us page mentions vacancies with an email address, WordPress REST API exposes no vacancy post type, no ATS.
+
+- name: Bellevue Group
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bellevue.ch/all-en/all/about-us/contact-us/career
+  active: true
+  notes: Career page lists no vacancies and asks for spontaneous applications by email.
+
+- name: McKinsey & Company
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.mckinsey.com/careers/search-jobs
+  active: true
+  notes: mckinsey.com read-times-out for plain HTTP clients (also on sitemap.xml); JavaScript job search.
+
+- name: Boston Consulting Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.bcg.com/careers/find-job-openings
+  active: true
+  notes: bcg.com answers 403 to non-browser clients, including sitemap.xml.
+
+- name: Bain & Company
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.bain.com/careers/find-a-role/
+  active: true
+  notes: Find-a-role page is a JavaScript search with no feed; the 3 MB sitemap holds no job URLs.
+
+- name: Ofi Invest
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.ofi-invest.com/fr/carriere/nos-offres
+    index_item_regex: '<h2>(?P<title>[^<]+)</h2>\s*<p>\s*<i class="las la-map-marker"></i>\s*(?P<location>[^<]+?)\s*<i.*?href="(?P<url>/fr/carriere/[^"]+/apply)"'
+    fetch_pages: false
+    job_url_pattern: "ofi-invest\\.com/fr/carriere/.+/apply"
+  careers_url: https://www.ofi-invest.com/fr/carriere/nos-offres
+  active: true
+  notes: Own server-rendered job board (Issy-les-Moulineaux, Paris; many internships and CDIs); title and city read from the listing, job pages never opened.
