@@ -1395,3 +1395,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | McKinsey & Company | mckinsey.com and its sitemap time out for plain clients. | Bot protection / JavaScript. |
 | Boston Consulting Group | bcg.com answers 403 to non-browser clients, sitemap included. | Bot protection. |
 | Bain & Company | Find-a-role is a JavaScript search; the 3 MB sitemap holds no job URLs. | JavaScript only. |
+
+## Added on 2026-12-12 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Hannam & Partners through Prax Group (Tiers 1, 2, 4 and 5 as they stood; Tier 3 stays dropped). Two rows were already in the registry and did not use a slot: Generali Real Estate (Generali Investments) and ICE Futures Europe (ICE). Plain HTTP only. After processing, 54 rows were left in the tier tables, so 40 new candidates were appended (Tiers 1, 2, 4, 5, 6, 7, 8).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Spreadex | sitemap (RSS) | careers.spreadex.com/jobs.rss | 1 | 0 (not separately logged; the single role is customer support) | Teamtailor career site; the RSS feed lists every opening. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Hannam & Partners | WordPress careers page, no vacancy list or ATS link. | No vacancy list. |
+| Catalyst Corporate Finance | Site answers 502 through the proxy for plain clients. | Unreachable. |
+| Banca Leonardo | Site answers 502 through the proxy for plain clients. | Unreachable. |
+| Sanderson Capital Partners | Server disconnects plain HTTP clients. | Unreachable. |
+| Alpha Associates | Careers page points to open positions but the HTML has no list or ATS link. | JavaScript / no list. |
+| Oquendo Capital | Connection reset. | Unreachable. |
+| Jacobs Holding | Server disconnects plain clients. | Unreachable. |
+| Cabot Square Capital | Static site, /careers is 404. | No careers page. |
+| Bridges Fund Management | Editorial careers page on WordPress, no ATS link or feed. | No vacancy list. |
+| GFI Group | 403 to non-browser clients. | Bot protection. |
+| OTC Global Holdings | 403 to non-browser clients. | Bot protection. |
+| MTS Markets | Static careers text, no vacancy list. | No vacancy list. |
+| Trading Technologies | WP Job Manager list loaded by JavaScript; REST endpoint behind a Cloudflare challenge. | Bot protection. |
+| Sahara Energy | 403 to non-browser clients. | Bot protection. |
+| Kolmar Group | TLS certificate hostname mismatch. | Unreachable. |
+| Sojitz Europe | Group recruiting page covers Japan only. | No European feed. |
+| Wallenius Wilhelmsen | Workday board `walwil` / wd3 / `WalleniusWilhelmsen` found on the careers page, but every request answers 429 from here. Retry as `workday`. | Rate limited. |
+| Oxbow Energy | oxbowenergy.com is a parked domain; oxbowcorp.com is a stub. | No careers page. |
+| Prax Group | Connection reset on the main host. | Unreachable. |

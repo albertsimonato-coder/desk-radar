@@ -22,21 +22,24 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hannam & Partners | boutique | 2 | |
-| Catalyst Corporate Finance | boutique | 2 | |
-| Banca Leonardo | boutique | 2 | |
-| Sanderson Capital Partners | boutique | 2 | |
+| Evercore ISI Europe | boutique | 2 | |
+| Cavendish Financial Advisory | boutique | 2 | |
+| Clearwater Valuation | boutique | 2 | |
+| Duff & Phelps Italy | boutique | 2 | |
+| Canaccord Genuity Wealth | boutique | 2 | |
+| Berenberg Corporate Finance | boutique | 2 | |
+| Oakley Capital Advisory | boutique | 2 | |
+| Evolution Securities | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Alpha Associates | asset_manager | 2 | |
-| Oquendo Capital | asset_manager | 2 | |
-| Jacobs Holding | asset_manager | 2 | |
-| Cabot Square Capital | asset_manager | 2 | |
-| Bridges Fund Management | asset_manager | 2 | |
-| Generali Real Estate | asset_manager | 2 | |
+| Ardian Italy | asset_manager | 2 | |
+| Idinvest | asset_manager | 2 | |
+| Azimut Libera Impresa | asset_manager | 2 | |
+| Dunedin Capital | asset_manager | 2 | |
+| Patron Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -49,25 +52,28 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Spreadex | bank | 2 | |
-| GFI Group | bank | 2 | |
-| OTC Global Holdings | bank | 2 | |
-| ICE Futures Europe | exchange | 2 | |
-| MTS Markets | exchange | 2 | |
-| Trading Technologies | exchange | 2 | |
+| Cboe Europe | exchange | 2 | |
+| Bloomberg Tradebook | exchange | 2 | |
+| Oanda Europe | exchange | 2 | |
+| ETX Capital | exchange | 2 | |
+| Nex Group | exchange | 2 | |
+| Cassa di Compensazione e Garanzia | exchange | 2 | |
+| Euronext Dublin | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sahara Energy | commodities | 2 | |
-| Kolmar Group | commodities | 2 | |
-| Sojitz Europe | commodities | 2 | |
-| Wallenius Wilhelmsen | commodities | 2 | |
-| Oxbow Energy | commodities | 2 | |
-| Prax Group | commodities | 2 | |
 | Saras | commodities | 2 | |
 | MSC Mediterranean Shipping | commodities | 2 | |
+| Mercuria Energy | commodities | 2 | |
+| ADM Switzerland | commodities | 2 | |
+| Cargill Geneva | commodities | 2 | |
+| Glencore Agriculture | commodities | 2 | |
+| Gunvor Shipping | commodities | 2 | |
+| Hill Dickinson | commodities | 2 | |
+| Alpha Trading Genève | commodities | 2 | |
+| Sempra Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -77,6 +83,9 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | International Swaps and Derivatives Association | corporate | 2 | |
 | European Bank for Reconstruction and Development | corporate | 2 | |
 | Axiom Alternative Investments | advisory | 2 | |
+| Markit | advisory | 2 | |
+| Moody's Analytics | advisory | 2 | |
+| Quantifi | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
@@ -90,6 +99,10 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Rubrics Asset Management | asset_manager | 2 | |
 | Hermes Investment Management | asset_manager | 2 | |
 | Montrose Capital | asset_manager | 2 | |
+| Brummer & Partners | asset_manager | 2 | |
+| Orbis Investments | asset_manager | 2 | |
+| Tages Capital | asset_manager | 2 | |
+| Ellerston | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -135,6 +148,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Management Solutions | advisory | 2 | |
 | Hymans Robertson | advisory | 2 | |
 | SimCorp | corporate | 2 | |
+| Alvarez Capital | advisory | 2 | |
+| Accenture Finance | advisory | 2 | |
+| Linedata | advisory | 2 | |
+| Sapiens | advisory | 2 | |
+| Clearstream Services | advisory | 2 | |
 
 ## Processed
 
@@ -1017,3 +1035,25 @@ registry" means it was there before.
 | McKinsey & Company | 2026-12-11 | manual (site times out for plain clients, JavaScript search) |
 | Boston Consulting Group | 2026-12-11 | manual (403 to non-browser clients) |
 | Bain & Company | 2026-12-11 | manual (JavaScript find-a-role search, no feed) |
+| Hannam & Partners | 2026-12-12 | manual (careers page has no vacancy list) |
+| Catalyst Corporate Finance | 2026-12-12 | manual (site unreachable, proxy 502) |
+| Banca Leonardo | 2026-12-12 | manual (site unreachable, proxy 502) |
+| Sanderson Capital Partners | 2026-12-12 | manual (site disconnects plain clients) |
+| Alpha Associates | 2026-12-12 | manual (no vacancy list in the HTML) |
+| Oquendo Capital | 2026-12-12 | manual (connection reset) |
+| Jacobs Holding | 2026-12-12 | manual (server disconnects plain clients) |
+| Cabot Square Capital | 2026-12-12 | manual (no careers page) |
+| Bridges Fund Management | 2026-12-12 | manual (editorial careers page, no feed) |
+| Generali Real Estate | 2026-12-12 | already in registry (Generali Investments) |
+| Spreadex | 2026-12-12 | live (Teamtailor jobs.rss, 1 posting) |
+| GFI Group | 2026-12-12 | manual (403 to non-browser clients) |
+| OTC Global Holdings | 2026-12-12 | manual (403 to non-browser clients) |
+| ICE Futures Europe | 2026-12-12 | already in registry (ICE) |
+| MTS Markets | 2026-12-12 | manual (static careers page, no vacancy list) |
+| Trading Technologies | 2026-12-12 | manual (JavaScript listing, REST API behind Cloudflare) |
+| Sahara Energy | 2026-12-12 | manual (403 to non-browser clients) |
+| Kolmar Group | 2026-12-12 | manual (TLS certificate mismatch) |
+| Sojitz Europe | 2026-12-12 | manual (Japan recruiting only, no European feed) |
+| Wallenius Wilhelmsen | 2026-12-12 | manual (Workday board answers 429 from here; retry as workday) |
+| Oxbow Energy | 2026-12-12 | manual (parked domain, no careers page) |
+| Prax Group | 2026-12-12 | manual (connection reset) |

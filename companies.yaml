@@ -8735,3 +8735,188 @@
   careers_url: https://www.ofi-invest.com/fr/carriere/nos-offres
   active: true
   notes: Own server-rendered job board (Issy-les-Moulineaux, Paris; many internships and CDIs); title and city read from the listing, job pages never opened.
+
+# ---- Added 2026-12-12 (evening routine) ---------------------------------------
+# Valuation and advisory boutiques, private equity, brokers, exchanges, commodities
+
+- name: Hannam & Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  config: {}
+  careers_url: https://hannam.partners/careers/
+  active: true
+  notes: WordPress careers page with no vacancy list or ATS link.
+
+- name: Catalyst Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  config: {}
+  careers_url: https://www.catalystcf.co.uk/
+  active: true
+  notes: Site unreachable for plain clients (proxy 502); no careers page seen.
+
+- name: Banca Leonardo
+  priority: 2
+  group: boutique
+  ats: manual
+  config: {}
+  careers_url: https://www.bancaleonardo.com/
+  active: true
+  notes: Site unreachable for plain clients (proxy 502); no careers page seen.
+
+- name: Sanderson Capital Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  config: {}
+  careers_url: https://www.sandersoncp.com/
+  active: true
+  notes: Site disconnects plain HTTP clients; no careers page reachable.
+
+- name: Alpha Associates
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://alpha-associates.ch/en/careers
+  active: true
+  notes: Careers page has an open-positions anchor but no vacancy list or ATS link in the HTML.
+
+- name: Oquendo Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.oquendo.com/
+  active: true
+  notes: Connection reset for plain clients; no careers page reachable.
+
+- name: Jacobs Holding
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://jacobsholding.com/
+  active: true
+  notes: Server disconnects plain clients; no careers page reachable.
+
+- name: Cabot Square Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.cabotsquare.com/
+  active: true
+  notes: Static site; /careers answers 404, no job list.
+
+- name: Bridges Fund Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  config: {}
+  careers_url: https://www.bridgesfundmanagement.com/about-us/careers/
+  active: true
+  notes: WordPress careers page is editorial, no ATS link or vacancy feed found.
+
+- name: GFI Group
+  priority: 2
+  group: bank
+  ats: manual
+  config: {}
+  careers_url: https://www.gfigroup.com/careers
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: OTC Global Holdings
+  priority: 2
+  group: bank
+  ats: manual
+  config: {}
+  careers_url: https://www.otcgh.com/careers
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: MTS Markets
+  priority: 2
+  group: exchange
+  ats: manual
+  config: {}
+  careers_url: https://www.mtsmarkets.com/en/careers
+  active: true
+  notes: Careers page is static text with no vacancy list or ATS link.
+
+- name: Trading Technologies
+  priority: 2
+  group: exchange
+  ats: manual
+  config: {}
+  careers_url: https://tradingtechnologies.com/about-us/careers/
+  active: true
+  notes: WP Job Manager listing loaded by JavaScript; its REST endpoint is behind a Cloudflare challenge.
+
+- name: Sahara Energy
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.sahara-group.com/careers
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: Kolmar Group
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.kolmar.com/
+  active: true
+  notes: TLS certificate hostname mismatch; no careers page reachable.
+
+- name: Sojitz Europe
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.sojitz.com/en/recruit/
+  active: true
+  notes: Group recruiting page is for Japan graduate hiring; no European vacancy feed.
+
+- name: Oxbow Energy
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://oxbowcorp.com/
+  active: true
+  notes: oxbowenergy.com is a parked domain; oxbowcorp.com is a stub with no careers page.
+
+- name: Prax Group
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.prax.com/
+  active: true
+  notes: Connection reset on the main host; prax.com has no careers link.
+
+- name: Wallenius Wilhelmsen
+  priority: 2
+  group: commodities
+  ats: manual
+  config: {}
+  careers_url: https://www.walleniuswilhelmsen.com/careers
+  active: true
+  notes: Workday board (walwil / WalleniusWilhelmsen) linked from the careers page, but every request answers 429 from here, so the adapter cannot be verified; retry as workday later.
+
+- name: Spreadex
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    rss_url: https://careers.spreadex.com/jobs.rss
+    job_url_pattern: "careers\\.spreadex\\.com/jobs/"
+  careers_url: https://careers.spreadex.com/
+  active: true
+  notes: Teamtailor career site; jobs.rss lists every opening (title, link). Spread betting and trading firm, St Albans.
