@@ -1427,3 +1427,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Wallenius Wilhelmsen | Workday board `walwil` / wd3 / `WalleniusWilhelmsen` found on the careers page, but every request answers 429 from here. Retry as `workday`. | Rate limited. |
 | Oxbow Energy | oxbowenergy.com is a parked domain; oxbowcorp.com is a stub. | No careers page. |
 | Prax Group | Connection reset on the main host. | Unreachable. |
+
+## Added on 2026-12-13 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Evercore ISI Europe through Ellerston (Tiers 1, 2, 4, 5, 6 and 7 as they stood; Tier 3 stays dropped). 29 rows were already in the registry under another spelling or parent and did not use a slot (Evercore, Cavendish, Clearwater International, Kroll for Duff & Phelps, Canaccord Genuity, Berenberg, Oakley Capital, Eurazeo for Idinvest, Ardian, Azimut, Cboe, Bloomberg, Oanda, CME Group for NEX, Euronext for CC&G and Euronext Dublin, MSC, ADM, Mercuria, Cargill, Glencore, Gunvor, CSSF, EBRD, S&P Global for Markit, Moody's, DNCA Finance, Federated Hermes, Tages Group). Plain HTTP only. After processing, 45 rows were left in the tier tables, so 40 new candidates were appended (Tiers 1, 2, 4, 5, 6, 7, 8).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Hill Dickinson | sitemap | careers.hilldickinson.com/sitemap.xml | 17 | 2 | Hireful portal; job pages have no JSON-LD, so title and meta description are used. Law firm, mostly legal roles. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Evolution Securities | evolutionsecurities.com is a parked domain for sale. | No careers page. |
+| Dunedin Capital | Static site, team page only; greenhouse board `dunedin` is a US company. | No careers page. |
+| Patron Capital | WordPress site, /careers is 404, only a recruitment privacy notice. | No vacancy list. |
+| ETX Capital | Domain redirects to capital.com; its careers page shows no feed or ATS link. | No feed. |
+| Saras | Site returns a 212-byte stub to plain clients. | No job list. |
+| Alpha Trading Genève | Small static site, no careers page. | No careers page. |
+| Sempra Trading | Careers on ADP (recruiting.adp.com), US-centred roles. | No feed, outside geography. |
+| International Swaps and Derivatives Association | Careers page is a video page, no vacancy list. | No vacancy list. |
+| Axiom Alternative Investments | Corporate site, no careers page. | No careers page. |
+| Quantifi | TLS certificate hostname mismatch. | Unreachable. |
+| H2O Asset Management | careers.h2o-am.com and the careers page reset the connection / answer 502. | Unreachable. |
+| Eleva Capital | Fund site only, no careers page. | No careers page. |
+| Notz Stucki | Connection reset. | Unreachable. |
+| Pelham Capital | WordPress, /careers is 404. | No careers page. |
+| Rubrics Asset Management | WordPress, /careers is 404. | No careers page. |
+| Montrose Capital | WordPress, /careers is 404. | No careers page. |
+| Brummer & Partners | Editorial career page, no vacancy list. | No vacancy list. |
+| Orbis Investments | Careers page without vacancy list or ATS link. | No vacancy list. |
+| Ellerston | Australian manager, /careers is 404. | No careers page, no European roles. |

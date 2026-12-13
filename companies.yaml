@@ -8920,3 +8920,167 @@
   careers_url: https://careers.spreadex.com/
   active: true
   notes: Teamtailor career site; jobs.rss lists every opening (title, link). Spread betting and trading firm, St Albans.
+
+# ---- Added 2026-12-13 (evening routine) ----
+- name: Hill Dickinson
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.hilldickinson.com/sitemap.xml
+    job_url_pattern: "careers\\.hilldickinson\\.com/job/"
+  careers_url: https://careers.hilldickinson.com/
+  active: true
+  notes: Hireful portal; sitemap lists /job/<uuid> pages (no JSON-LD, title and meta only). Law firm, mostly legal roles; Liverpool, Manchester, London.
+
+- name: Evolution Securities
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.evolutionsecurities.com
+  active: true
+  notes: evolutionsecurities.com is a parked domain for sale (hugedomains); no careers page.
+
+- name: Dunedin Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.dunedin.com
+  active: true
+  notes: Static site (team page only), no careers page or ATS link. The greenhouse board `dunedin` belongs to a US company.
+
+- name: Patron Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://patroncapital.com
+  active: true
+  notes: WordPress site, /careers is 404 and no vacancy list; only a recruitment privacy notice.
+
+- name: ETX Capital
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://capital.com/en-int/about-us/careers
+  active: true
+  notes: etxcapital.com redirects to capital.com (acquired); its careers page has no readable vacancy feed or ATS link.
+
+- name: Saras
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.saras.it/en/careers
+  active: true
+  notes: Site returns a 212-byte stub page to plain clients; no job list or ATS link visible.
+
+- name: Alpha Trading Genève
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://alpha-trading.ch
+  active: true
+  notes: Small static site, no careers page or ATS link.
+
+- name: Sempra Trading
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.sempra.com/careers
+  active: true
+  notes: Sempra careers run on ADP (recruiting.adp.com, no feed); jobs are US-centred, outside the target cities.
+
+- name: International Swaps and Derivatives Association
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.isda.org/careers
+  active: true
+  notes: Careers page is a video page, no vacancy list; WordPress REST API has no job post type found.
+
+- name: Axiom Alternative Investments
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.axiom-ai.com
+  active: true
+  notes: Corporate site with no careers page or ATS link.
+
+- name: Quantifi
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.quantifi.com
+  active: true
+  notes: TLS certificate hostname mismatch from this client; no careers page reachable.
+
+- name: H2O Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.h2o-am.com/fr/carrieres/
+  active: true
+  notes: careers.h2o-am.com and the careers page fail (connection reset / 502) for plain clients.
+
+- name: Eleva Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.elevacapital.com
+  active: true
+  notes: Fund site only, no careers page or ATS link.
+
+- name: Notz Stucki
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.notzstucki.com
+  active: true
+  notes: Server resets the connection for plain clients.
+
+- name: Pelham Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://pelhamcapital.com
+  active: true
+  notes: WordPress site, /careers is 404, no vacancy list.
+
+- name: Rubrics Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://rubricsam.com
+  active: true
+  notes: WordPress site, /careers is 404, no vacancy list.
+
+- name: Montrose Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://montrosecapital.com
+  active: true
+  notes: WordPress site, /careers is 404, no vacancy list.
+
+- name: Brummer & Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.brummer.se/en/about-us/career/
+  active: true
+  notes: Editorial career page, no vacancy list or ATS link (Swedish group, no target-city roles listed).
+
+- name: Orbis Investments
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.orbis.com/careers/
+  active: true
+  notes: Careers page without vacancy list or ATS link.
+
+- name: Ellerston
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://ellerston.com
+  active: true
+  notes: Australian manager, /careers is 404; no European roles.

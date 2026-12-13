@@ -22,24 +22,23 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Evercore ISI Europe | boutique | 2 | |
-| Cavendish Financial Advisory | boutique | 2 | |
-| Clearwater Valuation | boutique | 2 | |
-| Duff & Phelps Italy | boutique | 2 | |
-| Canaccord Genuity Wealth | boutique | 2 | |
-| Berenberg Corporate Finance | boutique | 2 | |
-| Oakley Capital Advisory | boutique | 2 | |
-| Evolution Securities | boutique | 2 | |
+| Greenhill Europe | boutique | 2 | |
+| Mediobanca Advisory | boutique | 2 | |
+| Ambrosetti Finance | boutique | 2 | |
+| Sandler Capital Advisory | boutique | 2 | |
+| Cattaneo Zanetto & Co | boutique | 2 | |
+| Paragon Partners | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ardian Italy | asset_manager | 2 | |
-| Idinvest | asset_manager | 2 | |
-| Azimut Libera Impresa | asset_manager | 2 | |
-| Dunedin Capital | asset_manager | 2 | |
-| Patron Capital | asset_manager | 2 | |
+| Hg Capital | asset_manager | 2 | |
+| Capza | asset_manager | 2 | |
+| Abris Capital | asset_manager | 2 | |
+| Waterland Private Equity | asset_manager | 2 | |
+| Parquest Capital | asset_manager | 2 | |
+| Hutton Collins | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -52,57 +51,45 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Cboe Europe | exchange | 2 | |
-| Bloomberg Tradebook | exchange | 2 | |
-| Oanda Europe | exchange | 2 | |
-| ETX Capital | exchange | 2 | |
-| Nex Group | exchange | 2 | |
-| Cassa di Compensazione e Garanzia | exchange | 2 | |
-| Euronext Dublin | exchange | 2 | |
+| Liquidnet Europe | exchange | 2 | |
+| Tullett Prebon Italia | exchange | 2 | |
+| Tradition Group | exchange | 2 | |
+| Spectron Group | exchange | 2 | |
+| Sunrise Brokers | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Saras | commodities | 2 | |
-| MSC Mediterranean Shipping | commodities | 2 | |
-| Mercuria Energy | commodities | 2 | |
-| ADM Switzerland | commodities | 2 | |
-| Cargill Geneva | commodities | 2 | |
-| Glencore Agriculture | commodities | 2 | |
-| Gunvor Shipping | commodities | 2 | |
-| Hill Dickinson | commodities | 2 | |
-| Alpha Trading Genève | commodities | 2 | |
-| Sempra Trading | commodities | 2 | |
+| Axpo Trading | commodities | 2 | |
+| Uniper Global Commodities | commodities | 2 | |
+| Equinor Trading | commodities | 2 | |
+| Maersk Tankers | commodities | 2 | |
+| Stemcor | commodities | 2 | |
+| Bominflot | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Commission de Surveillance du Secteur Financier | corporate | 2 | |
-| International Swaps and Derivatives Association | corporate | 2 | |
-| European Bank for Reconstruction and Development | corporate | 2 | |
-| Axiom Alternative Investments | advisory | 2 | |
-| Markit | advisory | 2 | |
-| Moody's Analytics | advisory | 2 | |
-| Quantifi | advisory | 2 | |
+| Axyon AI | advisory | 2 | |
+| SS&C Algorithmics | advisory | 2 | |
+| Clarus Financial Technology | advisory | 2 | |
+| Qontigo | advisory | 2 | |
+| DBRS Morningstar | advisory | 2 | |
+| Axioma Risk | advisory | 2 | |
+| Modefinance | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| DNCA Investments | asset_manager | 2 | |
-| H2O Asset Management | asset_manager | 2 | |
-| Eleva Capital | asset_manager | 2 | |
-| Notz Stucki | asset_manager | 2 | |
-| Pelham Capital | asset_manager | 2 | |
-| Rubrics Asset Management | asset_manager | 2 | |
-| Hermes Investment Management | asset_manager | 2 | |
-| Montrose Capital | asset_manager | 2 | |
-| Brummer & Partners | asset_manager | 2 | |
-| Orbis Investments | asset_manager | 2 | |
-| Tages Capital | asset_manager | 2 | |
-| Ellerston | asset_manager | 2 | |
+| Fiera Capital Europe | asset_manager | 2 | |
+| Hosking Partners | asset_manager | 2 | |
+| Sandbar Asset Management | asset_manager | 2 | |
+| BlueCrest | asset_manager | 2 | |
+| Mirabaud Asset Management | asset_manager | 2 | |
+| Syz Asset Management | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -153,6 +140,10 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Linedata | advisory | 2 | |
 | Sapiens | advisory | 2 | |
 | Clearstream Services | advisory | 2 | |
+| Bearingpoint | advisory | 2 | |
+| Zeb Consulting | advisory | 2 | |
+| Smith Square Partners | advisory | 2 | |
+| Opus Corporate Finance | advisory | 2 | |
 
 ## Processed
 
@@ -1057,3 +1048,52 @@ registry" means it was there before.
 | Wallenius Wilhelmsen | 2026-12-12 | manual (Workday board answers 429 from here; retry as workday) |
 | Oxbow Energy | 2026-12-12 | manual (parked domain, no careers page) |
 | Prax Group | 2026-12-12 | manual (connection reset) |
+| Evercore ISI Europe | 2026-12-13 | already in registry (Evercore) |
+| Cavendish Financial Advisory | 2026-12-13 | already in registry (Cavendish) |
+| Clearwater Valuation | 2026-12-13 | already in registry (Clearwater International) |
+| Duff & Phelps Italy | 2026-12-13 | already in registry (Kroll) |
+| Canaccord Genuity Wealth | 2026-12-13 | already in registry (Canaccord Genuity) |
+| Berenberg Corporate Finance | 2026-12-13 | already in registry (Berenberg) |
+| Oakley Capital Advisory | 2026-12-13 | already in registry (Oakley Capital) |
+| Evolution Securities | 2026-12-13 | manual (parked domain) |
+| Ardian Italy | 2026-12-13 | already in registry (Ardian) |
+| Idinvest | 2026-12-13 | already in registry (Eurazeo) |
+| Azimut Libera Impresa | 2026-12-13 | already in registry (Azimut) |
+| Dunedin Capital | 2026-12-13 | manual (no careers page) |
+| Patron Capital | 2026-12-13 | manual (no vacancy list) |
+| Cboe Europe | 2026-12-13 | already in registry (Cboe) |
+| Bloomberg Tradebook | 2026-12-13 | already in registry (Bloomberg) |
+| Oanda Europe | 2026-12-13 | already in registry (Oanda) |
+| ETX Capital | 2026-12-13 | manual (redirects to capital.com, no feed) |
+| Nex Group | 2026-12-13 | already in registry (CME Group) |
+| Cassa di Compensazione e Garanzia | 2026-12-13 | already in registry (Euronext) |
+| Euronext Dublin | 2026-12-13 | already in registry (Euronext) |
+| Saras | 2026-12-13 | manual (stub page, no job list) |
+| MSC Mediterranean Shipping | 2026-12-13 | already in registry (MSC) |
+| Mercuria Energy | 2026-12-13 | already in registry (Mercuria) |
+| ADM Switzerland | 2026-12-13 | already in registry (ADM) |
+| Cargill Geneva | 2026-12-13 | already in registry (Cargill) |
+| Glencore Agriculture | 2026-12-13 | already in registry (Glencore) |
+| Gunvor Shipping | 2026-12-13 | already in registry (Gunvor) |
+| Hill Dickinson | 2026-12-13 | live (Hireful sitemap, 17 pages, 2 in scope) |
+| Alpha Trading Genève | 2026-12-13 | manual (no careers page) |
+| Sempra Trading | 2026-12-13 | manual (ADP portal, US roles) |
+| Commission de Surveillance du Secteur Financier | 2026-12-13 | already in registry (CSSF) |
+| International Swaps and Derivatives Association | 2026-12-13 | manual (no vacancy list) |
+| European Bank for Reconstruction and Development | 2026-12-13 | already in registry (EBRD) |
+| Axiom Alternative Investments | 2026-12-13 | manual (no careers page) |
+| Markit | 2026-12-13 | already in registry (S&P Global) |
+| Moody's Analytics | 2026-12-13 | already in registry (Moody's) |
+| Quantifi | 2026-12-13 | manual (TLS hostname mismatch) |
+| DNCA Investments | 2026-12-13 | already in registry (DNCA Finance) |
+| H2O Asset Management | 2026-12-13 | manual (connection reset / 502) |
+| Eleva Capital | 2026-12-13 | manual (no careers page) |
+| Notz Stucki | 2026-12-13 | manual (connection reset) |
+| Pelham Capital | 2026-12-13 | manual (no careers page) |
+| Rubrics Asset Management | 2026-12-13 | manual (no careers page) |
+| Hermes Investment Management | 2026-12-13 | already in registry (Federated Hermes) |
+| Montrose Capital | 2026-12-13 | manual (no careers page) |
+| Brummer & Partners | 2026-12-13 | manual (editorial page, no vacancy list) |
+| Orbis Investments | 2026-12-13 | manual (no vacancy list) |
+| Tages Capital | 2026-12-13 | already in registry (Tages Group) |
+| Ellerston | 2026-12-13 | manual (no careers page, Australian) |
