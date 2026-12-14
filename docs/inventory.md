@@ -1459,3 +1459,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Brummer & Partners | Editorial career page, no vacancy list. | No vacancy list. |
 | Orbis Investments | Careers page without vacancy list or ATS link. | No vacancy list. |
 | Ellerston | Australian manager, /careers is 404. | No careers page, no European roles. |
+
+## Added on 2026-12-14 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Greenhill Europe through L.E.K. Consulting (Tiers 1, 2, 4, 5, 6, 7 and 8 as they stood; Tier 3 stays dropped). 19 rows were already in the registry under another spelling or parent and did not use a slot (Greenhill for Mizuho EMEA, Mediobanca Advisory, Ambrosetti Finance, Hg Capital, Capza for Capzanine, Liquidnet Europe, Tullett Prebon Italia for TP ICAP, Tradition Group, Spectron Group, Axpo Trading, Uniper Global Commodities, Equinor Trading, Qontigo and Axioma Risk for Axioma, DBRS Morningstar, Mirabaud Asset Management, Syz Asset Management for Bank Syz, BlueCrest, Oliver Wyman for Marsh McLennan). Plain HTTP only. After processing, 46 rows were left in the tier tables, so 40 new candidates were appended (Tiers 1, 2, 4, 5, 6, 7, 8). "Postings" is what the endpoint returned (after the country facet where one is set); "In scope" is what survived the scope filter.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| SS&C Algorithmics | workday | `ssctech` / wd1 / `SSCTechnologies` + `locationCountry` facet (GB, FR, IE, LU) | 49 | 16 | Whole-of-SS&C board (~400 worldwide, mostly US and India); Algorithmics has no board of its own. No CH or IT roles listed. |
+| Fiera Capital Europe | workday | `fieracapital` / wd3 / `Career` | 11 | 1 | Group-wide board, mostly Canada. |
+| Roland Berger | smartrecruiters | company `rolandberger` | 215 | 16 | Mostly German roles; scope filter keeps target cities. |
+| L.E.K. Consulting | sitemap (listing only) | lek.tal.net Europe job board, `index_item_regex` | 15 | 1 | tal.net tiles are server-rendered with location; job pages never opened. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Sandler Capital Advisory | Domain redirects to a parked lander page. | No careers page. |
+| Cattaneo Zanetto & Co | Connection reset by the site. | Unreachable. |
+| Paragon Partners | WordPress site, no careers page. | No careers page. |
+| Abris Capital | WordPress site, /careers is 404. | No careers page. |
+| Waterland Private Equity | waterland.nl/careers is 404; werkenvoorwaterland.nl is a Dutch recruitment site without a feed. | No feed. |
+| Parquest Capital | parquestcapital.com and .fr answer 502 through the proxy. | Unreachable. |
+| Hutton Collins | Domain redirects to a parked lander page. | No careers page. |
+| Sunrise Brokers | 403 to non-browser clients. | Blocked. |
+| Maersk Tankers | Cornerstone OnDemand portal (maersktankers.csod.com), JavaScript only. | No feed. |
+| Stemcor | Corporate site, no careers page. | No careers page. |
+| Bominflot | Connection reset by the site. | Unreachable. |
+| Axyon AI | Client-rendered careers page, no vacancy list or ATS link in the HTML. | No feed. |
+| Clarus Financial Technology | WordPress site, /careers is 404. | No careers page. |
+| Modefinance | Static "lavora con noi" page, no vacancy list. | No vacancy list. |
+| Hosking Partners | 502 through the proxy. | Unreachable. |
+| Sandbar Asset Management | One-page JavaScript site, no careers page. | No careers page. |

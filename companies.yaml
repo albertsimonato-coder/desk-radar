@@ -9084,3 +9084,183 @@
   careers_url: https://ellerston.com
   active: true
   notes: Australian manager, /careers is 404; no European roles.
+
+# ---- Added 2026-12-14 (evening routine) ----
+- name: Sandler Capital Advisory
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.sandlercapital.com
+  active: true
+  notes: Domain redirects to a parked lander page; no careers page.
+
+- name: Cattaneo Zanetto & Co
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.cattaneozanetto.it
+  active: true
+  notes: Site resets the connection from plain clients; no careers page seen.
+
+- name: Paragon Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.paragon-partners.com
+  active: true
+  notes: WordPress site with no careers page or vacancy list (the only job link is an unrelated staffing firm).
+
+- name: Abris Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://abris-capital.com
+  active: true
+  notes: WordPress site, /careers is 404, no vacancy list.
+
+- name: Waterland Private Equity
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://werkenvoorwaterland.nl/
+  active: true
+  notes: waterland.nl/careers is 404; recruitment is a Dutch-language site (werkenvoorwaterland.nl), mostly Benelux portfolio roles, no feed.
+
+- name: Parquest Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.parquestcapital.com
+  active: true
+  notes: Both parquestcapital.com and .fr answer 502 through the proxy; recheck later.
+
+- name: Hutton Collins
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.huttoncollins.com
+  active: true
+  notes: Domain redirects to a parked lander page; no careers page.
+
+- name: Sunrise Brokers
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.sunrisebrokers.com/careers
+  active: true
+  notes: Site answers 403 to non-browser clients.
+
+- name: Maersk Tankers
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://maersktankers.com/careers
+  active: true
+  notes: Cornerstone OnDemand portal (maersktankers.csod.com), JavaScript only, no feed.
+
+- name: Stemcor
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.stemcor.com
+  active: true
+  notes: Corporate site only, no careers page or vacancy list.
+
+- name: Bominflot
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.bominflot.com
+  active: true
+  notes: Site resets the connection from plain clients; no careers page seen.
+
+- name: Axyon AI
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://axyon.ai/careers
+  active: true
+  notes: Careers page is a client-rendered page with no vacancy list or ATS link in the HTML.
+
+- name: SS&C Algorithmics
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: ssctech
+    wd: wd1
+    site: SSCTechnologies
+    applied_facets:
+      locationCountry: [29247e57dbaf46fb855b224e03170bc7, 54c5b6971ffb4bf0b116fe7651ec789a, 04a05835925f45b3a59406a2a6b72c8a, 328b82f597514643a7683a78fc67c3f1]   # GB, FR, IE, LU
+  careers_url: https://www.ssctech.com/careers/join-ssc
+  active: true
+  notes: Whole-of-SS&C Workday board on myworkdaysite.com (~400 roles worldwide, mostly US/India); country facet keeps GB, FR, IE, LU (no CH or IT roles listed). Algorithmics has no board of its own.
+
+- name: Clarus Financial Technology
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.clarusft.com
+  active: true
+  notes: WordPress site, /careers and /about-us are 404; no vacancy list.
+
+- name: Modefinance
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.modefinance.com/it/company/lavora-con-noi
+  active: true
+  notes: Italian "lavora con noi" page is static text with no vacancy list or ATS link.
+
+- name: Fiera Capital Europe
+  priority: 2
+  group: asset_manager
+  ats: workday
+  config:
+    tenant: fieracapital
+    wd: wd3
+    site: Career
+  careers_url: https://careers.fieracapital.com
+  active: true
+  notes: Group-wide Workday board (~11 roles, mostly Canada); European roles appear here when open.
+
+- name: Hosking Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.hosking-partners.com/careers
+  active: true
+  notes: Site answers 502 through the proxy; recheck later.
+
+- name: Sandbar Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sandbarasset.com
+  active: true
+  notes: One-page JavaScript site (Polish locale), no careers page or feed.
+
+- name: Roland Berger
+  priority: 2
+  group: advisory
+  ats: smartrecruiters
+  config:
+    company: rolandberger
+  careers_url: https://www.rolandberger.com/en/join/join-us/overview
+  active: true
+  notes: SmartRecruiters (~215 postings, mostly Germany); scope filter keeps the target-city finance roles.
+
+- name: L.E.K. Consulting
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-europe/brand-2/candidate/jobboard/vacancy/1/adv/
+    index_item_regex: 'class="subject" href="(?P<url>https://lek\.tal\.net/[^"]*/opp/[^"]+)">\s*(?P<title>[^<]+?)\s*</a>\s*</h3>\s*<div class="candidate-opp-field-3"><span class="candidate-opp-field-label">Location:</span>\s*(?P<location>[^<]+)</div>'
+    fetch_pages: false
+    job_url_pattern: "lek\\.tal\\.net/.*/opp/"
+  careers_url: https://www.lek.com/careers
+  active: true
+  notes: tal.net job board, Europe listing (server-rendered, location in the tile); job pages never opened.

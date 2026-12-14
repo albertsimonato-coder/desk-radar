@@ -22,23 +22,25 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Greenhill Europe | boutique | 2 | |
-| Mediobanca Advisory | boutique | 2 | |
-| Ambrosetti Finance | boutique | 2 | |
-| Sandler Capital Advisory | boutique | 2 | |
-| Cattaneo Zanetto & Co | boutique | 2 | |
-| Paragon Partners | boutique | 2 | |
+| Gerald Eve | advisory | 2 | |
+| Colliers | advisory | 2 | |
+| Avison Young | advisory | 2 | |
+| Carter Jonas | advisory | 2 | |
+| Saffery | advisory | 2 | |
+| Azets | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hg Capital | asset_manager | 2 | |
-| Capza | asset_manager | 2 | |
-| Abris Capital | asset_manager | 2 | |
-| Waterland Private Equity | asset_manager | 2 | |
-| Parquest Capital | asset_manager | 2 | |
-| Hutton Collins | asset_manager | 2 | |
+| Rothschild Five Arrows | asset_manager | 2 | |
+| Glendower Capital | asset_manager | 2 | |
+| MML Capital | asset_manager | 2 | |
+| ICG Enterprise | asset_manager | 2 | |
+| Metric Capital Partners | asset_manager | 2 | |
+| Montana Capital Partners | asset_manager | 2 | |
+| Bregal Freshstream | asset_manager | 2 | |
+| Capital Four | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -51,53 +53,42 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Liquidnet Europe | exchange | 2 | |
-| Tullett Prebon Italia | exchange | 2 | |
-| Tradition Group | exchange | 2 | |
-| Spectron Group | exchange | 2 | |
-| Sunrise Brokers | exchange | 2 | |
+| Exane BNP Paribas | bank | 2 | |
+| Calastone | exchange | 2 | |
+| Fundsquare | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Axpo Trading | commodities | 2 | |
-| Uniper Global Commodities | commodities | 2 | |
-| Equinor Trading | commodities | 2 | |
-| Maersk Tankers | commodities | 2 | |
-| Stemcor | commodities | 2 | |
-| Bominflot | commodities | 2 | |
+| Gibson Shipping | commodities | 2 | |
+| Intermodal | commodities | 2 | |
+| World Fuel Services | commodities | 2 | |
+| Minerva Bunkering | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Axyon AI | advisory | 2 | |
-| SS&C Algorithmics | advisory | 2 | |
-| Clarus Financial Technology | advisory | 2 | |
-| Qontigo | advisory | 2 | |
-| DBRS Morningstar | advisory | 2 | |
-| Axioma Risk | advisory | 2 | |
-| Modefinance | advisory | 2 | |
+| Redington | advisory | 2 | |
+| Barnett Waddingham | advisory | 2 | |
+| XPS Pensions | advisory | 2 | |
+| Ortec Finance | advisory | 2 | |
+| Finalyse | advisory | 2 | |
+| Kyriba | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Fiera Capital Europe | asset_manager | 2 | |
-| Hosking Partners | asset_manager | 2 | |
-| Sandbar Asset Management | asset_manager | 2 | |
-| BlueCrest | asset_manager | 2 | |
-| Mirabaud Asset Management | asset_manager | 2 | |
-| Syz Asset Management | asset_manager | 2 | |
+| Sciens Capital | asset_manager | 2 | |
+| Kharis Capital | asset_manager | 2 | |
+| Triton Debt Opportunities | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Oliver Wyman | advisory | 2 | Financial services practice |
-| Roland Berger | advisory | 2 | |
-| L.E.K. Consulting | advisory | 2 | |
 | Kearney | advisory | 2 | |
 | Revolut | corporate | 2 | Treasury, trading |
 | Wise | corporate | 2 | Treasury |
@@ -144,6 +135,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Zeb Consulting | advisory | 2 | |
 | Smith Square Partners | advisory | 2 | |
 | Opus Corporate Finance | advisory | 2 | |
+| Oxford Economics | advisory | 2 | |
+| Frontier Economics | advisory | 2 | |
+| Cornerstone Research | advisory | 2 | |
+| Analysis Group | advisory | 2 | |
+| Alpha FMC | advisory | 2 | |
+| Sopra Banking Software | corporate | 2 | |
+| Avaloq | corporate | 2 | |
+| GTreasury | corporate | 2 | |
+| Wolters Kluwer | corporate | 2 | |
+| Fiserv | corporate | 2 | |
 
 ## Processed
 
@@ -1097,3 +1098,42 @@ registry" means it was there before.
 | Orbis Investments | 2026-12-13 | manual (no vacancy list) |
 | Tages Capital | 2026-12-13 | already in registry (Tages Group) |
 | Ellerston | 2026-12-13 | manual (no careers page, Australian) |
+| Greenhill Europe | 2026-12-14 | already in registry (Greenhill is now part of Mizuho; entry Mizuho EMEA) |
+| Mediobanca Advisory | 2026-12-14 | already in registry (entry Mediobanca) |
+| Ambrosetti Finance | 2026-12-14 | already in registry (entry Ambrosetti) |
+| Sandler Capital Advisory | 2026-12-14 | manual (domain parked, no careers page) |
+| Cattaneo Zanetto & Co | 2026-12-14 | manual (site resets plain clients) |
+| Paragon Partners | 2026-12-14 | manual (no careers page) |
+| Hg Capital | 2026-12-14 | already in registry (entry Hg) |
+| Capza | 2026-12-14 | already in registry (entry Capzanine (Capza's former name)) |
+| Abris Capital | 2026-12-14 | manual (no careers page, /careers 404) |
+| Waterland Private Equity | 2026-12-14 | manual (Dutch recruitment site, no feed) |
+| Parquest Capital | 2026-12-14 | manual (site unreachable, 502) |
+| Hutton Collins | 2026-12-14 | manual (domain parked, no careers page) |
+| Liquidnet Europe | 2026-12-14 | already in registry (entry Liquidnet) |
+| Tullett Prebon Italia | 2026-12-14 | already in registry (hires via TP ICAP, entry TP ICAP) |
+| Tradition Group | 2026-12-14 | already in registry (entry Tradition (Compagnie Financière Tradition)) |
+| Spectron Group | 2026-12-14 | already in registry (entry Spectron) |
+| Sunrise Brokers | 2026-12-14 | manual (403 to non-browser clients) |
+| Axpo Trading | 2026-12-14 | already in registry (entry Axpo) |
+| Uniper Global Commodities | 2026-12-14 | already in registry (entry Uniper) |
+| Equinor Trading | 2026-12-14 | already in registry (entry Equinor) |
+| Maersk Tankers | 2026-12-14 | manual (Cornerstone JavaScript portal, no feed) |
+| Stemcor | 2026-12-14 | manual (no careers page) |
+| Bominflot | 2026-12-14 | manual (site resets plain clients) |
+| Axyon AI | 2026-12-14 | manual (client-rendered careers page, no feed) |
+| SS&C Algorithmics | 2026-12-14 | live (Workday on the SS&C board, GB/FR/IE/LU facet, 49 postings, 16 in scope) |
+| Clarus Financial Technology | 2026-12-14 | manual (no careers page) |
+| Qontigo | 2026-12-14 | already in registry (merged into Axioma, entry Axioma) |
+| DBRS Morningstar | 2026-12-14 | already in registry (entry Morningstar DBRS) |
+| Axioma Risk | 2026-12-14 | already in registry (entry Axioma) |
+| Modefinance | 2026-12-14 | manual (static lavora-con-noi page, no vacancy list) |
+| Fiera Capital Europe | 2026-12-14 | live (Workday, 11 postings, 1 in scope) |
+| Hosking Partners | 2026-12-14 | manual (site unreachable, 502) |
+| Sandbar Asset Management | 2026-12-14 | manual (JavaScript one-page site, no careers page) |
+| BlueCrest | 2026-12-14 | already in registry (entry BlueCrest Capital) |
+| Mirabaud Asset Management | 2026-12-14 | already in registry (entry Mirabaud) |
+| Syz Asset Management | 2026-12-14 | already in registry (entry Bank Syz) |
+| Oliver Wyman | 2026-12-14 | already in registry (hires on the Marsh McLennan portal, entry Marsh McLennan) |
+| Roland Berger | 2026-12-14 | live (SmartRecruiters, 215 postings, 16 in scope) |
+| L.E.K. Consulting | 2026-12-14 | live (tal.net Europe listing, 15 postings, 1 in scope) |
