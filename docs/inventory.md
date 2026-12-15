@@ -1491,3 +1491,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Modefinance | Static "lavora con noi" page, no vacancy list. | No vacancy list. |
 | Hosking Partners | 502 through the proxy. | Unreachable. |
 | Sandbar Asset Management | One-page JavaScript site, no careers page. | No careers page. |
+
+## Added on 2026-12-15 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Gerald Eve through Ortec Finance (Tiers 1, 2, 4, 5 and 6; Tier 3 stays dropped). 5 rows were already in the registry under another spelling or parent and did not use a slot (Rothschild Five Arrows and Rothschild & Co, ICG Enterprise and ICG, Exane BNP Paribas and BNP Paribas, Gibson Shipping and Gibson Shipbrokers, Calastone on SS&C's Workday board / SS&C Algorithmics). Plain HTTP only. After processing, 61 rows were left in the tier tables, so no new candidates were appended. "Postings" is what the endpoint returned; "In scope" is what survived the scope filter.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Avison Young | sitemap (iCIMS) | `careers-avisonyounguk.icims.com/sitemap.xml` | 27 | 1 | UK iCIMS portal; job pages opened for title and location. Ireland and France have their own sites. |
+| Carter Jonas | sitemap | `jobs.carterjonas.co.uk/sitemap.xml`, `/job/<uuid>` pages | 30 | 9 | Own job site; no JSON-LD, so title and meta description are used. Mostly surveying roles. |
+| Saffery | sitemap (listing only) | two Kallidus `Search.aspx` boards, `index_item_regex` | 24 | 4 | Experienced and graduate boards; tables are server-rendered with location; job pages never opened. |
+| World Fuel Services | workday | `wfscorp` / wd5 / `wfscareers` | 40 | 11 | World Kinect; Workday board linked from worldfuel.com/careers. |
+| Barnett Waddingham | custom (`oracle`) | `fa-evup-saasfaprod1.fa.ocs.oraclecloud.com` / `CX_1` | 9 | 4 | Howden Group Oracle HCM site linked from the Howden page for Barnett Waddingham. |
+| Ortec Finance | sitemap (RSS) | `careers.ortecfinance.com/jobs.rss` | 5 | 1 | Teamtailor career site; one request for all openings. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Gerald Eve | Now part of Newmark; geraldeve.com redirects to nmrk.com. | Blocked (403). |
+| Colliers | colliers.com answers 403. | Blocked (403). |
+| Azets | Job list is a JavaScript talent-portal widget (emea3.recruitmentplatform.com). | No feed. |
+| Glendower Capital | Now CVC Secondaries; redirects to cvc.com, no vacancy list. | No careers page. |
+| MML Capital | WordPress site, /careers is 404, no vacancy page linked. | No careers page. |
+| Metric Capital Partners | Careers page is a 1.7 KB client-rendered shell. | No feed. |
+| Montana Capital Partners | montanacapital.com is an unrelated US lender; the secondaries firm's site fails TLS verification. | Unreachable. |
+| Bregal Freshstream | bregalfreshstream.com answers 502 through the proxy; bregal.com has no careers link. | Unreachable. |
+| Capital Four | Emply career site, empty sitemap and "no jobs available" today. | No vacancies; switch to sitemap when roles appear. |
+| Fundsquare | No careers page; the careers URL redirects to FE fundinfo (a different firm, Workable). | No careers page. |
+| Intermodal | intermodal.com is CSX's rail product; no shipbroker careers page found. | No careers page. |
+| Minerva Bunkering | /careers is 404 and the site resets the connection on retry. | Unreachable. |
+| Redington | Now part of Gallagher; ajg.com sits behind an Incapsula bot challenge. | Blocked (bot challenge). |
+| XPS Pensions | Vacancies load by JavaScript from a Webitrent portal. | No feed. |

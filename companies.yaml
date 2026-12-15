@@ -9264,3 +9264,196 @@
   careers_url: https://www.lek.com/careers
   active: true
   notes: tal.net job board, Europe listing (server-rendered, location in the tile); job pages never opened.
+
+# ---- Added 2026-12-15 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Gerald Eve
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.nmrk.com/en-gb/careers
+  active: true
+  notes: Now part of Newmark; geraldeve.com redirects to nmrk.com, which answers 403 to non-browser clients.
+
+- name: Colliers
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.colliers.com/en-gb/careers
+  active: true
+  notes: colliers.com answers 403 to non-browser clients.
+
+- name: Avison Young
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://careers-avisonyounguk.icims.com/sitemap.xml
+    job_url_pattern: "careers-avisonyounguk\\.icims\\.com/jobs/\\d+/"
+    max_new_pages: 60
+  careers_url: https://www.avisonyoung.co.uk/careers
+  active: true
+  notes: UK iCIMS portal (careers-avisonyounguk.icims.com), sitemap lists every job; Ireland and France run their own sites.
+
+- name: Carter Jonas
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.carterjonas.co.uk/sitemap.xml
+    job_url_pattern: "jobs\\.carterjonas\\.co\\.uk/job/"
+    max_new_pages: 60
+  careers_url: https://jobs.carterjonas.co.uk/
+  active: true
+  notes: Own job site (site-media webcard); sitemap lists job pages, no JSON-LD so title and meta description are used.
+
+- name: Saffery
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://safferyexperienced.kallidusrecruit.com/Search.aspx
+      - https://saffery.kallidusrecruit.com/Search.aspx
+    index_item_regex: 'href="(?P<url>https://\w+\.kallidusrecruit\.com/VacancyInformation\.aspx\?VId=\d+)">(?P<title>[^<]+)</a></td>(?:<td>[^<]*</td>)*?<td>(?P<location>[^<]*)</td>(?:<td>\d\d/\d\d/\d{4}</td>)?<td class="AdvortoDataTableLastColumn">'
+    fetch_pages: false
+    job_url_pattern: "kallidusrecruit\\.com/VacancyInformation"
+  careers_url: https://www.saffery.com/careers/current-vacancies/
+  active: true
+  notes: Two Kallidus boards (experienced hires, graduates and early careers), server-rendered tables with location; job pages never opened.
+
+- name: Azets
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.azets.com/en-uk/careers/current-opportunities-uk
+  active: true
+  notes: Job list is a JavaScript talent-portal widget (emea3.recruitmentplatform.com), no feed.
+
+# Private equity, private credit, infrastructure
+- name: Glendower Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cvc.com/strategies/secondaries/
+  active: true
+  notes: Now CVC Secondaries; glendowercapital.com redirects to cvc.com, which has no vacancy list (see CVC Capital Partners).
+
+- name: MML Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://mmlcapital.com/
+  active: true
+  notes: WordPress site, /careers is 404 and no vacancy page is linked.
+
+- name: Metric Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://metriccapital.com/careers/
+  active: true
+  notes: Careers page is a client-rendered shell (1.7 KB of HTML), no vacancy list or ATS link.
+
+- name: Montana Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://montanacapital.com/careers/
+  active: true
+  notes: montanacapital.com is an unrelated US lender (loan-officer roles); the secondaries firm's own site fails TLS verification. No feed.
+
+- name: Bregal Freshstream
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bregal.com/
+  active: true
+  notes: bregalfreshstream.com answers 502 through the proxy; bregal.com has no careers link.
+
+# Corporate finance / market infrastructure
+- name: Capital Four
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://capital-four.career.emply.com/available-positions
+  active: true
+  notes: Emply career site (Copenhagen-based), empty sitemap and "no jobs available" today; switch to sitemap when roles appear.
+
+- name: Fundsquare
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.fundsquare.net/homepage
+  active: true
+  notes: No careers page on fundsquare.net (the careers URL redirects to FE fundinfo's Workable board, a different firm).
+
+# Commodities, energy, shipping
+- name: Intermodal
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.intermodal.com/
+  active: true
+  notes: intermodal.com is CSX's rail product; the shipbroker has no findable careers page.
+
+- name: World Fuel Services
+  priority: 2
+  group: commodities
+  ats: workday
+  config:
+    tenant: wfscorp
+    wd: wd5
+    site: wfscareers
+  careers_url: https://www.worldfuel.com/careers/
+  active: true
+  notes: Workday board linked from the careers page (World Kinect), worldwide.
+
+- name: Minerva Bunkering
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.minervabunkering.com/
+  active: true
+  notes: /careers is 404 and the site resets the connection on retry; no vacancy list.
+
+# Market risk, pensions, treasury advisory
+- name: Redington
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.ajg.com/uk/careers/
+  active: true
+  notes: Now part of Gallagher; ajg.com is behind an Incapsula bot challenge.
+
+- name: Barnett Waddingham
+  priority: 2
+  group: advisory
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-evup-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.howdengroup.com/uk-en/barnett-waddingham
+  active: true
+  notes: Now part of Howden; Oracle HCM Cloud site CX_1 read through its REST API (whole of Howden Group).
+
+- name: XPS Pensions
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.xpsgroup.com/careers/current-vacancies/
+  active: true
+  notes: Vacancies are loaded by JavaScript from a Webitrent recruitment portal, no feed.
+
+- name: Ortec Finance
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    rss_url: https://careers.ortecfinance.com/jobs.rss
+    job_url_pattern: "careers\\.ortecfinance\\.com/jobs/"
+  careers_url: https://careers.ortecfinance.com/jobs
+  active: true
+  notes: Teamtailor career site; jobs.rss lists every opening in one request.

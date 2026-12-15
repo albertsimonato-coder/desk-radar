@@ -22,25 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Gerald Eve | advisory | 2 | |
-| Colliers | advisory | 2 | |
-| Avison Young | advisory | 2 | |
-| Carter Jonas | advisory | 2 | |
-| Saffery | advisory | 2 | |
-| Azets | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Rothschild Five Arrows | asset_manager | 2 | |
-| Glendower Capital | asset_manager | 2 | |
-| MML Capital | asset_manager | 2 | |
-| ICG Enterprise | asset_manager | 2 | |
-| Metric Capital Partners | asset_manager | 2 | |
-| Montana Capital Partners | asset_manager | 2 | |
-| Bregal Freshstream | asset_manager | 2 | |
-| Capital Four | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -53,27 +39,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Exane BNP Paribas | bank | 2 | |
-| Calastone | exchange | 2 | |
-| Fundsquare | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Gibson Shipping | commodities | 2 | |
-| Intermodal | commodities | 2 | |
-| World Fuel Services | commodities | 2 | |
-| Minerva Bunkering | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Redington | advisory | 2 | |
-| Barnett Waddingham | advisory | 2 | |
-| XPS Pensions | advisory | 2 | |
-| Ortec Finance | advisory | 2 | |
 | Finalyse | advisory | 2 | |
 | Kyriba | corporate | 2 | |
 
@@ -1137,3 +1112,28 @@ registry" means it was there before.
 | Oliver Wyman | 2026-12-14 | already in registry (hires on the Marsh McLennan portal, entry Marsh McLennan) |
 | Roland Berger | 2026-12-14 | live (SmartRecruiters, 215 postings, 16 in scope) |
 | L.E.K. Consulting | 2026-12-14 | live (tal.net Europe listing, 15 postings, 1 in scope) |
+| Gerald Eve | 2026-12-15 | manual (Newmark site, nmrk.com answers 403) |
+| Colliers | 2026-12-15 | manual (403 to non-browser clients) |
+| Avison Young | 2026-12-15 | live (iCIMS sitemap, 27 postings, 1 in scope) |
+| Carter Jonas | 2026-12-15 | live (own job site sitemap, 30 postings, 9 in scope) |
+| Saffery | 2026-12-15 | live (Kallidus listings, 24 postings, 4 in scope) |
+| Azets | 2026-12-15 | manual (JavaScript talent-portal widget, no feed) |
+| Rothschild Five Arrows | 2026-12-15 | already in registry (hires via Rothschild & Co, manual) |
+| Glendower Capital | 2026-12-15 | manual (now CVC Secondaries, no vacancy list) |
+| MML Capital | 2026-12-15 | manual (no careers page) |
+| ICG Enterprise | 2026-12-15 | already in registry (managed by ICG, entry Intermediate Capital Group (ICG)) |
+| Metric Capital Partners | 2026-12-15 | manual (client-rendered careers shell, no feed) |
+| Montana Capital Partners | 2026-12-15 | manual (site unreachable or wrong entity, no feed) |
+| Bregal Freshstream | 2026-12-15 | manual (site unreachable through proxy, 502) |
+| Capital Four | 2026-12-15 | manual (Emply portal, no vacancies today) |
+| Exane BNP Paribas | 2026-12-15 | already in registry (hires via BNP Paribas, entry BNP Paribas) |
+| Calastone | 2026-12-15 | already in registry (hires on SS&C's Workday board, entry SS&C Algorithmics) |
+| Fundsquare | 2026-12-15 | manual (no careers page) |
+| Gibson Shipping | 2026-12-15 | already in registry (entry Gibson Shipbrokers) |
+| Intermodal | 2026-12-15 | manual (no careers page found) |
+| World Fuel Services | 2026-12-15 | live (Workday, 40 postings, 11 in scope) |
+| Minerva Bunkering | 2026-12-15 | manual (site resets connection, no careers page) |
+| Redington | 2026-12-15 | manual (Gallagher site behind bot challenge) |
+| Barnett Waddingham | 2026-12-15 | live (Howden Oracle HCM API, 9 postings, 4 in scope) |
+| XPS Pensions | 2026-12-15 | manual (JavaScript Webitrent portal, no feed) |
+| Ortec Finance | 2026-12-15 | live (Teamtailor RSS, 5 postings, 1 in scope) |
