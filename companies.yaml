@@ -9457,3 +9457,208 @@
   careers_url: https://careers.ortecfinance.com/jobs
   active: true
   notes: Teamtailor career site; jobs.rss lists every opening in one request.
+
+# ---- Added 2026-12-16 (evening routine) ---------------------------------------
+# Market risk, treasury, central banks, ratings
+- name: Finalyse
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.finalyse.com/career/vacancies
+  active: true
+  notes: Luxembourg risk and regulatory consultancy; the vacancies page renders no job list in the HTML and links no ATS.
+
+- name: Kyriba
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: kyriba
+    wd: wd5
+    site: Kyriba-Careers
+  careers_url: https://www.kyriba.com/company/careers/
+  active: true
+  notes: Treasury software vendor; Workday board linked from kyriba.com/company/careers.
+
+# Asset managers, hedge funds, quant and market makers
+- name: Sciens Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.scienscapital.com
+  active: true
+  notes: Site fails TLS certificate verification from plain clients; no careers page could be read.
+
+- name: Kharis Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://kharis.com
+  active: true
+  notes: Static 2001-era home page, no careers page (/careers is 404).
+
+# Consulting and other finance
+- name: Kearney
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: kearney
+    wd: wd504
+    site: External
+  careers_url: https://www.kearney.com/careers
+  active: true
+  notes: Workday board (~140 roles worldwide) linked from kearney.com/careers.
+
+- name: Revolut
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.revolut.com/careers/
+  active: true
+  notes: revolut.com answers 403 to non-browser clients; no public Greenhouse/Lever/SmartRecruiters board under the name.
+
+- name: Wise
+  priority: 2
+  group: corporate
+  ats: smartrecruiters
+  config:
+    company: wise
+  careers_url: https://wise.jobs
+  active: true
+  notes: Wise plc (the payments company), SmartRecruiters board "wise" (~330 roles worldwide). The Greenhouse board "wise" belongs to an unrelated US firm.
+
+- name: Adyen
+  priority: 2
+  group: corporate
+  ats: greenhouse
+  config:
+    board: adyen
+  careers_url: https://careers.adyen.com
+  active: true
+  notes: Greenhouse board (~230 roles, Amsterdam, London and others).
+
+- name: Worldline
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.worldline.com/sitemap.xml
+    job_url_pattern: "jobs\\.worldline\\.com/job/(Milan|Rome|Zurich|Z%C3%BCrich|Biel|Paris|Puteaux|Lyon|Bertrange|Luxembourg|London|Dublin|Geneva|Frankfurt)-"
+    url_location_regex: "/job/([A-Za-z%0-9]+)-"
+    max_new_pages: 60
+  careers_url: https://jobs.worldline.com
+  active: true
+  notes: SuccessFactors career site with a sitemap (~200 jobs, mostly Eastern Europe and India); the slug starts with the city, so only target-city pages (plus Frankfurt as keep-alive) are opened.
+
+- name: Hiscox
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.hiscox.com/careers
+  active: true
+  notes: hiscox.com answers 403 to non-browser clients; careers.hiscox.com gives 502 through the proxy.
+
+- name: Beazley
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: jibe
+    host: careers.beazley.com
+  careers_url: https://careers.beazley.com/jobs
+  active: true
+  notes: iCIMS/Jibe front end (data-jibe-search-version on /jobs); sitemap.xml is access denied, so the /api/jobs JSON is used.
+
+- name: Capco
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: capco
+  careers_url: https://www.capco.com/careers
+  active: true
+  notes: Greenhouse board (~660 roles worldwide, 50+ in London); financial-services consultancy.
+
+- name: Zanders
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    rss_url: https://careers.zandersgroup.com/jobs.rss
+    job_url_pattern: "careers\\.zandersgroup\\.com/jobs/"
+  careers_url: https://careers.zandersgroup.com
+  active: true
+  notes: Treasury and risk consultancy; Teamtailor career site, jobs.rss lists every opening in one request (offices in NL, DE, CH, UK and others).
+
+- name: Sia Partners
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.sia-partners.com/en/opportunities?page=0
+      - https://www.sia-partners.com/en/opportunities?page=1
+      - https://www.sia-partners.com/en/opportunities?page=2
+      - https://www.sia-partners.com/en/opportunities?page=3
+      - https://www.sia-partners.com/en/opportunities?page=4
+    job_url_pattern: "sia-partners\\.com/en/career/"
+    max_new_pages: 60
+  careers_url: https://www.sia-partners.com/en/opportunities
+  active: true
+  notes: Drupal listing paginated with ?page=N (20 jobs a page); job pages are opened for title and location. Mostly French consulting roles.
+
+- name: Charles River Associates
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: charlesriverassociates
+  careers_url: https://www.crai.com/cra-careers/
+  active: true
+  notes: Greenhouse board (~90 roles; London and Brussels offices among them).
+
+- name: Oxera
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.oxera.com/careers/vacancies/
+  active: true
+  notes: Teamtailor board (oxera.teamtailor.com) with no open vacancies on 2026-12-16 (empty jobs.rss); switch to sitemap with rss_url https://oxera.teamtailor.com/jobs.rss when roles appear.
+
+- name: Lane Clark & Peacock
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://careers.lcp.com/find-a-role
+  active: true
+  notes: careers.lcp.com sitemap lists only content pages; the vacancy search is client-rendered and no ATS link is in the HTML.
+
+- name: Simon-Kucher
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher
+  active: true
+  notes: Cornerstone OnDemand career site (JavaScript only, no feed).
+
+- name: Arthur D. Little
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.adlittle.com/en/careers
+  active: true
+  notes: Careers pages are marketing content only; no vacancy list or ATS link found.
+
+- name: Broadridge
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: broadridge
+    wd: wd5
+    site: Careers
+  careers_url: https://www.broadridge.com/careers
+  active: true
+  notes: Workday board linked from broadridge.com/careers.

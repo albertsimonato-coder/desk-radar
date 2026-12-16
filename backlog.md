@@ -22,11 +22,22 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Allen & Company | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Crestline Investors | asset_manager | 2 | |
+| Capiton | asset_manager | 2 | |
+| Cobepa | asset_manager | 2 | |
+| Vam Partners | asset_manager | 2 | |
+| Lunar Capital | asset_manager | 2 | |
+| Tristan Capital Partners | asset_manager | 2 | |
+| Patrizia | asset_manager | 2 | |
+| LaSalle Investment Management | asset_manager | 2 | |
+| Aksia | asset_manager | 2 | |
+| Kennet Partners | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,48 +50,45 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| DTCC | exchange | 2 | |
+| Argentex | bank | 2 | |
+| Quantlab | prop_trading | 2 | |
+| Aquatic Capital | prop_trading | 2 | |
+| Euromobiliare | bank | 2 | |
+| Ginkgo Trading | prop_trading | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| ICIS | commodities | 2 | |
+| Ampol | commodities | 2 | |
+| Addax Energy | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Finalyse | advisory | 2 | |
-| Kyriba | corporate | 2 | |
+| AM Best | advisory | 2 | |
+| KfW | bank | 2 | |
+| Chatham Financial | advisory | 2 | |
+| Lloyd's Market Association | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sciens Capital | asset_manager | 2 | |
-| Kharis Capital | asset_manager | 2 | |
-| Triton Debt Opportunities | asset_manager | 2 | |
+| Gravis Capital | asset_manager | 2 | |
+| Anthilia Capital Partners | asset_manager | 2 | |
+| Zenith Investment Partners | asset_manager | 2 | |
+| Hermes GPE | asset_manager | 2 | |
+| Fondaco SGR | asset_manager | 2 | |
+| Brandes | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Kearney | advisory | 2 | |
-| Revolut | corporate | 2 | Treasury, trading |
-| Wise | corporate | 2 | Treasury |
-| Adyen | corporate | 2 | |
-| Worldline | corporate | 2 | |
-| Hiscox | corporate | 2 | |
-| Beazley | corporate | 2 | |
-| Capco | advisory | 2 | |
-| Zanders | advisory | 2 | |
-| Sia Partners | advisory | 2 | |
-| Charles River Associates | advisory | 2 | |
-| Oxera | advisory | 2 | |
-| Mercer | advisory | 2 |  |
-| Lane Clark & Peacock | advisory | 2 |  |
-| Simon-Kucher | advisory | 2 |  |
-| Arthur D. Little | advisory | 2 |  |
-| Broadridge | corporate | 2 |  |
 | Preqin | corporate | 2 |  |
 | Datasite | corporate | 2 |  |
 | Strategy& | advisory | 2 | |
@@ -120,6 +128,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | GTreasury | corporate | 2 | |
 | Wolters Kluwer | corporate | 2 | |
 | Fiserv | corporate | 2 | |
+| Marakon | advisory | 2 | |
+| Value Partners | advisory | 2 | |
+| Cartesian | advisory | 2 | |
+| Analysys Mason | advisory | 2 | |
+| RBB Economics | advisory | 2 | |
+| Europe Economics | advisory | 2 | |
+| London Economics | advisory | 2 | |
+| Dealogic | advisory | 2 | |
+| Mergermarket | advisory | 2 | |
+| Pitchbook | advisory | 2 | |
 
 ## Processed
 
@@ -1137,3 +1155,25 @@ registry" means it was there before.
 | Barnett Waddingham | 2026-12-15 | live (Howden Oracle HCM API, 9 postings, 4 in scope) |
 | XPS Pensions | 2026-12-15 | manual (JavaScript Webitrent portal, no feed) |
 | Ortec Finance | 2026-12-15 | live (Teamtailor RSS, 5 postings, 1 in scope) |
+| Finalyse | 2026-12-16 | manual (no job list or ATS link in the HTML) |
+| Kyriba | 2026-12-16 | live (Workday Kyriba-Careers, 2 in scope) |
+| Sciens Capital | 2026-12-16 | manual (site fails TLS verification) |
+| Kharis Capital | 2026-12-16 | manual (static home page, no careers page) |
+| Triton Debt Opportunities | 2026-12-16 | already in registry (hires via Triton Partners, entry Triton Partners) |
+| Kearney | 2026-12-16 | live (Workday, ~140 roles, 26 in scope) |
+| Revolut | 2026-12-16 | manual (403 to non-browser clients) |
+| Wise | 2026-12-16 | live (SmartRecruiters, ~330 roles, 7 in scope) |
+| Adyen | 2026-12-16 | live (Greenhouse, ~230 roles, 0 in scope today) |
+| Worldline | 2026-12-16 | live (SuccessFactors sitemap, target-city pages, 5 in scope) |
+| Hiscox | 2026-12-16 | manual (403 to non-browser clients) |
+| Beazley | 2026-12-16 | live (iCIMS/Jibe API, 6 in scope) |
+| Capco | 2026-12-16 | live (Greenhouse, ~660 roles, 11 in scope) |
+| Zanders | 2026-12-16 | live (Teamtailor RSS, 3 in scope) |
+| Sia Partners | 2026-12-16 | live (Drupal listing pages, 8 in scope) |
+| Charles River Associates | 2026-12-16 | live (Greenhouse, ~90 roles, 6 in scope) |
+| Oxera | 2026-12-16 | manual (Teamtailor board empty today) |
+| Mercer | 2026-12-16 | already in registry (careers.marsh.com, entry Marsh McLennan) |
+| Lane Clark & Peacock | 2026-12-16 | manual (client-rendered vacancy search) |
+| Simon-Kucher | 2026-12-16 | manual (Cornerstone JavaScript portal) |
+| Arthur D. Little | 2026-12-16 | manual (no vacancy list or ATS link) |
+| Broadridge | 2026-12-16 | live (Workday, 52 in scope) |

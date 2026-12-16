@@ -1523,3 +1523,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Minerva Bunkering | /careers is 404 and the site resets the connection on retry. | Unreachable. |
 | Redington | Now part of Gallagher; ajg.com sits behind an Incapsula bot challenge. | Blocked (bot challenge). |
 | XPS Pensions | Vacancies load by JavaScript from a Webitrent portal. | No feed. |
+
+## Added on 2026-12-16 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Finalyse through Broadridge (Tiers 6, 7 and 8; Tiers 1 to 5 were empty and Tier 3 stays dropped). 2 rows were already in the registry and did not use a slot (Triton Debt Opportunities, which hires through Triton Partners, and Mercer, whose careers page is careers.marsh.com, entry Marsh McLennan). Plain HTTP only. "Postings" is the size of the board where it was counted (approximate, from the endpoint); "In scope" is what survived the scope filter and was stored. 40 new candidates were appended to the backlog (39 rows were left after processing).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Kyriba | workday | `kyriba` / wd5 / `Kyriba-Careers` | n/a (429 on facet probe) | 2 | Treasury software vendor; board linked from kyriba.com/company/careers. |
+| Kearney | workday | `kearney` / wd504 / `External` | 139 | 26 | Whole board, no facet needed. |
+| Wise | smartrecruiters | `wise` | 329 | 7 | Wise plc. The Greenhouse board "wise" is an unrelated US firm. |
+| Adyen | greenhouse | `adyen` | 230 | 0 | Amsterdam, San Francisco, London among others; nothing matched the finance scope today. |
+| Worldline | sitemap (SuccessFactors) | `jobs.worldline.com/sitemap.xml`, target-city slugs only | 203 | 5 | Mostly Eastern Europe and India; city is the first word of the slug. |
+| Beazley | custom (`jibe`) | `careers.beazley.com` | n/a | 6 | iCIMS/Jibe API; the sitemap is access denied. |
+| Capco | greenhouse | `capco` | 662 | 11 | London, Milan, Zurich, Glasgow among the stored rows. |
+| Zanders | sitemap (RSS) | `careers.zandersgroup.com/jobs.rss` | n/a | 3 | Teamtailor career site. |
+| Sia Partners | sitemap (listing) | `/en/opportunities?page=0..4` | ~100 | 8 | Drupal listing, job pages opened; mostly French consulting roles. |
+| Charles River Associates | greenhouse | `charlesriverassociates` | 91 | 6 | London and Paris rows kept. |
+| Broadridge | workday | `broadridge` / wd5 / `Careers` | 52 | 52 | Job-detail calls hit 429 several times during the run and were retried; the run itself succeeded. Re-check the location filter if the count looks too high. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Finalyse | Vacancies page renders no job list and links no ATS. | No feed. |
+| Sciens Capital | Site fails TLS certificate verification from plain clients. | Unreachable. |
+| Kharis Capital | Static 2001-era home page, /careers is 404. | No careers page. |
+| Revolut | revolut.com answers 403; no public board under the name. | Blocked (403). |
+| Hiscox | hiscox.com answers 403; careers.hiscox.com gives 502. | Blocked (403). |
+| Oxera | Teamtailor board (oxera.teamtailor.com) with an empty jobs.rss today. | No vacancies; switch to sitemap with `rss_url` when roles appear. |
+| Lane Clark & Peacock | careers.lcp.com sitemap lists only content pages; vacancy search is client-rendered. | No feed. |
+| Simon-Kucher | Cornerstone OnDemand portal (simon-kucher.csod.com), JavaScript only. | No feed. |
+| Arthur D. Little | Marketing careers pages only, no vacancy list or ATS link. | No vacancy list. |
