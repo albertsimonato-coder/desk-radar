@@ -1555,3 +1555,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Lane Clark & Peacock | careers.lcp.com sitemap lists only content pages; vacancy search is client-rendered. | No feed. |
 | Simon-Kucher | Cornerstone OnDemand portal (simon-kucher.csod.com), JavaScript only. | No feed. |
 | Arthur D. Little | Marketing careers pages only, no vacancy list or ATS link. | No vacancy list. |
+
+## Added on 2026-12-17 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order: Allen & Company through Addax Energy (Tiers 2, 4 and 5; Tier 1 had only Allen & Company and Tier 3 stays dropped). None was already in the registry. Plain HTTP only. "Postings" is the size of the board where it was counted; "In scope" is what survived the scope filter and was stored. 40 new candidates were appended to the backlog.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Aksia | greenhouse | `aksia` | 15 | 1 | London investment role kept; rest New York / Athens. |
+| Crestline Investors | custom (`bamboohr`) | `crestline` | 5 | 1 | Mostly Fort Worth. |
+| Patrizia | sitemap (listing) | `/en/careers/jobs/` | 19 | 2 | TYPO3 listing, first office per role (Workday behind it); job pages not opened. |
+| DTCC | custom (`oracle`) | `ebxr.fa.us2.oraclecloud.com` / CX_1 | ~405 | 0 | Almost all US; nothing in the target countries today. |
+| Ampol | smartrecruiters | `ampol` | 121 | 44 | Australia / New Zealand retailer; locations mostly out of geography, kept rows are those the scope filter could not place. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Allen & Company | no public careers page | No feed / no careers page |
+| Capiton | static career page, no job list | No feed / no careers page |
+| Cobepa | no careers page | No feed / no careers page |
+| Vam Partners | no careers page | No feed / no careers page |
+| Lunar Capital | no careers page, site unreachable | Blocked |
+| Tristan Capital Partners | no careers page (404) | No feed / no careers page |
+| LaSalle Investment Management | no careers page (404) | No feed / no careers page |
+| Kennet Partners | no careers page (404) | No feed / no careers page |
+| Argentex | blocked/empty response | Blocked |
+| Quantlab | 403 to plain clients | Blocked |
+| Aquatic Capital | blocked/empty response | Blocked |
+| Euromobiliare | site answers 503 | Blocked |
+| Ginkgo Trading | JavaScript-loaded careers page | No feed / no careers page |
+| ICIS | blocked/empty response | Blocked |
+| Addax Energy | site unreachable | Blocked |

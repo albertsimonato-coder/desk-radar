@@ -9662,3 +9662,186 @@
   careers_url: https://www.broadridge.com/careers
   active: true
   notes: Workday board linked from broadridge.com/careers.
+
+# ---- Added 2026-12-17 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Allen & Company
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.allenco.com/
+  active: true
+  notes: Private bank with no public careers page or job feed (allencoinvestment-style sites found are unrelated firms).
+
+# Private equity, private credit, infrastructure
+- name: Crestline Investors
+  priority: 2
+  group: asset_manager
+  ats: custom
+  config:
+    kind: bamboohr
+    subdomain: crestline
+  careers_url: https://www.crestlineinvestors.com/careers/
+  active: true
+  notes: BambooHR careers list linked from crestlineinvestors.com/careers (mostly Fort Worth, a few London roles).
+
+- name: Capiton
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://capiton.de/en/career/
+  active: true
+  notes: Berlin PE house; career page is static WordPress content with an email contact, no job list or ATS link.
+
+- name: Cobepa
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cobepa.com
+  active: true
+  notes: Brussels PE house; no careers page (/careers is 404) and no ATS link on the home page.
+
+- name: Vam Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.vam-partners.com
+  active: true
+  notes: No careers page or ATS link found on the site.
+
+- name: Lunar Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lunarcapital.net
+  active: true
+  notes: No careers page; lunarcapital.com does not connect and lunarcapital.net carries no jobs.
+
+- name: Tristan Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.tristan-capital.com
+  active: true
+  notes: /careers is 404 and the home page links no ATS; vacancies are not published in a readable list.
+
+- name: Patrizia
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.patrizia.ag/en/careers/jobs/
+    index_item_regex: '<a href="(?P<url>/en/careers/jobs/detail/[^"]+)">.*?<div class="workday__result-title">(?P<title>[^<]+)</div>\s*<div class="workday__result-info">\s*[^|]*\|\s*(?P<location>[^<\n]+)'
+    fetch_pages: false
+    job_url_pattern: "patrizia\\.ag/en/careers/jobs/detail/"
+  careers_url: https://www.patrizia.ag/en/careers/jobs/
+  active: true
+  notes: TYPO3 site fed by Workday; title and location (first office) read from the server-rendered listing (19 roles). No posting date.
+
+- name: LaSalle Investment Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.lasalle.com
+  active: true
+  notes: Part of JLL; /careers and /about/careers are 404 and no ATS link is on the site.
+
+- name: Aksia
+  priority: 2
+  group: asset_manager
+  ats: greenhouse
+  config:
+    board: aksia
+  careers_url: https://www.aksia.com/
+  active: true
+  notes: Greenhouse board (15 roles, a few in London).
+
+- name: Kennet Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.kennet.com
+  active: true
+  notes: Next.js site with no careers page (/careers is 404) and no ATS link.
+
+# Sales and trading, brokers, exchanges, market infrastructure
+- name: DTCC
+  priority: 2
+  group: exchange
+  ats: custom
+  config:
+    kind: oracle
+    host: ebxr.fa.us2.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.dtcc.com/about/careers
+  active: true
+  notes: Oracle HCM Cloud recruiting site read through its public REST API (linked from dtcc.com/about/careers).
+
+- name: Argentex
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.argentex.com/careers
+  active: true
+  notes: Site returns an empty/blocked response to plain HTTP clients through the proxy; no feed found.
+
+- name: Quantlab
+  priority: 2
+  group: prop_trading
+  ats: manual
+  careers_url: https://www.quantlab.com/careers
+  active: true
+  notes: quantlab.com/careers answers 403 to non-browser clients.
+
+- name: Aquatic Capital
+  priority: 2
+  group: prop_trading
+  ats: manual
+  careers_url: https://www.aquaticcapital.com
+  active: true
+  notes: Site returns an empty/blocked response to plain HTTP clients; no public board under that name (the Ashby slug is empty).
+
+- name: Euromobiliare
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.credemeuromobiliarepb.it/
+  active: true
+  notes: Now Credem Euromobiliare Private Banking; euromobiliare.com answers 503 and the Credem site shows no ATS link.
+
+- name: Ginkgo Trading
+  priority: 2
+  group: prop_trading
+  ats: manual
+  careers_url: https://www.ginkgotrading.com/careers/
+  active: true
+  notes: WordPress careers page loaded by JavaScript (admin-ajax), no ATS link or readable job list.
+
+# Commodities trading, energy, metals, agri, shipping
+- name: ICIS
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.icis.com/explore/careers
+  active: true
+  notes: Site returns an empty/blocked response to plain HTTP clients; no feed found.
+
+- name: Ampol
+  priority: 2
+  group: commodities
+  ats: smartrecruiters
+  config:
+    company: ampol
+  careers_url: https://www.ampol.com.au/about-ampol/careers
+  active: true
+  notes: SmartRecruiters board (~120 roles, almost all Australia and New Zealand, so little falls in scope).
+
+- name: Addax Energy
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.addaxenergy.com
+  active: true
+  notes: Site does not connect through the proxy; no careers page or ATS found.

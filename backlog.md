@@ -22,22 +22,24 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Allen & Company | boutique | 2 | |
+| Hamilton Lane Advisors | advisory | 2 | |
+| Fenchurch Advisory Partners | boutique | 2 | |
+| Vernon Partners | boutique | 2 | |
+| Canaccord Genuity Europe | boutique | 2 | |
+| Oakley Advisory | advisory | 2 | |
+| Aon Valuation Advisory | advisory | 2 | |
+| Arrowpoint Advisory | boutique | 2 | |
+| Kroll Valuation Services | advisory | 2 | |
+| Jamieson Corporate Finance | boutique | 2 | |
+| Rede Partners | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Crestline Investors | asset_manager | 2 | |
-| Capiton | asset_manager | 2 | |
-| Cobepa | asset_manager | 2 | |
-| Vam Partners | asset_manager | 2 | |
-| Lunar Capital | asset_manager | 2 | |
-| Tristan Capital Partners | asset_manager | 2 | |
-| Patrizia | asset_manager | 2 | |
-| LaSalle Investment Management | asset_manager | 2 | |
-| Aksia | asset_manager | 2 | |
-| Kennet Partners | asset_manager | 2 | |
+| Inflexion Private Equity | asset_manager | 2 | |
+| LDC Private Equity | asset_manager | 2 | |
+| Intermediate Capital Partners | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -50,20 +52,24 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| DTCC | exchange | 2 | |
-| Argentex | bank | 2 | |
-| Quantlab | prop_trading | 2 | |
-| Aquatic Capital | prop_trading | 2 | |
-| Euromobiliare | bank | 2 | |
-| Ginkgo Trading | prop_trading | 2 | |
+| Investec Capital Markets | bank | 2 | |
+| London Stock Exchange Derivatives | exchange | 2 | |
+| BME Group | exchange | 2 | |
+| Equita Group | bank | 2 | |
+| Hauck Aufhaeuser Lampe | bank | 2 | |
+| Investec Bank | bank | 2 | |
+| Peel Hunt Brokerage | bank | 2 | |
+| Redburn Atlantic | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| ICIS | commodities | 2 | |
-| Ampol | commodities | 2 | |
-| Addax Energy | commodities | 2 | |
+| Mitsui Bussan Commodities | commodities | 2 | |
+| Statkraft Trading | commodities | 2 | |
+| Vattenfall Energy Trading | commodities | 2 | |
+| Orsted Trading | commodities | 2 | |
+| Mabanaft Group | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -73,6 +79,7 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | KfW | bank | 2 | |
 | Chatham Financial | advisory | 2 | |
 | Lloyd's Market Association | corporate | 2 | |
+| ISS Market Intelligence | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
@@ -84,6 +91,10 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Hermes GPE | asset_manager | 2 | |
 | Fondaco SGR | asset_manager | 2 | |
 | Brandes | asset_manager | 2 | |
+| Marshall Wace Asset Management | asset_manager | 2 | |
+| Systematica Investments | asset_manager | 2 | |
+| Azimut Group | asset_manager | 2 | |
+| Janus Henderson Investors | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -138,6 +149,14 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Dealogic | advisory | 2 | |
 | Mergermarket | advisory | 2 | |
 | Pitchbook | advisory | 2 | |
+| LEK Consulting | advisory | 2 | |
+| Alix Partners | advisory | 2 | |
+| Huron Consulting | advisory | 2 | |
+| Accuracy Consulting | advisory | 2 | |
+| Efficio | advisory | 2 | |
+| Stout Risius Ross | advisory | 2 | |
+| Ernst Young Parthenon | advisory | 2 | |
+| Houlihan Lokey Financial Advisory | advisory | 2 | |
 
 ## Processed
 
@@ -1177,3 +1196,23 @@ registry" means it was there before.
 | Simon-Kucher | 2026-12-16 | manual (Cornerstone JavaScript portal) |
 | Arthur D. Little | 2026-12-16 | manual (no vacancy list or ATS link) |
 | Broadridge | 2026-12-16 | live (Workday, 52 in scope) |
+| Crestline Investors | 2026-12-17 | live (BambooHR) |
+| Patrizia | 2026-12-17 | live (TYPO3 listing, 19 roles, 2 in scope) |
+| Aksia | 2026-12-17 | live (Greenhouse) |
+| DTCC | 2026-12-17 | live (Oracle HCM REST API, ~405 roles, none in scope today) |
+| Ampol | 2026-12-17 | live (SmartRecruiters, ~120 roles, mostly Australia) |
+| Allen & Company | 2026-12-17 | manual (no public careers page) |
+| Capiton | 2026-12-17 | manual (static career page, no job list) |
+| Cobepa | 2026-12-17 | manual (no careers page) |
+| Vam Partners | 2026-12-17 | manual (no careers page) |
+| Lunar Capital | 2026-12-17 | manual (no careers page, site unreachable) |
+| Tristan Capital Partners | 2026-12-17 | manual (no careers page (404)) |
+| LaSalle Investment Management | 2026-12-17 | manual (no careers page (404)) |
+| Kennet Partners | 2026-12-17 | manual (no careers page (404)) |
+| Argentex | 2026-12-17 | manual (blocked/empty response) |
+| Quantlab | 2026-12-17 | manual (403 to plain clients) |
+| Aquatic Capital | 2026-12-17 | manual (blocked/empty response) |
+| Euromobiliare | 2026-12-17 | manual (site answers 503) |
+| Ginkgo Trading | 2026-12-17 | manual (JavaScript-loaded careers page) |
+| ICIS | 2026-12-17 | manual (blocked/empty response) |
+| Addax Energy | 2026-12-17 | manual (site unreachable) |
