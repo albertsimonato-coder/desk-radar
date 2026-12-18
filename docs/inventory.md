@@ -1587,3 +1587,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Ginkgo Trading | JavaScript-loaded careers page | No feed / no careers page |
 | ICIS | blocked/empty response | Blocked |
 | Addax Energy | site unreachable | Blocked |
+
+## Added on 2026-12-18 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Hamilton Lane Advisors through Datasite: 20 new employers plus 23 rows that were already in the registry (Hamilton Lane, Fenchurch Advisory, Canaccord Genuity, Aon, Kroll, Inflexion, LDC, ICG, Investec x2, LSEG, Equita, Peel Hunt, Redburn, Mitsui & Co, Statkraft, Vattenfall, Mabanaft, Federated Hermes, Marshall Wace, Systematica, Azimut, Janus Henderson). Plain HTTP only. "Postings" is the size of the board where it was counted; "In scope" is what survived the scope filter and was stored. 40 new candidates were appended to the backlog (the registry is nearly saturated, so candidates are smaller names).
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Datasite | workday | `datasite` / wd1 / `datasite` | 6 | 6 | Linked from datasite.com careers page; London, Paris, Milan sales roles. |
+| ISS Market Intelligence | workday | `issgovernance` / wd1 / `ISScareers` | 53 | 2 | Whole ISS STOXX board. Workday answered 429 for a few seconds before succeeding. |
+| Lloyd's Market Association | custom (`bamboohr`) | `lmalloyds` | 2 | 1 | London; one speculative application row dropped by scope. |
+| KfW | sitemap | `jobs.kfw.de/sitemap.xml`, pattern `ac=jobad` | ~80 | 0 | JSON-LD on job pages; mostly Frankfurt so nothing in scope yet; 18 pages still to open next run. |
+| Brandes | sitemap (listing) | `brandes.com/careers`, pattern `/careers/details/` | 3 | 0 | San Diego manager; the three roles are US IT/data. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Vernon Partners | stub site (114 bytes), no careers page | No feed / no careers page |
+| Oakley Advisory | TLS verification failure / 502 | Blocked |
+| Arrowpoint Advisory | Cloudflare browser challenge on careers page | Blocked |
+| Jamieson Corporate Finance | WordPress site, no careers page | No feed / no careers page |
+| Rede Partners | static join-the-team page, no job list | No feed / no careers page |
+| BME Group | grupobme.es resets the connection; bolsasymercados.es has no careers link | Blocked |
+| Hauck Aufhaeuser Lampe | now Bethmann HAL, careers go to karriere.abnamro.de | No feed / no careers page |
+| Orsted Trading | sitemap behind Azure WAF, JavaScript job search | Blocked |
+| AM Best | Radware bot challenge | Blocked |
+| Chatham Financial | 403 to plain clients | Blocked |
+| Gravis Capital | connection reset | Blocked |
+| Anthilia Capital Partners | "Lavora con noi" page with no job list | No feed / no careers page |
+| Zenith Investment Partners | no careers page found | No feed / no careers page |
+| Fondaco SGR | TLS failure | Blocked |
+| Preqin | careers 404; part of BlackRock, whose Workday board is already scanned | No feed / no careers page |

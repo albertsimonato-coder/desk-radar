@@ -22,24 +22,34 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hamilton Lane Advisors | advisory | 2 | |
-| Fenchurch Advisory Partners | boutique | 2 | |
-| Vernon Partners | boutique | 2 | |
-| Canaccord Genuity Europe | boutique | 2 | |
-| Oakley Advisory | advisory | 2 | |
-| Aon Valuation Advisory | advisory | 2 | |
-| Arrowpoint Advisory | boutique | 2 | |
-| Kroll Valuation Services | advisory | 2 | |
-| Jamieson Corporate Finance | boutique | 2 | |
-| Rede Partners | boutique | 2 | |
+| Bowers Advisory | boutique | 2 | |
+| Tamesis Partners | boutique | 2 | |
+| Ion Pacific | boutique | 2 | |
+| Whitman Howard | boutique | 2 | |
+| Dow Schofield Watts | advisory | 2 | |
+| Valuescope | advisory | 2 | |
+| Greenhill & Co | boutique | 2 | |
+| finnCap Group | boutique | 2 | |
+| Mooreland Partners | boutique | 2 | |
+| Hamilton Bradshaw | boutique | 2 | |
+| Cairn Financial Advisers | boutique | 2 | |
+| Shard Capital | boutique | 2 | |
+| Ambrian Capital | boutique | 2 | |
+| Leumi ABL Corporate Finance | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Inflexion Private Equity | asset_manager | 2 | |
-| LDC Private Equity | asset_manager | 2 | |
-| Intermediate Capital Partners | asset_manager | 2 | |
+| Crédit Mutuel Equity | asset_manager | 2 | |
+| Idinvest Partners | asset_manager | 2 | |
+| Cathay Capital | asset_manager | 2 | |
+| Abenex Capital | asset_manager | 2 | |
+| Wafra Capital | asset_manager | 2 | |
+| Horizon Capital Partners | asset_manager | 2 | |
+| Isomer Capital | asset_manager | 2 | |
+| Zeta Capital Partners | asset_manager | 2 | |
+| Fremman Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -52,56 +62,43 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Investec Capital Markets | bank | 2 | |
-| London Stock Exchange Derivatives | exchange | 2 | |
-| BME Group | exchange | 2 | |
-| Equita Group | bank | 2 | |
-| Hauck Aufhaeuser Lampe | bank | 2 | |
-| Investec Bank | bank | 2 | |
-| Peel Hunt Brokerage | bank | 2 | |
-| Redburn Atlantic | bank | 2 | |
+| Invest Securities | bank | 2 | |
+| Gilbert Dupont | bank | 2 | |
+| Sparta Commodities | bank | 2 | |
+| Monecor London | bank | 2 | |
+| Danske Markets | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Mitsui Bussan Commodities | commodities | 2 | |
-| Statkraft Trading | commodities | 2 | |
-| Vattenfall Energy Trading | commodities | 2 | |
-| Orsted Trading | commodities | 2 | |
-| Mabanaft Group | commodities | 2 | |
+| Bomin Group | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| AM Best | advisory | 2 | |
-| KfW | bank | 2 | |
-| Chatham Financial | advisory | 2 | |
-| Lloyd's Market Association | corporate | 2 | |
-| ISS Market Intelligence | advisory | 2 | |
+| Autorite des Marches Financiers | bank | 2 | |
+| Nordic Investment Bank | bank | 2 | |
+| Council of Europe Development Bank | bank | 2 | |
+| Verisk Maplecroft | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Gravis Capital | asset_manager | 2 | |
-| Anthilia Capital Partners | asset_manager | 2 | |
-| Zenith Investment Partners | asset_manager | 2 | |
-| Hermes GPE | asset_manager | 2 | |
-| Fondaco SGR | asset_manager | 2 | |
-| Brandes | asset_manager | 2 | |
-| Marshall Wace Asset Management | asset_manager | 2 | |
-| Systematica Investments | asset_manager | 2 | |
-| Azimut Group | asset_manager | 2 | |
-| Janus Henderson Investors | asset_manager | 2 | |
+| Jupiter Fund Management | asset_manager | 2 | |
+| Mediolanum Gestione Fondi | asset_manager | 2 | |
+| Kryalos SGR | asset_manager | 2 | |
+| Heptagon Capital | asset_manager | 2 | |
+| Sanlam Investments | asset_manager | 2 | |
+| Findlay Park Partners | asset_manager | 2 | |
+| Seilern Investment Management | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Preqin | corporate | 2 |  |
-| Datasite | corporate | 2 |  |
 | Strategy& | advisory | 2 | |
 | Brunswick Group | advisory | 2 | |
 | FGS Global | advisory | 2 | |
@@ -1216,3 +1213,46 @@ registry" means it was there before.
 | Ginkgo Trading | 2026-12-17 | manual (JavaScript-loaded careers page) |
 | ICIS | 2026-12-17 | manual (blocked/empty response) |
 | Addax Energy | 2026-12-17 | manual (site unreachable) |
+| Hamilton Lane Advisors | 2026-12-18 | already in registry (as Hamilton Lane) |
+| Fenchurch Advisory Partners | 2026-12-18 | already in registry (as Fenchurch Advisory) |
+| Vernon Partners | 2026-12-18 | manual (stub site, no careers page) |
+| Canaccord Genuity Europe | 2026-12-18 | already in registry (as Canaccord Genuity) |
+| Oakley Advisory | 2026-12-18 | manual (TLS/502 errors, no careers page) |
+| Aon Valuation Advisory | 2026-12-18 | already in registry (as Aon) |
+| Arrowpoint Advisory | 2026-12-18 | manual (Cloudflare challenge (403)) |
+| Kroll Valuation Services | 2026-12-18 | already in registry (as Kroll) |
+| Jamieson Corporate Finance | 2026-12-18 | manual (no careers page) |
+| Rede Partners | 2026-12-18 | manual (static page, no job list) |
+| Inflexion Private Equity | 2026-12-18 | already in registry (as Inflexion) |
+| LDC Private Equity | 2026-12-18 | already in registry (as LDC) |
+| Intermediate Capital Partners | 2026-12-18 | already in registry (as Intermediate Capital Group (ICG)) |
+| Investec Capital Markets | 2026-12-18 | already in registry (as Investec) |
+| London Stock Exchange Derivatives | 2026-12-18 | already in registry (as LSEG) |
+| BME Group | 2026-12-18 | manual (connection reset, no careers page) |
+| Equita Group | 2026-12-18 | already in registry (as Equita) |
+| Hauck Aufhaeuser Lampe | 2026-12-18 | manual (ABN AMRO group portal, no feed) |
+| Investec Bank | 2026-12-18 | already in registry (as Investec) |
+| Peel Hunt Brokerage | 2026-12-18 | already in registry (as Peel Hunt) |
+| Redburn Atlantic | 2026-12-18 | already in registry (as Redburn) |
+| Mitsui Bussan Commodities | 2026-12-18 | already in registry (as Mitsui & Co) |
+| Statkraft Trading | 2026-12-18 | already in registry (as Statkraft) |
+| Vattenfall Energy Trading | 2026-12-18 | already in registry (as Vattenfall) |
+| Orsted Trading | 2026-12-18 | manual (Azure WAF 403, JavaScript job search) |
+| Mabanaft Group | 2026-12-18 | already in registry (as Mabanaft) |
+| AM Best | 2026-12-18 | manual (Radware bot challenge) |
+| KfW | 2026-12-18 | live (sitemap of job ads, ~80 pages, 0 in scope so far) |
+| Chatham Financial | 2026-12-18 | manual (403 to plain clients) |
+| Lloyd's Market Association | 2026-12-18 | live (BambooHR, 2 roles, 1 in scope) |
+| ISS Market Intelligence | 2026-12-18 | live (Workday ISS STOXX board, 53 roles, 2 in scope) |
+| Gravis Capital | 2026-12-18 | manual (connection reset, no careers page) |
+| Anthilia Capital Partners | 2026-12-18 | manual (no job list (open applications only)) |
+| Zenith Investment Partners | 2026-12-18 | manual (no careers page) |
+| Hermes GPE | 2026-12-18 | already in registry (as Federated Hermes) |
+| Fondaco SGR | 2026-12-18 | manual (TLS failure, no careers page) |
+| Brandes | 2026-12-18 | live (careers page + detail pages, 3 US roles, 0 in scope) |
+| Marshall Wace Asset Management | 2026-12-18 | already in registry (as Marshall Wace) |
+| Systematica Investments | 2026-12-18 | already in registry (as Systematica) |
+| Azimut Group | 2026-12-18 | already in registry (as Azimut) |
+| Janus Henderson Investors | 2026-12-18 | already in registry (as Janus Henderson) |
+| Preqin | 2026-12-18 | manual (careers page 404; now BlackRock) |
+| Datasite | 2026-12-18 | live (Workday, 6 roles, all in scope) |

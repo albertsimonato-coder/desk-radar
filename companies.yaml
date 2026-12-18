@@ -9845,3 +9845,184 @@
   careers_url: https://www.addaxenergy.com
   active: true
   notes: Site does not connect through the proxy; no careers page or ATS found.
+
+# ---- Added 2026-12-18 (evening routine) ---------------------------------------
+- name: Datasite
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: datasite
+    wd: wd1
+    site: datasite
+  careers_url: https://www.datasite.com/en/company/careers
+  active: true
+  notes: Workday board linked from the careers page (M&A deal-room software; worldwide, scope filter keeps target cities).
+
+- name: ISS Market Intelligence
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: issgovernance
+    wd: wd1
+    site: ISScareers
+  careers_url: https://www.iss-stoxx.com/about/careers/
+  active: true
+  notes: ISS STOXX group Workday board (~50 roles worldwide; Market Intelligence has no board of its own).
+
+- name: Lloyd's Market Association
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: bamboohr
+    subdomain: lmalloyds
+  careers_url: https://lmalloyds.bamboohr.com/careers
+  active: true
+  notes: BambooHR careers page linked from lmalloyds.com/who-we-are/work-with-us (London; mostly speculative applications).
+
+- name: KfW
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.kfw.de/sitemap.xml
+    job_url_pattern: "jobs\\.kfw\\.de/index\\.php\\?ac=jobad"
+  careers_url: https://jobs.kfw.de/index.php?ac=start
+  active: true
+  notes: KfW career portal; sitemap lists ~80 job ads with JSON-LD (mostly Frankfurt; German development bank).
+
+- name: Brandes
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.brandes.com/careers
+    job_url_pattern: "brandes\\.com/careers/details/"
+    max_new_pages: 20
+  careers_url: https://www.brandes.com/careers
+  active: true
+  notes: Server-rendered careers page with detail pages (San Diego investment manager; few roles in target geography).
+
+- name: Vernon Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.vernonpartners.com
+  active: true
+  notes: Site answers with a 114-byte stub page; no careers page or ATS found.
+
+- name: Oakley Advisory
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.oakleyadvisory.com
+  active: true
+  notes: Site fails TLS verification (self-signed certificate) or answers 502; no careers page or ATS found.
+
+- name: Arrowpoint Advisory
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.arrowpointadvisory.com/careers/
+  active: true
+  notes: Careers page is behind a Cloudflare browser challenge (403 to plain clients).
+
+- name: Jamieson Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://jamiesoncf.com
+  active: true
+  notes: WordPress site, no careers page (404) and no job feed found.
+
+- name: Rede Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.rede-partners.com/join-the-team
+  active: true
+  notes: Static join-the-team page, no job list or ATS link.
+
+- name: BME Group
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.bolsasymercados.es/en/bme-exchange.html
+  active: true
+  notes: grupobme.es resets the connection; bolsasymercados.es has no careers page or ATS link.
+
+- name: Hauck Aufhaeuser Lampe
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bethmann-hal.de/de/karriere/index.html
+  active: true
+  notes: Now Bethmann HAL (ABN AMRO group); careers page links to karriere.abnamro.de, bespoke portal not feed-readable.
+
+- name: Orsted Trading
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://orsted.com/en/careers/areas-of-work/trading-and-revenue
+  active: true
+  notes: Careers pages list areas of work only; sitemap behind an Azure WAF (403), job search is JavaScript-only.
+
+- name: AM Best
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://ambest.com
+  active: true
+  notes: Radware bot challenge answers plain clients; no feed reachable.
+
+- name: Chatham Financial
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://cf.com/careers
+  active: true
+  notes: Careers page answers 403 to plain clients.
+
+- name: Gravis Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.gravis.co.uk
+  active: true
+  notes: Site resets the connection through the proxy; no careers page or ATS found.
+
+- name: Anthilia Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://anthilia.it/lavora-con-noi/
+  active: true
+  notes: WordPress page 'Lavora con noi' with no job list or ATS link (open applications only).
+
+- name: Zenith Investment Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.zenith.it
+  active: true
+  notes: No careers page found (zenith.it/en/careers 404); Australian ratings house, no feed.
+
+- name: Fondaco SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.fondaco.com
+  active: true
+  notes: Site fails TLS verification through the proxy; no careers page or ATS found.
+
+- name: Preqin
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.preqin.com
+  active: true
+  notes: preqin.com/careers answers 404; now part of BlackRock, whose Workday board is already scanned.
