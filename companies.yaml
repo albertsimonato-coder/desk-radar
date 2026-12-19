@@ -10026,3 +10026,169 @@
   careers_url: https://www.preqin.com
   active: true
   notes: preqin.com/careers answers 404; now part of BlackRock, whose Workday board is already scanned.
+
+# ---- Added 2026-12-19 (evening routine) ---------------------------------------
+- name: Wafra Capital
+  priority: 2
+  group: asset_manager
+  ats: custom
+  config:
+    kind: wordpress
+    base: https://www.wafra.com/wp-json/wp/v2
+    type: positions
+  careers_url: https://www.wafra.com/our-firm/careers/
+  active: true
+  notes: "WordPress REST API with a `positions` post type behind the careers page's \"Open Positions\" block (empty today). Cloudflare challenges curl but lets httpx through."
+
+- name: Bowers Advisory
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://bowersadvisory.com/
+  active: true
+  notes: No careers page (/careers answers 404); static site with no vacancy list.
+
+- name: Tamesis Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.tamesispartners.com
+  active: true
+  notes: No careers page (/careers answers 404); site only has a contact section.
+
+- name: Ion Pacific
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://ionpacific.com/careers/
+  active: true
+  notes: WordPress careers page with placeholder text only; applications by email to investor relations, no job feed.
+
+- name: Whitman Howard
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.whitmanhoward.com
+  active: true
+  notes: Site unreachable from plain HTTP clients (502 through the proxy); no careers page or ATS found.
+
+- name: Dow Schofield Watts
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.dswadvisory.com
+  active: true
+  notes: dswadvisory.com is a parked domain (redirects to a lander); real site and careers page not found.
+
+- name: Valuescope
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.valuescope.com
+  active: true
+  notes: valuescope.com is a parked domain (redirects to a lander); real site and careers page not found.
+
+- name: finnCap Group
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.cavendish.com/current-vacancies/
+  active: true
+  notes: Now Cavendish. WordPress vacancies page shows one inline role (Corporate Finance Associate) with no link or feed; no vacancy post type in the REST API.
+
+- name: Mooreland Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.moorelandpartners.com
+  active: true
+  notes: Site unreachable from plain HTTP clients (502 through the proxy); no careers page found.
+
+- name: Hamilton Bradshaw
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.hamiltonbradshaw.com
+  active: true
+  notes: No careers page (/careers answers 404); site is a growth-capital investor, no job list.
+
+- name: Cairn Financial Advisers
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.cairnfa.com
+  active: true
+  notes: Site unreachable from plain HTTP clients (502 through the proxy); search found no careers page.
+
+- name: Shard Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://shardcapital.com/
+  active: true
+  notes: 403 to plain HTTP clients.
+
+- name: Ambrian Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.ambriancapital.com
+  active: true
+  notes: Site unreachable from plain HTTP clients (502 through the proxy); no careers page found.
+
+- name: Leumi ABL Corporate Finance
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.leumiabl.co.uk
+  active: true
+  notes: Site returns an empty page to plain clients and /careers answers 404; no feed.
+
+- name: Crédit Mutuel Equity
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.creditmutuel-equity.eu/fr/index.html
+  active: true
+  notes: "Corporate site with no careers page or job list (menu: ADN, équipe, portefeuille, contact)."
+
+- name: Cathay Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cathaycapital.com
+  active: true
+  notes: No careers page found (/careers and /join-us answer 404); no ATS link on the site.
+
+- name: Abenex Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.abenex.com/fr
+  active: true
+  notes: No careers page found (/fr/nous-rejoindre and /en/careers answer 404); no ATS link.
+
+- name: Horizon Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.horizoncapitalpartners.com
+  active: true
+  notes: horizoncapitalpartners.com is a parked domain (redirects to a lander); real site not found.
+
+- name: Isomer Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://isomercapital.com/
+  active: true
+  notes: WordPress site with no careers page (/careers answers 404) and no job post type.
+
+- name: Zeta Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://zetacapitalpartners.com/
+  active: true
+  notes: No careers page or ATS link found; web search returned nothing on the firm.
+

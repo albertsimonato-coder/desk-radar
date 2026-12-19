@@ -22,33 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bowers Advisory | boutique | 2 | |
-| Tamesis Partners | boutique | 2 | |
-| Ion Pacific | boutique | 2 | |
-| Whitman Howard | boutique | 2 | |
-| Dow Schofield Watts | advisory | 2 | |
-| Valuescope | advisory | 2 | |
-| Greenhill & Co | boutique | 2 | |
-| finnCap Group | boutique | 2 | |
-| Mooreland Partners | boutique | 2 | |
-| Hamilton Bradshaw | boutique | 2 | |
-| Cairn Financial Advisers | boutique | 2 | |
-| Shard Capital | boutique | 2 | |
-| Ambrian Capital | boutique | 2 | |
-| Leumi ABL Corporate Finance | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Crédit Mutuel Equity | asset_manager | 2 | |
-| Idinvest Partners | asset_manager | 2 | |
-| Cathay Capital | asset_manager | 2 | |
-| Abenex Capital | asset_manager | 2 | |
-| Wafra Capital | asset_manager | 2 | |
-| Horizon Capital Partners | asset_manager | 2 | |
-| Isomer Capital | asset_manager | 2 | |
-| Zeta Capital Partners | asset_manager | 2 | |
 | Fremman Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
@@ -1256,3 +1234,25 @@ registry" means it was there before.
 | Janus Henderson Investors | 2026-12-18 | already in registry (as Janus Henderson) |
 | Preqin | 2026-12-18 | manual (careers page 404; now BlackRock) |
 | Datasite | 2026-12-18 | live (Workday, 6 roles, all in scope) |
+| Bowers Advisory | 2026-12-19 | manual (no careers page) |
+| Tamesis Partners | 2026-12-19 | manual (no careers page) |
+| Ion Pacific | 2026-12-19 | manual (placeholder careers page, applications by email) |
+| Whitman Howard | 2026-12-19 | manual (502 through the proxy, no careers page) |
+| Dow Schofield Watts | 2026-12-19 | manual (parked domain, no careers page) |
+| Valuescope | 2026-12-19 | manual (parked domain, no careers page) |
+| Greenhill & Co | 2026-12-19 | already in registry (as Mizuho EMEA; Greenhill is now part of Mizuho) |
+| finnCap Group | 2026-12-19 | manual (now Cavendish; one inline role, no feed) |
+| Mooreland Partners | 2026-12-19 | manual (502 through the proxy, no careers page) |
+| Hamilton Bradshaw | 2026-12-19 | manual (no careers page) |
+| Cairn Financial Advisers | 2026-12-19 | manual (502 through the proxy, no careers page) |
+| Shard Capital | 2026-12-19 | manual (403 to plain clients) |
+| Ambrian Capital | 2026-12-19 | manual (502 through the proxy, no careers page) |
+| Leumi ABL Corporate Finance | 2026-12-19 | manual (empty page to plain clients, no careers page) |
+| Crédit Mutuel Equity | 2026-12-19 | manual (no careers page) |
+| Idinvest Partners | 2026-12-19 | already in registry (as Eurazeo) |
+| Cathay Capital | 2026-12-19 | manual (no careers page) |
+| Abenex Capital | 2026-12-19 | manual (no careers page) |
+| Wafra Capital | 2026-12-19 | live (WordPress REST API, `positions` type, 0 open roles today) |
+| Horizon Capital Partners | 2026-12-19 | manual (parked domain, no careers page) |
+| Isomer Capital | 2026-12-19 | manual (no careers page) |
+| Zeta Capital Partners | 2026-12-19 | manual (no careers page) |

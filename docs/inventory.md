@@ -1619,3 +1619,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Zenith Investment Partners | no careers page found | No feed / no careers page |
 | Fondaco SGR | TLS failure | Blocked |
 | Preqin | careers 404; part of BlackRock, whose Workday board is already scanned | No feed / no careers page |
+
+## Added on 2026-12-19 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Bowers Advisory through Zeta Capital Partners: 20 new employers plus 2 rows already in the registry (Greenhill & Co, now part of Mizuho, covered by Mizuho EMEA; Idinvest Partners, now Eurazeo). Plain HTTP only. The queue still holds 73 rows, so no new candidates were appended.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Wafra Capital | custom (`wordpress`) | `wafra.com/wp-json/wp/v2`, type `positions` | 0 | 0 | Careers page has an empty "Open Positions" block; Cloudflare challenges curl but httpx passes. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Bowers Advisory | no careers page | No feed / no careers page |
+| Tamesis Partners | no careers page | No feed / no careers page |
+| Ion Pacific | placeholder careers page, applications by email | No feed / no careers page |
+| Whitman Howard | 502 through the proxy, no careers page | Blocked |
+| Dow Schofield Watts | parked domain, no careers page | No feed / no careers page |
+| Valuescope | parked domain, no careers page | No feed / no careers page |
+| finnCap Group | now Cavendish; one inline role, no feed | No feed / no careers page |
+| Mooreland Partners | 502 through the proxy, no careers page | Blocked |
+| Hamilton Bradshaw | no careers page | No feed / no careers page |
+| Cairn Financial Advisers | 502 through the proxy, no careers page | Blocked |
+| Shard Capital | 403 to plain clients | Blocked |
+| Ambrian Capital | 502 through the proxy, no careers page | Blocked |
+| Leumi ABL Corporate Finance | empty page to plain clients, no careers page | Blocked |
+| Crédit Mutuel Equity | no careers page | No feed / no careers page |
+| Cathay Capital | no careers page | No feed / no careers page |
+| Abenex Capital | no careers page | No feed / no careers page |
+| Horizon Capital Partners | parked domain, no careers page | No feed / no careers page |
+| Isomer Capital | no careers page | No feed / no careers page |
+| Zeta Capital Partners | no careers page | No feed / no careers page |
