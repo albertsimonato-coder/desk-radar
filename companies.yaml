@@ -10192,3 +10192,185 @@
   active: true
   notes: No careers page or ATS link found; web search returned nothing on the firm.
 
+
+# ---- Added 2026-12-20 (evening routine) ---------------------------------------
+# Private equity, private credit, infrastructure
+- name: Fremman Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.fremman.com
+  active: true
+  notes: fremman.com drops the connection from plain clients; no careers page seen.
+
+# Sales and trading, brokers, exchanges, market infrastructure
+- name: Invest Securities
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.invest-securities.com/carrieres
+  active: true
+  notes: Redirects to all-invest.com (WordPress group site); no job list or ATS link found.
+
+- name: Gilbert Dupont
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.gilbertdupont.fr
+  active: true
+  notes: gilbertdupont.fr resets the connection from plain clients; no careers page seen.
+
+- name: Sparta Commodities
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.sparta.co.uk
+  active: true
+  notes: sparta.co.uk answers 403 to non-browser clients.
+
+- name: Monecor London
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.monecor.com
+  active: true
+  notes: Site returns a 114-byte placeholder page; no careers page.
+
+# Commodities trading, energy, metals, agri, shipping
+- name: Bomin Group
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.bomin.com
+  active: true
+  notes: bomin.com fails TLS verification; no careers page reachable (its Bominflot subsidiary is listed separately).
+
+# Market risk, treasury, central banks, ratings, insurance markets
+- name: Nordic Investment Bank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.nib.int/careers
+  active: true
+  notes: Careers page embeds a Reachmee job list (web103.reachmee.com) loaded in the browser; no feed or adapter.
+
+- name: Council of Europe Development Bank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.coebank.org/sitemap.xml
+    job_url_pattern: "jobs\\.coebank\\.org/job/"
+  careers_url: https://jobs.coebank.org/search
+  active: true
+  notes: SuccessFactors career site (Paris); sitemap lists the job pages.
+
+- name: Verisk Maplecroft
+  priority: 2
+  group: advisory
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.maplecroft.com/company/careers/
+  active: true
+  notes: Verisk group Oracle HCM Cloud site read through its REST API (Maplecroft is one business unit; the scope filter drops the rest).
+
+# Asset managers, hedge funds, quant and market makers
+- name: Mediolanum Gestione Fondi
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.mediolanumgestionefondi.it
+  active: true
+  notes: Corporate site has no careers link; group hiring runs through Banca Mediolanum (403 portal).
+
+- name: Kryalos SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.kryalos.com
+  active: true
+  notes: kryalos.com fails TLS verification from plain clients; no careers page reachable.
+
+- name: Heptagon Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://heptagon-capital.com
+  active: true
+  notes: No careers page (/careers answers 404) and no ATS link.
+
+- name: Sanlam Investments
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sanlaminvestments.com/uk/
+  active: true
+  notes: UK site has no careers page or ATS link; group careers are South African.
+
+- name: Findlay Park Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.findlaypark.com
+  active: true
+  notes: WordPress site with no careers page (/careers answers 404) and no job link.
+
+- name: Seilern Investment Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.seilernim.com
+  active: true
+  notes: seilernim.com answers 502 through the proxy; no careers page seen.
+
+# Consulting and other finance
+- name: Strategy&
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.strategyand.pwc.com/gx/en/join-us.html
+  active: true
+  notes: Job search lives on PwC's Phenom portals per territory (jobs.strategyand.pwc.de is Germany only; UK roles sit on jobs.pwc.co.uk, already tracked as PwC UK).
+
+- name: Brunswick Group
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: brunswickgroup
+  careers_url: https://www.brunswickgroup.com/careers/
+  active: true
+  notes: Greenhouse board linked from the careers page (~40 roles worldwide).
+
+- name: FGS Global
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: fgsglobal
+  careers_url: https://fgsglobal.com/join-us
+  active: true
+  notes: Greenhouse board (~22 roles, incl. 2027 graduate programme London).
+
+- name: Novantas
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.curinos.com/company/join-us
+  active: true
+  notes: Now Curinos; join-us page has no job list or ATS link, no Greenhouse/Lever/Ashby board under the obvious slugs.
+
+- name: Finastra
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: finastra
+    wd: wd3
+    site: FINC
+  careers_url: https://www.finastra.com/careers
+  active: true
+  notes: Workday site FINC linked from the careers page (~115 roles worldwide).

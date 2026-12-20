@@ -22,12 +22,19 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Ambromobiliare | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Fremman Capital | asset_manager | 2 | |
+| Golding Capital | asset_manager | 2 | |
+| Italmobiliare | asset_manager | 2 | |
+| Investitori Associati | asset_manager | 2 | |
+| Core Equity Holdings | asset_manager | 2 | |
+| Orlando Italy | asset_manager | 2 | |
+| Orfeo Capital | asset_manager | 2 | |
+| Tikehau Ace Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -40,48 +47,58 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Invest Securities | bank | 2 | |
-| Gilbert Dupont | bank | 2 | |
-| Sparta Commodities | bank | 2 | |
-| Monecor London | bank | 2 | |
-| Danske Markets | bank | 2 | |
+| Spectrum Markets | exchange | 2 | |
+| Iccrea Banca | bank | 2 | |
+| BNL | bank | 2 | |
+| Invest Banca | bank | 2 | |
+| Websim | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bomin Group | commodities | 2 | |
+| Phillips 66 International Trading | commodities | 2 | |
+| Cepsa Trading | commodities | 2 | |
+| MOL Trading | commodities | 2 | |
+| Eneco Trading | commodities | 2 | |
+| Hera Trading | commodities | 2 | |
+| A2A Trading | commodities | 2 | |
+| Saras Trading | commodities | 2 | |
+| Iren Mercato | commodities | 2 | |
+| Valero Energy Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Autorite des Marches Financiers | bank | 2 | |
-| Nordic Investment Bank | bank | 2 | |
-| Council of Europe Development Bank | bank | 2 | |
-| Verisk Maplecroft | advisory | 2 | |
+| Kroll Bond Rating Agency | advisory | 2 | |
+| Axesor | advisory | 2 | |
+| Chubb Europe | advisory | 2 | |
+| AIG Europe | advisory | 2 | |
+| Mapfre | advisory | 2 | |
+| UnipolSai | advisory | 2 | |
+| CNP Assurances | advisory | 2 | |
+| Covea | advisory | 2 | |
+| Brit Insurance | advisory | 2 | |
+| Partner Re | advisory | 2 | |
+| Everest Re | advisory | 2 | |
+| Axis Capital | advisory | 2 | |
+| QBE Europe | advisory | 2 | |
+| FM Global | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Jupiter Fund Management | asset_manager | 2 | |
-| Mediolanum Gestione Fondi | asset_manager | 2 | |
-| Kryalos SGR | asset_manager | 2 | |
-| Heptagon Capital | asset_manager | 2 | |
-| Sanlam Investments | asset_manager | 2 | |
-| Findlay Park Partners | asset_manager | 2 | |
-| Seilern Investment Management | asset_manager | 2 | |
+| St James's Place | asset_manager | 2 | |
+| La Francaise | asset_manager | 2 | |
+| UBP | asset_manager | 2 | |
+| Fundamentum Asset Management | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Strategy& | advisory | 2 | |
-| Brunswick Group | advisory | 2 | |
-| FGS Global | advisory | 2 | |
-| Novantas | advisory | 2 | |
-| Finastra | corporate | 2 | |
 | Temenos | corporate | 2 | |
 | Quantexa | corporate | 2 | |
 | Zanders Treasury | advisory | 2 | |
@@ -1256,3 +1273,26 @@ registry" means it was there before.
 | Horizon Capital Partners | 2026-12-19 | manual (parked domain, no careers page) |
 | Isomer Capital | 2026-12-19 | manual (no careers page) |
 | Zeta Capital Partners | 2026-12-19 | manual (no careers page) |
+| Fremman Capital | 2026-12-20 | manual (drops the connection from plain clients, no careers page) |
+| Invest Securities | 2026-12-20 | manual (redirects to all-invest.com, no job list) |
+| Gilbert Dupont | 2026-12-20 | manual (connection reset) |
+| Sparta Commodities | 2026-12-20 | manual (403 to plain clients) |
+| Monecor London | 2026-12-20 | manual (placeholder page, no careers) |
+| Danske Markets | 2026-12-20 | already in registry (Danske Bank) |
+| Bomin Group | 2026-12-20 | manual (TLS failure, no careers page) |
+| Autorite des Marches Financiers | 2026-12-20 | already in registry (Autorité des marchés financiers) |
+| Nordic Investment Bank | 2026-12-20 | manual (Reachmee list loaded in the browser) |
+| Council of Europe Development Bank | 2026-12-20 | live (SuccessFactors sitemap, Paris; 1 in scope) |
+| Verisk Maplecroft | 2026-12-20 | live (Verisk Oracle HCM REST API; 4 in scope) |
+| Jupiter Fund Management | 2026-12-20 | already in registry (Jupiter Asset Management) |
+| Mediolanum Gestione Fondi | 2026-12-20 | manual (no careers link on the site) |
+| Kryalos SGR | 2026-12-20 | manual (TLS failure) |
+| Heptagon Capital | 2026-12-20 | manual (no careers page) |
+| Sanlam Investments | 2026-12-20 | manual (no careers page) |
+| Findlay Park Partners | 2026-12-20 | manual (no careers page) |
+| Seilern Investment Management | 2026-12-20 | manual (502 through the proxy) |
+| Strategy& | 2026-12-20 | manual (PwC territory Phenom portals, UK covered by PwC UK) |
+| Brunswick Group | 2026-12-20 | live (Greenhouse; 1 in scope) |
+| FGS Global | 2026-12-20 | live (Greenhouse; 2 in scope) |
+| Novantas | 2026-12-20 | manual (now Curinos, no job list) |
+| Finastra | 2026-12-20 | live (Workday FINC; 8 in scope) |

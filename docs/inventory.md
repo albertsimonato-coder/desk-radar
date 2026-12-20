@@ -1651,3 +1651,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Horizon Capital Partners | parked domain, no careers page | No feed / no careers page |
 | Isomer Capital | no careers page | No feed / no careers page |
 | Zeta Capital Partners | no careers page | No feed / no careers page |
+
+## Added on 2026-12-20 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Fremman Capital through Finastra: 20 new employers plus 3 rows already in the registry (Danske Markets, covered by Danske Bank; Autorité des marchés financiers; Jupiter Fund Management, covered by Jupiter Asset Management). Plain HTTP only. Only 50 rows were left in the queue, so 40 new candidates were appended (tiers 1, 2, 4, 5, 6, 7). Finastra's Workday site answered 429 to the job-detail requests several times (retries succeeded for 8 in-scope roles); watch it on the next run.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Council of Europe Development Bank | sitemap | `jobs.coebank.org/sitemap.xml`, pattern `/job/` | ~15 | 1 | SuccessFactors career site, Paris. |
+| Verisk Maplecroft | custom (`oracle`) | `fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com`, site `CX_1` | ~100 | 4 | Whole Verisk board (Maplecroft is a business unit); scope filter does the rest. |
+| Brunswick Group | greenhouse | `brunswickgroup` | 39 | 1 | Linked from the careers page. |
+| FGS Global | greenhouse | `fgsglobal` | 22 | 2 | Includes the 2027 graduate programme, London. |
+| Finastra | workday | `finastra` / `wd3` / `FINC` | 115 | 8 | Worldwide board, no facet. |
+
+Posting counts for the sitemap and Oracle rows are estimates from the 291 total rows seen (16 in scope, 275 out of scope) minus the three exact counts.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Fremman Capital | connection dropped, no careers page seen | Blocked |
+| Invest Securities | redirects to all-invest.com, no job list or ATS link | No feed / no careers page |
+| Gilbert Dupont | connection reset | Blocked |
+| Sparta Commodities | 403 to plain clients | Blocked |
+| Monecor London | placeholder page, no careers page | No feed / no careers page |
+| Bomin Group | TLS verification fails, no careers page | Blocked |
+| Nordic Investment Bank | Reachmee job list loaded in the browser | JavaScript-only portal |
+| Mediolanum Gestione Fondi | no careers link on the site | No feed / no careers page |
+| Kryalos SGR | TLS verification fails | Blocked |
+| Heptagon Capital | no careers page | No feed / no careers page |
+| Sanlam Investments | no careers page on the UK site | No feed / no careers page |
+| Findlay Park Partners | no careers page | No feed / no careers page |
+| Seilern Investment Management | 502 through the proxy | Blocked |
+| Strategy& | PwC per-territory Phenom portals (DE only on its own host); UK covered by PwC UK | No feed / no careers page |
+| Novantas | now Curinos; join-us page has no job list | No feed / no careers page |
