@@ -1685,3 +1685,35 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Seilern Investment Management | 502 through the proxy | Blocked |
 | Strategy& | PwC per-territory Phenom portals (DE only on its own host); UK covered by PwC UK | No feed / no careers page |
 | Novantas | now Curinos; join-us page has no job list | No feed / no careers page |
+
+## Added on 2026-12-21 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Ambromobiliare through AIG Europe: 20 new employers plus 6 rows already in the registry (Tikehau Ace Capital = Tikehau Capital; Phillips 66 International Trading = Phillips 66 (UK); Cepsa Trading = Moeve (Cepsa) Trading; MOL Trading = MOL Group; Saras Trading = Saras; Chubb Europe = Chubb). Plain HTTP only. 64 rows remain in the queue, so no new candidates were appended. The AIG Workday site answered 429 repeatedly (the adapter's retries succeeded); watch it on the next run. Postings = what the run log printed after the scope filter; "Total" adds the rows dropped as out of scope.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Golding Capital Partners | sitemap (listing) | `recruiting.goldingcapital.com/stellenangebote.html` | 7 total | 2 | Server-rendered German job portal, mostly Munich. |
+| Iccrea Banca | custom (`oracle`) | `fa-exnq-saasfaprod1.fa.ocs.oraclecloud.com`, site `CX_1` | 10 total | 7 | Gruppo BCC Iccrea Oracle HCM site. |
+| Hera Group | custom (`oracle`) | `hdbj.fa.em2.oraclecloud.com`, site `CX_1` | 91 total | 76 | Open-positions page redirects here; stands for Hera Trading. |
+| Kroll Bond Rating Agency | greenhouse | `krollbondratingagency` | 68 | 0 | All roles outside the target countries today. |
+| AIG Europe | workday | `aig` / wd1 / `aig` | ~367 total | 54 | Worldwide AIG board, no Europe-specific site. |
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Ambromobiliare | WordPress site, no careers page | No feed / no careers page |
+| Italmobiliare | no careers page (all URLs 404) | No feed / no careers page |
+| Investitori Associati | TLS verification fails | Blocked |
+| Core Equity Holdings | TLS / proxy error | Blocked |
+| Orlando Italy | 502 through the proxy | Blocked |
+| Orfeo Capital | TLS hostname mismatch | Blocked |
+| Spectrum Markets | 502 and expired TLS certificate | Blocked |
+| BNL | no careers page; BNP Paribas group portal | No feed / no careers page |
+| Invest Banca | no careers page | No feed / no careers page |
+| Websim | no careers link on the site | No feed / no careers page |
+| Eneco | JavaScript vacancy search, Netherlands only | JavaScript-only portal |
+| A2A | Oracle HCM site found (`hdeh.fa.em3`, `CX_1`), REST API blocked by WAF (403) | Blocked |
+| Iren | ASP.NET candidate portal, no feed | JavaScript-only portal |
+| Valero Energy | Taleo career sections, no public feed | No feed / no careers page |
+| Axesor | careers page answers HTTP 500 | Blocked |

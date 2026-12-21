@@ -10374,3 +10374,189 @@
   careers_url: https://www.finastra.com/careers
   active: true
   notes: Workday site FINC linked from the careers page (~115 roles worldwide).
+
+# ---- Added 2026-12-21 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Ambromobiliare
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://ambromobiliare.it/
+  active: true
+  notes: WordPress site with no careers or vacancies page (only a team page); no feed.
+
+# Private equity, private credit, infrastructure
+- name: Golding Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://recruiting.goldingcapital.com/stellenangebote.html
+    job_url_pattern: "recruiting\\.goldingcapital\\.com/[^\"]*\\.html"
+    max_new_pages: 30
+  careers_url: https://recruiting.goldingcapital.com/stellenangebote.html
+  active: true
+  notes: Server-rendered job portal (German), roles mostly Munich; read from the listing page.
+
+- name: Italmobiliare
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.italmobiliare.it/en
+  active: true
+  notes: Site reachable but no careers or vacancies page found (all candidate URLs answer 404).
+
+- name: Investitori Associati
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.investitoriassociati.it/
+  active: true
+  notes: TLS certificate verification fails; no careers page reachable.
+
+- name: Core Equity Holdings
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.coreequity.com/
+  active: true
+  notes: Connection refused or TLS error through the proxy; no careers page reachable.
+
+- name: Orlando Italy
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.orlandoitaly.com/
+  active: true
+  notes: Site answers 502 through the proxy; no careers page reachable.
+
+- name: Orfeo Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.orfeocapital.com/
+  active: true
+  notes: TLS hostname mismatch, no careers page reachable.
+
+# Sales and trading, brokers, exchanges, market infrastructure
+- name: Spectrum Markets
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.spectrum-markets.com/careers
+  active: true
+  notes: 502 through the proxy and an expired TLS certificate; no job list reachable.
+
+- name: Iccrea Banca
+  priority: 2
+  group: bank
+  ats: custom
+  config:
+    kind: oracle
+    host: fa-exnq-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.gruppobcciccrea.it/Pagine/home/lavoraconnoi.aspx
+  active: true
+  notes: Gruppo BCC Iccrea Oracle HCM Cloud site linked from the careers page, read through its REST API.
+
+- name: BNL
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://bnl.it/
+  active: true
+  notes: No careers page on bnl.it (recruiting runs through the BNP Paribas group portal); no feed.
+
+- name: Invest Banca
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.investbanca.it/
+  active: true
+  notes: WordPress site with no careers or vacancies page (lavora-con-noi answers 404).
+
+- name: Websim
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.websim.it/
+  active: true
+  notes: Homepage has no careers link; lavora-con-noi answers 404 (Websim belongs to Intermonte).
+
+# Commodities trading, energy, metals, agri, shipping
+- name: Eneco
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.jobsateneco.com/
+  active: true
+  notes: Jobs at Eneco is a JavaScript vacancy search for the Netherlands; no feed readable.
+
+- name: Hera Group
+  priority: 2
+  group: commodities
+  ats: custom
+  config:
+    kind: oracle
+    host: hdbj.fa.em2.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.gruppohera.it/gruppo/lavora-con-noi/entra-nella-nostra-squadra/posizioni-aperte-candidati
+  active: true
+  notes: Oracle HCM Cloud site that the open-positions page redirects to, read through its REST API (Hera Trading is a group company).
+
+- name: A2A
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.gruppoa2a.it/it/carriere
+  active: true
+  notes: Oracle HCM Cloud site (hdeh.fa.em3, CX_1) linked from the careers page, but its REST API answers 403 (WAF4SaaS block) to plain clients.
+
+- name: Iren
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://irenfutura.gruppoiren.it/irenlavoraconnoi/Default.aspx?tabid=188
+  active: true
+  notes: ASP.NET candidate portal (irenfutura) without a public job feed; Iren Mercato is a group company.
+
+- name: Valero Energy
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.valero.com/careers
+  active: true
+  notes: Taleo career sections (valero.taleo.net), no public feed; mostly US refinery roles.
+
+# Market risk, treasury, central banks, ratings, insurance markets
+- name: Kroll Bond Rating Agency
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: krollbondratingagency
+  careers_url: https://www.kbra.com/company/careers
+  active: true
+  notes: Greenhouse board linked from the careers page (~68 roles, mostly New York).
+
+- name: Axesor
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.axesor.es/trabaja-con-nosotros
+  active: true
+  notes: Careers page answers HTTP 500; no feed.
+
+- name: AIG Europe
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: aig
+    wd: wd1
+    site: aig
+  careers_url: https://www.aig.com/careers
+  active: true
+  notes: Global AIG Workday site linked from the careers page (Europe has no separate board).

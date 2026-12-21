@@ -22,19 +22,11 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ambromobiliare | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Golding Capital | asset_manager | 2 | |
-| Italmobiliare | asset_manager | 2 | |
-| Investitori Associati | asset_manager | 2 | |
-| Core Equity Holdings | asset_manager | 2 | |
-| Orlando Italy | asset_manager | 2 | |
-| Orfeo Capital | asset_manager | 2 | |
-| Tikehau Ace Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -47,34 +39,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Spectrum Markets | exchange | 2 | |
-| Iccrea Banca | bank | 2 | |
-| BNL | bank | 2 | |
-| Invest Banca | bank | 2 | |
-| Websim | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Phillips 66 International Trading | commodities | 2 | |
-| Cepsa Trading | commodities | 2 | |
-| MOL Trading | commodities | 2 | |
-| Eneco Trading | commodities | 2 | |
-| Hera Trading | commodities | 2 | |
-| A2A Trading | commodities | 2 | |
-| Saras Trading | commodities | 2 | |
-| Iren Mercato | commodities | 2 | |
-| Valero Energy Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Kroll Bond Rating Agency | advisory | 2 | |
-| Axesor | advisory | 2 | |
-| Chubb Europe | advisory | 2 | |
-| AIG Europe | advisory | 2 | |
 | Mapfre | advisory | 2 | |
 | UnipolSai | advisory | 2 | |
 | CNP Assurances | advisory | 2 | |
@@ -1296,3 +1270,29 @@ registry" means it was there before.
 | FGS Global | 2026-12-20 | live (Greenhouse; 2 in scope) |
 | Novantas | 2026-12-20 | manual (now Curinos, no job list) |
 | Finastra | 2026-12-20 | live (Workday FINC; 8 in scope) |
+| Ambromobiliare | 2026-12-21 | manual (no careers page) |
+| Golding Capital | 2026-12-21 | live (sitemap listing; 2 in scope, Munich-heavy) |
+| Italmobiliare | 2026-12-21 | manual (no careers page) |
+| Investitori Associati | 2026-12-21 | manual (TLS verification fails) |
+| Core Equity Holdings | 2026-12-21 | manual (TLS or proxy error) |
+| Orlando Italy | 2026-12-21 | manual (502 through the proxy) |
+| Orfeo Capital | 2026-12-21 | manual (TLS hostname mismatch) |
+| Tikehau Ace Capital | 2026-12-21 | already in registry (Tikehau Capital) |
+| Spectrum Markets | 2026-12-21 | manual (502 and expired TLS certificate) |
+| Iccrea Banca | 2026-12-21 | live (Oracle HCM REST; 7 in scope) |
+| BNL | 2026-12-21 | manual (no careers page, BNP Paribas group portal) |
+| Invest Banca | 2026-12-21 | manual (no careers page) |
+| Websim | 2026-12-21 | manual (no careers page) |
+| Phillips 66 International Trading | 2026-12-21 | already in registry (Phillips 66 (UK)) |
+| Cepsa Trading | 2026-12-21 | already in registry (Moeve (Cepsa) Trading) |
+| MOL Trading | 2026-12-21 | already in registry (MOL Group, manual) |
+| Hera Trading | 2026-12-21 | live (as Hera Group, Oracle HCM REST; 76 in scope) |
+| A2A Trading | 2026-12-21 | manual (Oracle HCM API blocked by WAF (403)) |
+| Saras Trading | 2026-12-21 | already in registry (Saras, manual) |
+| Iren Mercato | 2026-12-21 | manual (ASP.NET candidate portal, no feed) |
+| Valero Energy Trading | 2026-12-21 | manual (Taleo, no public feed) |
+| Kroll Bond Rating Agency | 2026-12-21 | live (Greenhouse; 0 in scope, 68 postings out of geography) |
+| Axesor | 2026-12-21 | manual (careers page answers HTTP 500) |
+| Chubb Europe | 2026-12-21 | already in registry (Chubb) |
+| AIG Europe | 2026-12-21 | live (Workday; 54 in scope) |
+| Eneco Trading | 2026-12-21 | manual (JavaScript vacancy search, Netherlands only) |
