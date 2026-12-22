@@ -22,11 +22,23 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| BDT & MSD Partners | boutique | 2 | |
+| Solomon Partners | boutique | 2 | |
+| Union Square Advisors | boutique | 2 | |
+| Menzies LLP | advisory | 2 | |
+| PKF Littlejohn | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| BlueBay Asset Management | asset_manager | 2 | |
+| Twenty Four Asset Management | asset_manager | 2 | |
+| Charme Capital Partners | asset_manager | 2 | |
+| Pamplona Capital Management | asset_manager | 2 | |
+| TA Associates | asset_manager | 2 | |
+| Summit Partners | asset_manager | 2 | |
+| Insight Partners | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,51 +51,52 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Allied Irish Banks | bank | 2 | |
+| CaixaBank | bank | 2 | |
+| Banco Sabadell | bank | 2 | |
+| Nord/LB | bank | 2 | |
+| DekaBank | bank | 2 | |
+| Aareal Bank | bank | 2 | |
+| WH Ireland | boutique | 2 | |
+| Brown Brothers Harriman | bank | 2 | |
+| Computershare | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Hellenic Petroleum | commodities | 2 | |
+| Südzucker | commodities | 2 | |
+| Tate & Lyle | commodities | 2 | |
+| Navios Maritime | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Mapfre | advisory | 2 | |
-| UnipolSai | advisory | 2 | |
-| CNP Assurances | advisory | 2 | |
-| Covea | advisory | 2 | |
-| Brit Insurance | advisory | 2 | |
-| Partner Re | advisory | 2 | |
-| Everest Re | advisory | 2 | |
-| Axis Capital | advisory | 2 | |
-| QBE Europe | advisory | 2 | |
-| FM Global | advisory | 2 | |
+| Deutsche Bundesbank | advisory | 2 | |
+| De Nederlandsche Bank | advisory | 2 | |
+| Norges Bank | advisory | 2 | |
+| Sveriges Riksbank | advisory | 2 | |
+| Allianz SE | advisory | 2 | |
+| Talanx | advisory | 2 | |
+| Helvetia | advisory | 2 | |
+| Admiral Group | advisory | 2 | |
+| Direct Line Group | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| St James's Place | asset_manager | 2 | |
-| La Francaise | asset_manager | 2 | |
-| UBP | asset_manager | 2 | |
-| Fundamentum Asset Management | asset_manager | 2 | |
+| Aberforth Partners | asset_manager | 2 | |
+| APG Asset Management | asset_manager | 2 | |
+| PGGM | asset_manager | 2 | |
+| Swisscanto | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Temenos | corporate | 2 | |
-| Quantexa | corporate | 2 | |
-| Zanders Treasury | advisory | 2 | |
-| Elixirr | advisory | 2 | |
-| Nomisma | advisory | 2 | |
-| Begbies Traynor | advisory | 2 | |
-| Cooper Parry | advisory | 2 | |
-| Baker Tilly | advisory | 2 | |
-| Moore Kingston Smith | advisory | 2 | |
-| Wavestone | advisory | 2 | |
-| Management Solutions | advisory | 2 | |
 | Hymans Robertson | advisory | 2 | |
 | SimCorp | corporate | 2 | |
 | Alvarez Capital | advisory | 2 | |
@@ -123,6 +136,8 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Stout Risius Ross | advisory | 2 | |
 | Ernst Young Parthenon | advisory | 2 | |
 | Houlihan Lokey Financial Advisory | advisory | 2 | |
+| NERA Economic Consulting | advisory | 2 | |
+| Broadstone | advisory | 2 | |
 
 ## Processed
 
@@ -1296,3 +1311,28 @@ registry" means it was there before.
 | Chubb Europe | 2026-12-21 | already in registry (Chubb) |
 | AIG Europe | 2026-12-21 | live (Workday; 54 in scope) |
 | Eneco Trading | 2026-12-21 | manual (JavaScript vacancy search, Netherlands only) |
+| Mapfre | 2026-12-22 | live (SuccessFactors sitemap, ~120 pages mostly Spain/LatAm, Madrid and target-city pages opened, 8 in scope) |
+| UnipolSai | 2026-12-22 | live (Oracle HCM REST API CX_1, 56 in scope) |
+| CNP Assurances | 2026-12-22 | manual (Talent-Soft portal, job pages without location or JSON-LD, no feed) |
+| Covea | 2026-12-22 | manual (site answers 502 through the proxy, no careers page reached) |
+| Brit Insurance | 2026-12-22 | live (Salesforce fRecruit listing, 1 in scope) |
+| Partner Re | 2026-12-22 | already in registry (entry PartnerRe) |
+| Everest Re | 2026-12-22 | live (Workday everestre/wd5/careers, 69 roles, 20 in scope; job pages answered 429 on retries) |
+| Axis Capital | 2026-12-22 | live (Workday axiscapital/wd1/axiscareers, 65 roles, 12 in scope) |
+| QBE Europe | 2026-12-22 | already in registry (entry QBE, manual) |
+| FM Global | 2026-12-22 | manual (fm.com answers 502 through the proxy) |
+| St James's Place | 2026-12-22 | manual (Cornerstone JavaScript career site, no feed) |
+| La Francaise | 2026-12-22 | already in registry (entry La Française, manual) |
+| UBP | 2026-12-22 | already in registry (entry Union Bancaire Privée) |
+| Fundamentum Asset Management | 2026-12-22 | manual (parked domain, no careers page) |
+| Temenos | 2026-12-22 | live (Workday temenos/wd103/Temenoscareers, 43 roles, 1 in scope) |
+| Quantexa | 2026-12-22 | live (Ashby, 2 in scope) |
+| Zanders Treasury | 2026-12-22 | already in registry (entry Zanders, Teamtailor) |
+| Elixirr | 2026-12-22 | live (WordPress vacancies sitemap with JSON-LD, 4 in scope) |
+| Nomisma | 2026-12-22 | manual (page states no open positions) |
+| Begbies Traynor | 2026-12-22 | live (own server-rendered vacancies list on btguk.com, 3 in scope) |
+| Cooper Parry | 2026-12-22 | manual (careers page has no vacancy list or ATS link) |
+| Baker Tilly | 2026-12-22 | manual (connection reset for plain clients) |
+| Moore Kingston Smith | 2026-12-22 | manual (TLS hostname mismatch) |
+| Wavestone | 2026-12-22 | manual (per-country softgarden sites, no France/UK/LU/CH feed) |
+| Management Solutions | 2026-12-22 | manual (editorial careers pages, no vacancy list) |

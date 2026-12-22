@@ -10560,3 +10560,205 @@
   careers_url: https://www.aig.com/careers
   active: true
   notes: Global AIG Workday site linked from the careers page (Europe has no separate board).
+
+# ---- Added 2026-12-22 (evening routine) ---------------------------------------
+# Insurance and reinsurance, asset managers, consulting and finance-software employers.
+
+- name: Mapfre
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.mapfre.com/sitemap.xml
+    job_url_pattern: "jobs\\.mapfre\\.com/job/(London|Londres|Milan|Milano|Paris|Dublin|Zurich|Luxembourg|Geneva|Madrid|MADRID|Majadahonda|MAJADAHONDA)-"
+    url_location_regex: "/job/([A-Za-z]+)-"
+    max_new_pages: 40
+  careers_url: https://jobs.mapfre.com/
+  active: true
+  notes: SuccessFactors portal jobs.mapfre.com (~120 jobs, mostly Spain, Latin America and US); only target-city and Madrid head-office pages are opened. No target-city role on 2026-12-22.
+
+- name: UnipolSai
+  priority: 2
+  group: advisory
+  ats: custom
+  config:
+    kind: oracle
+    host: hdix.fa.em3.oraclecloud.com
+    site: CX_1
+  careers_url: https://www.unipol.com/en/careers
+  active: true
+  notes: Oracle HCM Cloud site CX_1 linked from unipol.com/en/careers, read through its REST API (Unipol group, mostly Italy).
+
+- name: CNP Assurances
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://cnp-recrute.talent-soft.com/accueil.aspx
+  active: true
+  notes: Talent-Soft (Cegid) portal cnp-recrute.talent-soft.com; the list page is server-rendered but job pages carry no location or JSON-LD, so no usable feed yet.
+
+- name: Covea
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.covea.eu/en
+  active: true
+  notes: Site answers 502 through the proxy tonight (covea.eu and groupe-covea.com); no careers page reached.
+
+- name: Brit Insurance
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://britpeople.my.salesforce-sites.com/recruit/fRecruit__ApplyJobList?portal=Brit+Careers
+    job_url_pattern: "britpeople\\.my\\.salesforce-sites\\.com/recruit/fRecruit__ApplyJob\\?vacancyNo="
+    max_new_pages: 30
+  careers_url: https://www.britinsurance.com/careers-at-brit-insurance
+  active: true
+  notes: Salesforce recruitment portal (fRecruit) linked from the careers page; server-rendered vacancy list, job pages read once.
+
+- name: Everest Re
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: everestre
+    wd: wd5
+    site: careers
+  careers_url: https://www.everestglobal.com/us-en/career-opportunities/overview
+  active: true
+  notes: Workday site linked from the Everest careers page (wd5.myworkdaysite.com/recruiting/everestre/careers), ~69 roles incl. London underwriting.
+
+- name: Axis Capital
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: axiscapital
+    wd: wd1
+    site: axiscareers
+  careers_url: https://www.axiscapital.com/careers
+  active: true
+  notes: Workday site linked from the Axis careers page (global board, ~65 roles).
+
+- name: FM Global
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.fm.com/careers
+  active: true
+  notes: fm.com answers 502 through the proxy tonight; no careers page or ATS reached. Retry later.
+
+- name: St James's Place
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sjp.co.uk/careers/
+  active: true
+  notes: Cornerstone OnDemand career site (sjp.csod.com), JavaScript only, no public feed.
+
+- name: Fundamentum Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.fundamentum.co.uk
+  active: true
+  notes: fundamentum.co.uk is a Fasthosts parked-domain page; fundamentum.com answers 522. No careers page.
+
+- name: Temenos
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: temenos
+    wd: wd103
+    site: Temenoscareers
+  careers_url: https://www.temenos.com/about-us/careers/
+  active: true
+  notes: Workday site linked from the Temenos careers page (global board, ~43 roles; Geneva, London, Luxembourg offices).
+
+- name: Quantexa
+  priority: 2
+  group: corporate
+  ats: ashby
+  config:
+    board: quantexa
+  careers_url: https://www.quantexa.com/careers/
+  active: true
+  notes: Ashby job board (global; London head office).
+
+- name: Elixirr
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://www.elixirr.com/en-gb/vacancies-sitemap.xml
+    job_url_pattern: "elixirr\\.com/en-gb/job-openings/.+"
+    max_new_pages: 40
+  careers_url: https://www.elixirr.com/en-gb/job-openings/
+  active: true
+  notes: WordPress vacancies sitemap with schema.org JobPosting pages (London-led consultancy).
+
+- name: Nomisma
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.nomisma.it/lavora-con-noi/
+  active: true
+  notes: Careers page states there are no open positions (spontaneous application form only); no feed.
+
+- name: Begbies Traynor
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.btguk.com/careers/all-vacancies
+    job_url_pattern: "btguk\\.com/careers/(experienced-professionals|early-careers)/[a-z0-9-]+"
+    max_new_pages: 40
+  careers_url: https://www.btguk.com/careers
+  active: true
+  notes: Own site (btguk.com, now BTG); server-rendered all-vacancies list, many UK insolvency and forensics roles; job pages read once.
+
+- name: Cooper Parry
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.cooperparry.com/careers/
+  active: true
+  notes: WordPress careers page with no vacancy list or ATS link in the HTML (list likely loaded by script).
+
+- name: Baker Tilly
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.bakertilly.co.uk/careers
+  active: true
+  notes: bakertilly.co.uk resets the connection from plain clients.
+
+- name: Moore Kingston Smith
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.moorekingstonsmith.com/careers
+  active: true
+  notes: mks.co.uk and kingstonsmith.co.uk fail TLS verification (hostname mismatch); moorekingstonsmith.com careers page returns nothing usable.
+
+- name: Wavestone
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.wavestone.com/en/careers/
+  active: true
+  notes: Per-country softgarden career sites (germany-career.wavestone.com has a jobs.feed.json but Germany is out of geography); no Paris, London, Luxembourg or Zurich feed found.
+
+- name: Management Solutions
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.managementsolutions.com/en/your-career-at-management-solutions
+  active: true
+  notes: Editorial careers pages ("Job vacancies" page has no list or ATS link in the HTML).

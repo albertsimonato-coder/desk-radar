@@ -1717,3 +1717,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Iren | ASP.NET candidate portal, no feed | JavaScript-only portal |
 | Valero Energy | Taleo career sections, no public feed | No feed / no careers page |
 | Axesor | careers page answers HTTP 500 | Blocked |
+
+## Added on 2026-12-22 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Mapfre through Management Solutions (tiers 6, 7 and the start of 8): 20 new employers plus 5 rows already in the registry (Partner Re = PartnerRe; QBE Europe = QBE; La Francaise = La Française; UBP = Union Bancaire Privée; Zanders Treasury = Zanders). Plain HTTP only. After processing 39 rows were left (under 60), so 40 new candidates were appended to tiers 1, 2, 4, 5, 6, 7 and 8 (tier 3 stays dropped); 79 rows are now queued. Postings = what the run left after the scope filter ("In scope"); "Total" is the raw board size where measured by curl. Everest Re's Workday job pages answered 429 several times (adapter retries kept 20 rows); watch it on the next run.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Mapfre | sitemap (SuccessFactors) | `jobs.mapfre.com/sitemap.xml`, Madrid and target-city slugs | ~120 total | 8 | Mostly Spain, Latin America and US; no target-city role today, Madrid head office kept. |
+| UnipolSai | custom (`oracle`) | `hdix.fa.em3.oraclecloud.com`, site `CX_1` | n/a | 56 | Unipol group Oracle HCM site, mostly Italy. |
+| Brit Insurance | sitemap (listing) | britpeople.my.salesforce-sites.com fRecruit list | ~4 total | 1 | Salesforce recruitment portal, server-rendered list. |
+| Everest Re | workday | `everestre` / wd5 / `careers` | 69 | 20 | London underwriting and US roles. |
+| Axis Capital | workday | `axiscapital` / wd1 / `axiscareers` | 65 | 12 | Global board. |
+| Temenos | workday | `temenos` / wd103 / `Temenoscareers` | 43 | 1 | Banking-software vendor. |
+| Quantexa | ashby | `quantexa` | n/a | 2 | London-led analytics software firm. |
+| Elixirr | sitemap (JSON-LD) | `elixirr.com/en-gb/vacancies-sitemap.xml` | n/a | 4 | London consultancy. |
+| Begbies Traynor | sitemap (listing) | `btguk.com/careers/all-vacancies` | ~11 total | 3 | Own site; UK insolvency and forensics roles. |
+
+Totals for the nine live sources: 107 rows kept, 323 dropped as out of scope.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| CNP Assurances | Talent-Soft portal (cnp-recrute.talent-soft.com), list is server-rendered but job pages have no location or JSON-LD | No feed |
+| Covea | 502 through the proxy, no careers page reached | Blocked |
+| FM Global | fm.com answers 502 through the proxy | Blocked |
+| St James's Place | Cornerstone (csod) JavaScript career site | JavaScript-only portal |
+| Fundamentum Asset Management | parked domain (.co.uk), .com answers 522 | No feed / no careers page |
+| Nomisma | page states no open positions | No feed / no careers page |
+| Cooper Parry | no vacancy list or ATS link in the HTML | No feed / no careers page |
+| Baker Tilly | connection reset for plain clients | Blocked |
+| Moore Kingston Smith | TLS hostname mismatch | Blocked |
+| Wavestone | per-country softgarden sites (Germany feed exists, out of geography), no FR/UK/LU/CH feed | No feed |
+| Management Solutions | editorial careers pages, no vacancy list | No feed / no careers page |
