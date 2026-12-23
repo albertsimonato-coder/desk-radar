@@ -10762,3 +10762,183 @@
   careers_url: https://www.managementsolutions.com/en/your-career-at-management-solutions
   active: true
   notes: Editorial careers pages ("Job vacancies" page has no list or ATS link in the HTML).
+
+- name: Solomon Partners
+  priority: 2
+  group: boutique
+  ats: greenhouse
+  config:
+    board: solomonpartnersprofessionals
+  careers_url: https://solomonpartners.com/careers/experienced-professionals/
+  active: true
+  notes: Greenhouse board embedded on the experienced-professionals page (board solomonpartnersprofessionals); US-led, 3 roles on 2026-12-23.
+
+- name: CaixaBank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://caixabankcareers.com/sitemap.xml
+    job_url_pattern: "caixabankcareers\\.com/job/(?i:London|Londres|Paris|Milan|Dublin|Zurich|Luxembourg|Madrid)-"
+    url_location_regex: "/job/([A-Za-z]+)-"
+    max_new_pages: 40
+  careers_url: https://caixabankcareers.com/
+  active: true
+  notes: SuccessFactors portal (~147 jobs, nearly all Spanish branch roles); only target-city and Madrid head-office pages are opened.
+
+- name: DekaBank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://karriere.deka.de/sitemap.xml
+    job_url_pattern: "karriere\\.deka\\.de/job/(Senningerberg|Luxemburg|London|Paris|Z%C3%BCrich|Frankfurt)-"
+    url_location_regex: "/job/([A-Za-z]+)-"
+    max_new_pages: 40
+  careers_url: https://karriere.deka.de/
+  active: true
+  notes: SuccessFactors portal (~103 jobs; Frankfurt, Wiesbaden, Senningerberg/Luxembourg); only Luxembourg, target-city and Frankfurt head-office pages are opened.
+
+- name: Aareal Bank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.aareal-bank.com/en/careers/jobs-and-application/jobs
+    job_url_pattern: "/en/careers/jobs/"
+    index_item_split: '<div class="teaser teaser--job'
+    index_item_regex: 'data-location="(?P<location>[^"]*)".*?href="(?P<url>/en/careers/jobs/[^"]*)"> ?(?P<title>[^<]*?) ?</a>'
+    fetch_pages: false
+  careers_url: https://www.aareal-bank.com/en/careers/jobs-and-application/jobs
+  active: true
+  notes: Own TYPO3 job list (~18 roles, Wiesbaden-led); title and location read from the server-rendered listing, job pages never opened.
+
+- name: BDT & MSD Partners
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://bdtmsd.com/
+  active: true
+  notes: "bdtmsd.com/careers answers 404 and the site has no careers page or vacancy list."
+
+- name: Union Square Advisors
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.unionsquareadvisors.com/
+  active: true
+  notes: "Domain serves a JavaScript redirect to a parked lander; no careers page."
+
+- name: Menzies LLP
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.menzies.co.uk/careers/
+  active: true
+  notes: "Pinpoint ATS (menzies.pinpointhq.com, postings.json lists ~79 UK roles) but no adapter kind for Pinpoint yet; add one when a second employer uses it."
+
+- name: PKF Littlejohn
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.pkf-l.com/careers/
+  active: true
+  notes: "Vacancy search on opportunities.pkf-l.com answers 202 with an empty body to plain clients; no feed."
+
+- name: Twenty Four Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.twentyfouram.com/
+  active: true
+  notes: "No careers page (/careers 404) and no vacancy list on the site."
+
+- name: Charme Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.charme.it/
+  active: true
+  notes: "Site fails TLS verification (expired certificate); no careers page reached."
+
+- name: Pamplona Capital Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.pamplonacapital.com/
+  active: true
+  notes: "Site resets the connection from plain clients."
+
+- name: TA Associates
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.ta.com/careers/
+  active: true
+  notes: "Careers page links to careers.ta.com, a Getro portfolio job board (JavaScript, no feed; firm roles not separable)."
+
+- name: Summit Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://jobs.summitpartners.com/
+  active: true
+  notes: "jobs.summitpartners.com is a Getro portfolio job board (JavaScript, no feed); /careers 404."
+
+- name: Insight Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://jobs.insightpartners.com/jobs
+  active: true
+  notes: "jobs.insightpartners.com is a Getro portfolio job board (~10,000 portfolio jobs, JavaScript, no feed); /careers 404."
+
+- name: Allied Irish Banks
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.aib.ie/careers
+  active: true
+  notes: "aib.ie answers 403 to non-browser clients."
+
+- name: Banco Sabadell
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancsabadell.com/
+  active: true
+  notes: "No careers page reachable from the site; sabadellcareers.com times out and careers.bancsabadell.com answers 502."
+
+- name: Nord/LB
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.nordlb.de/karriere
+  active: true
+  notes: "Careers section is editorial (trainee, internship pages) with no vacancy list or ATS link."
+
+- name: WH Ireland
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.wh-ireland.co.uk/careers
+  active: true
+  notes: "Site resets the connection from plain clients."
+
+- name: Brown Brothers Harriman
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bbh.com/us/en/careers.html
+  active: true
+  notes: "Careers page has only email contacts; bbh.wd1.myworkdayjobs.com exists (429) but its site name is not published on bbh.com."
+
+- name: Computershare
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: http://careers.computershare.com
+  active: true
+  notes: "careers.computershare.com resets the connection from plain clients."

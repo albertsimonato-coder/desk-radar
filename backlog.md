@@ -22,23 +22,19 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| BDT & MSD Partners | boutique | 2 | |
-| Solomon Partners | boutique | 2 | |
-| Union Square Advisors | boutique | 2 | |
-| Menzies LLP | advisory | 2 | |
-| PKF Littlejohn | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| BlueBay Asset Management | asset_manager | 2 | |
-| Twenty Four Asset Management | asset_manager | 2 | |
-| Charme Capital Partners | asset_manager | 2 | |
-| Pamplona Capital Management | asset_manager | 2 | |
-| TA Associates | asset_manager | 2 | |
-| Summit Partners | asset_manager | 2 | |
-| Insight Partners | asset_manager | 2 | |
+| Bridgepoint Credit | asset_manager | 2 | |
+| Angelo Gordon | asset_manager | 2 | |
+| Sound Point Capital | asset_manager | 2 | |
+| Cevian Capital | asset_manager | 2 | |
+| Round Hill Capital | asset_manager | 2 | |
+| CBRE Investment Management | asset_manager | 2 | |
+| Savills Investment Management | asset_manager | 2 | |
+| GLP Capital Partners | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -51,15 +47,19 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Allied Irish Banks | bank | 2 | |
-| CaixaBank | bank | 2 | |
-| Banco Sabadell | bank | 2 | |
-| Nord/LB | bank | 2 | |
-| DekaBank | bank | 2 | |
-| Aareal Bank | bank | 2 | |
-| WH Ireland | boutique | 2 | |
-| Brown Brothers Harriman | bank | 2 | |
-| Computershare | exchange | 2 | |
+| Banque Cantonale de Genève | bank | 2 | |
+| Banque Cantonale Vaudoise | bank | 2 | |
+| Basler Kantonalbank | bank | 2 | |
+| St. Galler Kantonalbank | bank | 2 | |
+| Luzerner Kantonalbank | bank | 2 | |
+| PostFinance | bank | 2 | |
+| Valiant Bank | bank | 2 | |
+| Hypothekarbank Lenzburg | bank | 2 | |
+| Permanent TSB | bank | 2 | |
+| Hauck Aufhäuser Lampe | bank | 2 | |
+| Maerki Baumann | bank | 2 | |
+| Fnality International | exchange | 2 | |
+| Baton Systems | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
@@ -92,6 +92,14 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | APG Asset Management | asset_manager | 2 | |
 | PGGM | asset_manager | 2 | |
 | Swisscanto | asset_manager | 2 | |
+| State Street Global Advisors | asset_manager | 2 | |
+| Waystone | asset_manager | 2 | |
+| Carne Group | asset_manager | 2 | |
+| Lombard Odier Investment Managers | asset_manager | 2 | |
+| La Banque Postale Asset Management | asset_manager | 2 | |
+| Seven Investment Management | asset_manager | 2 | |
+| Cantab Capital Partners | asset_manager | 2 | |
+| MUFG Investor Services | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -138,6 +146,17 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Houlihan Lokey Financial Advisory | advisory | 2 | |
 | NERA Economic Consulting | advisory | 2 | |
 | Broadstone | advisory | 2 | |
+| Vistra | advisory | 2 | |
+| Intertrust Group | advisory | 2 | |
+| TMF Group | advisory | 2 | |
+| Link Group | advisory | 2 | |
+| Praxis IFM | advisory | 2 | |
+| Prelios | advisory | 2 | |
+| doValue | advisory | 2 | |
+| Intrum | advisory | 2 | |
+| Hoist Finance | advisory | 2 | |
+| RBC Investor Services | advisory | 2 | |
+| Cluttons | advisory | 2 | |
 
 ## Processed
 
@@ -1336,3 +1355,24 @@ registry" means it was there before.
 | Moore Kingston Smith | 2026-12-22 | manual (TLS hostname mismatch) |
 | Wavestone | 2026-12-22 | manual (per-country softgarden sites, no France/UK/LU/CH feed) |
 | Management Solutions | 2026-12-22 | manual (editorial careers pages, no vacancy list) |
+| BDT & MSD Partners | 2026-12-23 | manual (no careers page (404)) |
+| Solomon Partners | 2026-12-23 | live (Greenhouse board solomonpartnersprofessionals, 3 roles, 0 in scope (US only)) |
+| Union Square Advisors | 2026-12-23 | manual (parked JavaScript lander, no careers page) |
+| Menzies LLP | 2026-12-23 | manual (Pinpoint JSON exists (~79 UK roles) but no Pinpoint adapter; add a kind when a second employer uses it) |
+| PKF Littlejohn | 2026-12-23 | manual (vacancy search answers 202 with empty body to plain clients) |
+| BlueBay Asset Management | 2026-12-23 | already in registry (hires on the RBC portal, entry RBC) |
+| Twenty Four Asset Management | 2026-12-23 | manual (no careers page) |
+| Charme Capital Partners | 2026-12-23 | manual (site fails TLS (expired certificate)) |
+| Pamplona Capital Management | 2026-12-23 | manual (site resets plain clients) |
+| TA Associates | 2026-12-23 | manual (Getro portfolio job board, no feed) |
+| Summit Partners | 2026-12-23 | manual (Getro portfolio job board, no feed) |
+| Insight Partners | 2026-12-23 | manual (Getro portfolio job board, no feed) |
+| Allied Irish Banks | 2026-12-23 | manual (403 to non-browser clients) |
+| CaixaBank | 2026-12-23 | live (SuccessFactors sitemap, target-city and Madrid pages only; 36 pages opened, 0 in scope) |
+| Banco Sabadell | 2026-12-23 | manual (no careers portal reachable (timeouts, 502)) |
+| Nord/LB | 2026-12-23 | manual (editorial careers pages, no vacancy list) |
+| DekaBank | 2026-12-23 | live (SuccessFactors sitemap, Luxembourg/target-city/Frankfurt pages; 40 opened, 0 in scope, 29 still to open) |
+| Aareal Bank | 2026-12-23 | live (own job list, 10 roles, 10 in scope) |
+| WH Ireland | 2026-12-23 | manual (site resets plain clients) |
+| Brown Brothers Harriman | 2026-12-23 | manual (Workday tenant exists but site name not public, careers page has no list) |
+| Computershare | 2026-12-23 | manual (careers site resets plain clients) |

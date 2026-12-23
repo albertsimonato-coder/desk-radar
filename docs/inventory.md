@@ -1751,3 +1751,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Moore Kingston Smith | TLS hostname mismatch | Blocked |
 | Wavestone | per-country softgarden sites (Germany feed exists, out of geography), no FR/UK/LU/CH feed | No feed |
 | Management Solutions | editorial careers pages, no vacancy list | No feed / no careers page |
+
+## Added on 2026-12-23 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from BDT & MSD Partners through Brown Brothers Harriman (tiers 1, 2, 4): 20 new employers plus 1 row already in the registry (BlueBay Asset Management: hires on the RBC portal, entry RBC; it did not use a slot, so Computershare was the 20th). Plain HTTP only. After processing 58 rows were left (under 60), so 40 new candidates were appended to tiers 2, 4, 7 and 8 (tier 3 stays dropped); 98 rows are now queued. "Postings" = rows the run kept after the scope filter ("In scope"); raw size is given in Notes where known.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Solomon Partners | greenhouse | board `solomonpartnersprofessionals` | 3 | 0 | Board embedded on the experienced-professionals page; all 3 roles are New York / US. |
+| CaixaBank | sitemap (SuccessFactors) | `caixabankcareers.com/sitemap.xml`, target-city and Madrid slugs | ~147 total | 0 | Almost all Spanish branch roles; 36 pages opened, all out of scope. |
+| DekaBank | sitemap (SuccessFactors) | `karriere.deka.de/sitemap.xml`, Senningerberg/Luxembourg/London/Paris/Zurich/Frankfurt slugs | ~103 total | 0 | 40 pages opened, none in scope; 29 left for the next run (Frankfurt head office, Senningerberg IT roles). |
+| Aareal Bank | sitemap (listing only) | `aareal-bank.com/en/careers/jobs-and-application/jobs` | 18 on list | 10 | Own TYPO3 list, title and location from the listing (`fetch_pages: false`); Wiesbaden-led. |
+
+Totals for the four live sources: 10 rows kept, 79 dropped as out of scope.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| BDT & MSD Partners | /careers answers 404, no careers page | No feed / no careers page |
+| Union Square Advisors | JavaScript redirect to a parked lander | No feed / no careers page |
+| Menzies LLP | Pinpoint (menzies.pinpointhq.com/postings.json, ~79 UK roles) but no Pinpoint adapter yet | Needs adapter (add a `pinpoint` kind when a second employer uses it) |
+| PKF Littlejohn | opportunities.pkf-l.com answers 202 with empty body | Blocked / no feed |
+| Twenty Four Asset Management | no careers page | No feed / no careers page |
+| Charme Capital Partners | expired TLS certificate | Blocked |
+| Pamplona Capital Management | connection reset for plain clients | Blocked |
+| TA Associates | Getro portfolio job board | JavaScript-only portal |
+| Summit Partners | Getro portfolio job board | JavaScript-only portal |
+| Insight Partners | Getro portfolio job board | JavaScript-only portal |
+| Allied Irish Banks | 403 to non-browser clients | Blocked |
+| Banco Sabadell | no careers portal reachable (timeouts, 502) | Blocked |
+| Nord/LB | editorial careers pages, no vacancy list | No feed |
+| WH Ireland | connection reset for plain clients | Blocked |
+| Brown Brothers Harriman | Workday tenant exists (429) but site name not public | No feed |
+| Computershare | careers.computershare.com resets plain clients | Blocked |
