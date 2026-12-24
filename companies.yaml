@@ -10942,3 +10942,202 @@
   careers_url: http://careers.computershare.com
   active: true
   notes: "careers.computershare.com resets the connection from plain clients."
+
+# ---- Added 2026-12-24 (evening routine) ---------------------------------------
+# Private equity and credit, Swiss cantonal banks, market infrastructure, commodities.
+
+- name: Sound Point Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.soundpointcap.com/careers
+  active: true
+  notes: "Careers page is editorial text with an email contact; no vacancy list or ATS link."
+
+- name: Cevian Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://cevian.com/careers/
+  active: true
+  notes: "WordPress careers page with email contacts per office (Stockholm, Zurich); no vacancy list or ATS."
+
+- name: Round Hill Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.roundhillcapital.com/
+  active: true
+  notes: "roundhill.com/careers is a Jamaican hotel, not the real estate manager; roundhillcapital.com careers page not reachable (no feed found)."
+
+- name: GLP Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.glpcapitalpartners.com/careers
+  active: true
+  notes: "Site answers 502 Bad Gateway to plain clients."
+
+- name: Banque Cantonale de Genève
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bcge.ch/fr/
+  active: true
+  notes: "Careers link sits in the JavaScript menu; no job list or ATS link in the server-rendered HTML."
+
+- name: Banque Cantonale Vaudoise
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.bcv.ch/sitemap.xml
+    job_url_pattern: "jobs\\.bcv\\.ch/job/"
+    max_new_pages: 40
+  careers_url: https://jobs.bcv.ch/search/
+  active: true
+  notes: SuccessFactors career site jobs.bcv.ch; sitemap lists ~36 jobs (Vaud branches, Lausanne head office), job pages read once.
+
+- name: Basler Kantonalbank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bkb.ch/de/die-basler-kantonalbank/jobs-und-karriere/offene-stellen
+  active: true
+  notes: "Job page answers 503 to plain clients (WAF)."
+
+- name: St. Galler Kantonalbank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.sgkb.ch/de/ueber-uns/karriere/stellenangebote
+    job_url_pattern: "sgkb\\.ch/de/ueber-uns/karriere/stellenangebote/\\d+-"
+    max_new_pages: 40
+  careers_url: https://www.sgkb.ch/de/ueber-uns/karriere/stellenangebote
+  active: true
+  notes: Own server-rendered vacancy list; job pages read once (title, location in the page metadata).
+
+- name: Luzerner Kantonalbank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://ohws.prospective.ch/public/v1/careercenter/660/
+    job_url_pattern: "ohws\\.prospective\\.ch/public/v1/jobs/"
+    max_new_pages: 40
+  careers_url: https://www.lukb.ch/ueber-uns/jobs/offene-stellen
+  active: true
+  notes: Prospective career centre (iframe on lukb.ch) read as a server-rendered listing.
+
+- name: PostFinance
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://jobs.postfinance.ch/search?locale=de_DE
+  active: true
+  notes: "SuccessFactors site whose sitemap is the whole Swiss Post group (~300 roles, mostly postal and logistics) with no way to select PostFinance; search is JavaScript-rendered."
+
+- name: Valiant Bank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://jobs.valiant.ch/?lang=de
+    job_url_pattern: "jobs\\.valiant\\.ch/offene-stellen/"
+    max_new_pages: 40
+  careers_url: https://jobs.valiant.ch/?lang=de
+  active: true
+  notes: Prospective career centre jobs.valiant.ch, listing is server-rendered (about 10 roles per page).
+
+- name: Hypothekarbank Lenzburg
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://jobs.hbl.ch/stellenangebote.html
+    job_url_pattern: "jobs\\.hbl\\.ch/[^?]*-j\\d+\\.html"
+    max_new_pages: 40
+  careers_url: https://jobs.hbl.ch
+  active: true
+  notes: rexx systems portal jobs.hbl.ch, server-rendered listing.
+
+- name: Permanent TSB
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.permanenttsb.ie/careers/
+  active: true
+  notes: "403 to non-browser clients (Akamai)."
+
+- name: Maerki Baumann
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.maerki-baumann.ch/de/unsere-bank/stellenangebote
+  active: true
+  notes: "Stellenangebote page carries no vacancy list on 2026-12-24 (text only), no ATS link."
+
+- name: Fnality International
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://fnality.com/work-with-us
+  active: true
+  notes: "Jobs are on jobs.deel.com/fnality, a JavaScript-only Next.js board with no readable feed. www host fails TLS handshake."
+
+- name: Baton Systems
+  priority: 2
+  group: exchange
+  ats: manual
+  careers_url: https://www.baton-systems.com/careers
+  active: true
+  notes: "Site answers 502 Bad Gateway to plain clients."
+
+- name: Hellenic Petroleum
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.helleniqenergy.com/en/career
+  active: true
+  notes: "Now HELLENiQ ENERGY. Career pages are editorial (graduate and intern programmes); no vacancy list or ATS link."
+
+- name: Südzucker
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://suedzucker-gruppe.dvinci-easy.com/sitemap.xml
+    job_url_pattern: "dvinci-easy\\.com/de/jobs/\\d+/"
+    max_new_pages: 40
+  careers_url: https://www.suedzuckergroup.com/de/karriere/offene-stellen
+  active: true
+  notes: d.vinci portal; sitemap lists ~90 jobs, mostly German plants (Mannheim head office). Mostly out of scope.
+
+- name: Tate & Lyle
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.tateandlyle.com/sitemap.xml
+    job_url_pattern: "careers\\.tateandlyle\\.com/global/en/job/"
+    max_new_pages: 40
+  careers_url: https://careers.tateandlyle.com/global/en
+  active: true
+  notes: Phenom People site; sitemap lists ~100 job pages worldwide.
+
+- name: Navios Maritime
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.navios.com/careers/
+  active: true
+  notes: "Careers page answers 404 with no job list; no ATS link found."

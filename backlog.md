@@ -27,14 +27,6 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bridgepoint Credit | asset_manager | 2 | |
-| Angelo Gordon | asset_manager | 2 | |
-| Sound Point Capital | asset_manager | 2 | |
-| Cevian Capital | asset_manager | 2 | |
-| Round Hill Capital | asset_manager | 2 | |
-| CBRE Investment Management | asset_manager | 2 | |
-| Savills Investment Management | asset_manager | 2 | |
-| GLP Capital Partners | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -47,28 +39,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Banque Cantonale de Genève | bank | 2 | |
-| Banque Cantonale Vaudoise | bank | 2 | |
-| Basler Kantonalbank | bank | 2 | |
-| St. Galler Kantonalbank | bank | 2 | |
-| Luzerner Kantonalbank | bank | 2 | |
-| PostFinance | bank | 2 | |
-| Valiant Bank | bank | 2 | |
-| Hypothekarbank Lenzburg | bank | 2 | |
-| Permanent TSB | bank | 2 | |
-| Hauck Aufhäuser Lampe | bank | 2 | |
-| Maerki Baumann | bank | 2 | |
-| Fnality International | exchange | 2 | |
-| Baton Systems | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hellenic Petroleum | commodities | 2 | |
-| Südzucker | commodities | 2 | |
-| Tate & Lyle | commodities | 2 | |
-| Navios Maritime | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -1376,3 +1351,28 @@ registry" means it was there before.
 | WH Ireland | 2026-12-23 | manual (site resets plain clients) |
 | Brown Brothers Harriman | 2026-12-23 | manual (Workday tenant exists but site name not public, careers page has no list) |
 | Computershare | 2026-12-23 | manual (careers site resets plain clients) |
+| Bridgepoint Credit | 2026-12-24 | already in registry (Bridgepoint, hires on the same portal) |
+| Angelo Gordon | 2026-12-24 | already in registry (TPG; Angelo Gordon is part of TPG, board tpgcareers) |
+| Sound Point Capital | 2026-12-24 | manual (no vacancy list, email contact only) |
+| Cevian Capital | 2026-12-24 | manual (no vacancy list, email contacts) |
+| Round Hill Capital | 2026-12-24 | manual (no careers page found; roundhill.com is a hotel) |
+| CBRE Investment Management | 2026-12-24 | already in registry (CBRE) |
+| Savills Investment Management | 2026-12-24 | already in registry (Savills) |
+| GLP Capital Partners | 2026-12-24 | manual (site answers 502) |
+| Banque Cantonale de Genève | 2026-12-24 | manual (careers link JavaScript-only, no feed) |
+| Banque Cantonale Vaudoise | 2026-12-24 | live (SuccessFactors sitemap, ~36 jobs, 27 kept) |
+| Basler Kantonalbank | 2026-12-24 | manual (503 to plain clients) |
+| St. Galler Kantonalbank | 2026-12-24 | live (own vacancy list, 7 roles) |
+| Luzerner Kantonalbank | 2026-12-24 | live (Prospective career centre listing, 5 roles) |
+| PostFinance | 2026-12-24 | manual (SuccessFactors sitemap is the whole Swiss Post group, search JavaScript-only) |
+| Valiant Bank | 2026-12-24 | live (Prospective career centre listing, 9 roles) |
+| Hypothekarbank Lenzburg | 2026-12-24 | live (rexx portal listing, 3 roles) |
+| Permanent TSB | 2026-12-24 | manual (403 to non-browser clients) |
+| Hauck Aufhäuser Lampe | 2026-12-24 | already in registry (Hauck Aufhaeuser Lampe, manual) |
+| Maerki Baumann | 2026-12-24 | manual (no vacancy list on the page) |
+| Fnality International | 2026-12-24 | manual (Deel board, JavaScript-only) |
+| Baton Systems | 2026-12-24 | manual (site answers 502) |
+| Hellenic Petroleum | 2026-12-24 | manual (editorial career pages, no vacancy list) |
+| Südzucker | 2026-12-24 | live (d.vinci sitemap, ~90 jobs, 8 kept so far, mostly German plants) |
+| Tate & Lyle | 2026-12-24 | live (Phenom sitemap, ~100 jobs worldwide; 40 opened, none in scope, 33 still to open) |
+| Navios Maritime | 2026-12-24 | manual (careers page 404, no ATS link) |

@@ -1785,3 +1785,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | WH Ireland | connection reset for plain clients | Blocked |
 | Brown Brothers Harriman | Workday tenant exists (429) but site name not public | No feed |
 | Computershare | careers.computershare.com resets plain clients | Blocked |
+
+## Added on 2026-12-24 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Bridgepoint Credit through Navios Maritime (tiers 2, 4, 5): 20 new employers plus 5 rows already in the registry that did not use a slot (Bridgepoint Credit, Angelo Gordon = TPG, CBRE Investment Management, Savills Investment Management, Hauck Aufhäuser Lampe). Plain HTTP only. 73 rows remain queued, so no replenishment. "Postings" = rows the run kept after the scope filter ("In scope"); raw size is given in Notes where known.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Banque Cantonale Vaudoise | sitemap (SuccessFactors) | `jobs.bcv.ch/sitemap.xml` | ~36 | 27 | Vaud branches and Lausanne head office; no location in the pages, kept by default. |
+| St. Galler Kantonalbank | sitemap (listing) | `sgkb.ch/de/ueber-uns/karriere/stellenangebote` | 7 | 7 | Own server-rendered list, mostly retail banking in eastern Switzerland. |
+| Luzerner Kantonalbank | sitemap (listing) | Prospective career centre 660 | 5 | 5 | Includes Junior Execution Händler and Investment Consultant roles. |
+| Valiant Bank | sitemap (listing) | Prospective career centre `jobs.valiant.ch` | ~10 | 9 | Bern-based retail and advisory roles. |
+| Hypothekarbank Lenzburg | sitemap (listing) | rexx portal `jobs.hbl.ch/stellenangebote.html` | 6 | 3 | Retail roles in Aargau. |
+| Südzucker | sitemap (d.vinci) | `suedzucker-gruppe.dvinci-easy.com/sitemap.xml` | ~93 | 8 | 40 pages opened, rest on next runs; German plant and apprentice roles, low relevance. |
+| Tate & Lyle | sitemap (Phenom) | `careers.tateandlyle.com/sitemap.xml` | ~108 | 0 | 40 pages opened, none in scope; 33 left for the next run. |
+
+Totals for the seven live sources: 59 rows kept, 87 dropped as out of scope on the first run.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Sound Point Capital | Careers page is text with an email contact | No feed / no vacancies |
+| Cevian Capital | Careers page lists email contacts per office | No feed / no vacancies |
+| Round Hill Capital | roundhill.com/careers is a Jamaican hotel; manager's careers page not found | No feed / no careers page |
+| GLP Capital Partners | 502 Bad Gateway to plain clients | Blocked |
+| Banque Cantonale de Genève | Careers link only in the JavaScript menu, bcge.ch/fr/carrieres 404 | No feed |
+| Basler Kantonalbank | Job page answers 503 (WAF) | Blocked |
+| PostFinance | SuccessFactors sitemap covers all of Swiss Post (~300 roles), PostFinance cannot be isolated; search is JavaScript | No feed |
+| Permanent TSB | 403 (Akamai) to non-browser clients | Blocked |
+| Maerki Baumann | Stellenangebote page has no vacancy list or ATS link | No feed / no vacancies |
+| Fnality International | Jobs on jobs.deel.com/fnality, JavaScript-only; www host fails TLS handshake | JavaScript-only portal |
+| Baton Systems | 502 Bad Gateway to plain clients | Blocked |
+| Hellenic Petroleum | Now HELLENiQ ENERGY; editorial career pages, no vacancy list | No feed |
+| Navios Maritime | /careers answers 404, no ATS link | No feed / no careers page |
