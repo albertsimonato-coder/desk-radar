@@ -1822,7 +1822,7 @@ Manual (no feed reachable without a browser, or no public vacancies):
 
 ## Added on 2026-12-25 (evening routine)
 
-The wishlist had no new rows. Backlog rows taken in order from Deutsche Bundesbank through Accenture Finance (tiers 6, 7, 8): 20 new employers plus 5 rows already in the registry that did not use a slot (State Street Global Advisors = State Street, Lombard Odier Investment Managers = Lombard Odier, La Banque Postale Asset Management = La Banque Postale, MUFG Investor Services = MUFG, Alvarez Capital = Alvarez & Marsal). Plain HTTP only. Only 55 rows were left in the tiers afterwards, so the backlog was topped up with 26 new candidates in tiers 1, 2, 4 and 5 (81 rows queued; fewer than 40 because most obvious names were already in the registry). "Postings" = rows kept after the scope filter; raw size is in Notes.
+The wishlist had no new rows. Backlog rows taken in order from Deutsche Bundesbank through Accenture Finance (tiers 6, 7, 8): 20 new employers plus 5 rows already in the registry that did not use a slot (State Street Global Advisors = State Street, Lombard Odier Investment Managers = Lombard Odier, La Banque Postale Asset Management = La Banque Postale, MUFG Investor Services = MUFG, Alvarez Capital = Alvarez & Marsal). Plain HTTP only. Only 55 rows were left in the tiers afterwards, so the backlog was topped up with 13 new candidates in tiers 1, 2, 4 and 5 (68 rows queued; fewer than the 40 asked for because most obvious names are already in the registry or processed). "Postings" = rows kept after the scope filter; raw size is in Notes.
 
 | Company | ATS | Config | Postings | In scope | Notes |
 |---|---|---|---|---|---|
