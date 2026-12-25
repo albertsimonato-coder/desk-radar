@@ -11141,3 +11141,178 @@
   careers_url: https://www.navios.com/careers/
   active: true
   notes: "Careers page answers 404 with no job list; no ATS link found."
+
+# ---- Added 2026-12-25 (evening routine) ---------------------------------------
+- name: Waystone
+  priority: 2
+  group: asset_manager
+  ats: custom
+  config:
+    kind: bamboohr
+    subdomain: waystone
+  careers_url: https://www.waystone.com/careers/
+  active: true
+  notes: BambooHR careers list (~66 roles, fund administration and governance; Dublin, Luxembourg, London among them). No posting date.
+
+- name: Allianz SE
+  priority: 2
+  group: advisory
+  ats: custom
+  config:
+    kind: phenom
+    host: careers.allianz.com
+    lang: en_global
+    country: global
+  careers_url: https://careers.allianz.com/global/en
+  active: true
+  notes: Phenom People site, global board; scope filter drops roles outside the six countries.
+
+- name: Accenture Finance
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: accenture
+    wd: wd103
+    site: AccentureCareers
+    applied_facets:
+      locationCountry: [29247e57dbaf46fb855b224e03170bc7, 8cd04a563fd94da7b06857a79faaf815, 328b82f597514643a7683a78fc67c3f1, 187134fccb084a0ea9b4b95f23890dbe, 54c5b6971ffb4bf0b116fe7651ec789a, 04a05835925f45b3a59406a2a6b72c8a]   # GB, IT, LU, CH, FR, IE
+  careers_url: https://www.accenture.com/gb-en/careers
+  active: true
+  notes: Whole-of-Accenture Workday board, country facet keeps ~655 of 2000+ roles; finance-consulting roles survive the scope filter.
+
+- name: Deutsche Bundesbank
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.bundesbank.de/de/karriere
+  active: true
+  notes: "Careers pages are editorial (stories, entry options); no vacancy list or ATS link in the source. German-only roles, outside target cities."
+
+- name: De Nederlandsche Bank
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.dnb.nl/en/about-dnb/working-at-dnb/
+  active: true
+  notes: "Site answers 403 to non-browser clients."
+
+- name: Norges Bank
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.norges-bank.no/en/topics/about/Careers/
+  active: true
+  notes: "Careers page has no vacancy list or ATS link in the source; roles are in Norway, outside target cities."
+
+- name: Sveriges Riksbank
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.riksbank.se/en-gb/about-the-riksbank/come-work-with-us/available-vacancies/
+  active: true
+  notes: "Vacancy page is JavaScript-rendered with no feed found; roles are in Stockholm, outside target cities."
+
+- name: Talanx
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.talanx.com/en/talanx-group/careers
+  active: true
+  notes: "Careers page (1 MB) carries no ATS link or vacancy list; German group, jobs sit on subsidiary sites."
+
+- name: Helvetia
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.helvetia.com/ch/web/en/about-us/career.html
+  active: true
+  notes: "Careers page answers 504; jobs.helvetia.ch answers 502 to plain clients."
+
+- name: Admiral Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.admiralgroup.co.uk/careers
+  active: true
+  notes: "Site answers 403 to non-browser clients; careers subdomain 502."
+
+- name: Direct Line Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.aviva.com/careers/
+  active: true
+  notes: "Acquired by Aviva; directlinegroup.com redirects to aviva.com and careers.directlinegroup.co.uk answers 502."
+
+- name: Aberforth Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.aberforth.co.uk/
+  active: true
+  notes: "Small Edinburgh fund manager; no careers page on the site."
+
+- name: APG Asset Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://werkenbij.apg.nl/
+  active: true
+  notes: "WordPress vacancy pages (sitemap readable) but all roles are Dutch-language, Heerlen/Amsterdam, outside target cities."
+
+- name: PGGM
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://werkenbijpggm.nl/
+  active: true
+  notes: "Site 403 / connection reset to plain clients; Dutch roles."
+
+- name: Swisscanto
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.swisscanto.com/ch/de/private.html
+  active: true
+  notes: "Part of Zürcher Kantonalbank; no careers page on swisscanto.com, hiring is on zkb.ch."
+
+- name: Carne Group
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.carnegroup.com/careers/
+  active: true
+  notes: "Careers page is editorial with no ATS link or vacancy list; no sitemap."
+
+- name: Seven Investment Management
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.7im.co.uk/
+  active: true
+  notes: "Small site with no careers page or ATS link."
+
+- name: Cantab Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cantabcapital.com/careers
+  active: true
+  notes: "Domain cantabcapital.com now redirects to a domain-sale page (firm absorbed into GAM)."
+
+- name: Hymans Robertson
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.hymans.co.uk/careers
+  active: true
+  notes: "Vacancies are on hymans.current-vacancies.com, loaded by JavaScript (empty list to plain clients)."
+
+- name: SimCorp
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.simcorp.com/en/careers
+  active: true
+  notes: "Careers page 404 and careers.simcorp.com answers 502; software employer, little finance hiring."

@@ -22,11 +22,20 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Duff & Phelps | advisory | 2 | |
+| Grant Thornton Advisory | advisory | 2 | |
+| Hawkpoint | boutique | 2 | |
+| Mazars Financial Advisory | advisory | 2 | |
+| Oakhill Capital | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Intermediate Capital Group | asset_manager | 2 | |
+| Oaktree Capital | asset_manager | 2 | |
+| Ardian Credit | asset_manager | 2 | |
+| Adveq | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -39,51 +48,37 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Tullett Prebon | bank | 2 | |
+| Bourse de Luxembourg | exchange | 2 | |
+| Tradition | bank | 2 | |
+| Mizuho Securities | bank | 2 | |
+| Nomura International | bank | 2 | |
+| Daiwa Capital Markets | bank | 2 | |
+| Sumitomo Mitsui Banking Corporation | bank | 2 | |
+| Exane | bank | 2 | |
+| Cenkos | bank | 2 | |
+| Winterflood | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Orlen Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Deutsche Bundesbank | advisory | 2 | |
-| De Nederlandsche Bank | advisory | 2 | |
-| Norges Bank | advisory | 2 | |
-| Sveriges Riksbank | advisory | 2 | |
-| Allianz SE | advisory | 2 | |
-| Talanx | advisory | 2 | |
-| Helvetia | advisory | 2 | |
-| Admiral Group | advisory | 2 | |
-| Direct Line Group | advisory | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Aberforth Partners | asset_manager | 2 | |
-| APG Asset Management | asset_manager | 2 | |
-| PGGM | asset_manager | 2 | |
-| Swisscanto | asset_manager | 2 | |
-| State Street Global Advisors | asset_manager | 2 | |
-| Waystone | asset_manager | 2 | |
-| Carne Group | asset_manager | 2 | |
-| Lombard Odier Investment Managers | asset_manager | 2 | |
-| La Banque Postale Asset Management | asset_manager | 2 | |
-| Seven Investment Management | asset_manager | 2 | |
-| Cantab Capital Partners | asset_manager | 2 | |
-| MUFG Investor Services | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hymans Robertson | advisory | 2 | |
-| SimCorp | corporate | 2 | |
-| Alvarez Capital | advisory | 2 | |
-| Accenture Finance | advisory | 2 | |
 | Linedata | advisory | 2 | |
 | Sapiens | advisory | 2 | |
 | Clearstream Services | advisory | 2 | |
@@ -1376,3 +1371,28 @@ registry" means it was there before.
 | Südzucker | 2026-12-24 | live (d.vinci sitemap, ~90 jobs, 8 kept so far, mostly German plants) |
 | Tate & Lyle | 2026-12-24 | live (Phenom sitemap, ~100 jobs worldwide; 40 opened, none in scope, 33 still to open) |
 | Navios Maritime | 2026-12-24 | manual (careers page 404, no ATS link) |
+| Waystone | 2026-12-25 | live (BambooHR, 66 roles, 7 in scope) |
+| Allianz SE | 2026-12-25 | live (Phenom People, global board, 351 in scope) |
+| Accenture Finance | 2026-12-25 | live (Workday, country facet, 655 roles, 189 in scope) |
+| Deutsche Bundesbank | 2026-12-25 | manual (editorial pages, no feed) |
+| De Nederlandsche Bank | 2026-12-25 | manual (403 to non-browser clients) |
+| Norges Bank | 2026-12-25 | manual (no vacancy list or ATS link) |
+| Sveriges Riksbank | 2026-12-25 | manual (JavaScript vacancy page, no feed) |
+| Talanx | 2026-12-25 | manual (no ATS link or vacancy list) |
+| Helvetia | 2026-12-25 | manual (careers pages answer 504/502) |
+| Admiral Group | 2026-12-25 | manual (403 to non-browser clients) |
+| Direct Line Group | 2026-12-25 | manual (acquired by Aviva, careers site down) |
+| Aberforth Partners | 2026-12-25 | manual (no careers page) |
+| APG Asset Management | 2026-12-25 | manual (Dutch-only roles outside target cities, no feed) |
+| PGGM | 2026-12-25 | manual (403 / connection reset) |
+| Swisscanto | 2026-12-25 | manual (part of ZKB, no careers page of its own) |
+| Carne Group | 2026-12-25 | manual (no ATS link or vacancy list) |
+| Seven Investment Management | 2026-12-25 | manual (no careers page) |
+| Cantab Capital Partners | 2026-12-25 | manual (domain now a sale page) |
+| Hymans Robertson | 2026-12-25 | manual (JavaScript-loaded vacancy portal, no feed) |
+| SimCorp | 2026-12-25 | manual (careers page 404/502) |
+| State Street Global Advisors | 2026-12-25 | already in registry (State Street) |
+| Lombard Odier Investment Managers | 2026-12-25 | already in registry (Lombard Odier) |
+| La Banque Postale Asset Management | 2026-12-25 | already in registry (La Banque Postale) |
+| MUFG Investor Services | 2026-12-25 | already in registry (MUFG) |
+| Alvarez Capital | 2026-12-25 | already in registry (Alvarez & Marsal) |

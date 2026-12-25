@@ -1819,3 +1819,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Baton Systems | 502 Bad Gateway to plain clients | Blocked |
 | Hellenic Petroleum | Now HELLENiQ ENERGY; editorial career pages, no vacancy list | No feed |
 | Navios Maritime | /careers answers 404, no ATS link | No feed / no careers page |
+
+## Added on 2026-12-25 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Deutsche Bundesbank through Accenture Finance (tiers 6, 7, 8): 20 new employers plus 5 rows already in the registry that did not use a slot (State Street Global Advisors = State Street, Lombard Odier Investment Managers = Lombard Odier, La Banque Postale Asset Management = La Banque Postale, MUFG Investor Services = MUFG, Alvarez Capital = Alvarez & Marsal). Plain HTTP only. Only 55 rows were left in the tiers afterwards, so the backlog was topped up with 26 new candidates in tiers 1, 2, 4 and 5 (81 rows queued; fewer than 40 because most obvious names were already in the registry). "Postings" = rows kept after the scope filter; raw size is in Notes.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Waystone | custom (`bamboohr`) | subdomain `waystone` | 7 | 7 | 66 roles raw (fund administration and governance); no posting date. |
+| Allianz SE | custom (`phenom`) | `careers.allianz.com`, lang `en_global` | 351 | 351 | Global Phenom board (about 1,500 roles raw); the scope filter drops roles outside the six countries. |
+| Accenture Finance | workday | `accenture` / wd103 / `AccentureCareers` + `locationCountry` facet | 189 | 189 | 655 roles after the country facet, of 2000+ worldwide; the Workday host answered 429 a few times, retries succeeded. |
+
+Totals for the three live sources: 547 rows kept, 1,686 dropped as out of scope on the first run (all three sources together).
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Deutsche Bundesbank | Editorial career pages, no vacancy list or ATS link; German roles | No feed |
+| De Nederlandsche Bank | 403 to non-browser clients | Blocked |
+| Norges Bank | Careers page has no vacancy list or ATS link; Norway only | No feed |
+| Sveriges Riksbank | JavaScript vacancy page; Stockholm only | JavaScript-only portal |
+| Talanx | Careers page with no ATS link; jobs sit on subsidiary sites | No feed |
+| Helvetia | Careers page 504, jobs.helvetia.ch 502 | Blocked |
+| Admiral Group | 403 to non-browser clients, careers subdomain 502 | Blocked |
+| Direct Line Group | Acquired by Aviva; old careers site down | No careers page |
+| Aberforth Partners | No careers page | No feed / no vacancies |
+| APG Asset Management | WordPress vacancy site with readable sitemap, but Dutch-only roles outside target cities | Out of geography |
+| PGGM | 403 / connection reset | Blocked |
+| Swisscanto | Part of Zürcher Kantonalbank, no careers page of its own | No careers page |
+| Carne Group | Editorial careers page, no ATS link | No feed |
+| Seven Investment Management | No careers page | No feed / no vacancies |
+| Cantab Capital Partners | Domain now a sale page | No careers page |
+| Hymans Robertson | Vacancies on hymans.current-vacancies.com, loaded by JavaScript | JavaScript-only portal |
+| SimCorp | Careers page 404, careers.simcorp.com 502 | No feed |
