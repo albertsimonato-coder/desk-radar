@@ -11316,3 +11316,190 @@
   careers_url: https://www.simcorp.com/en/careers
   active: true
   notes: "Careers page 404 and careers.simcorp.com answers 502; software employer, little finance hiring."
+
+# ---- Added 2026-12-26 (evening routine) ---------------------------------------
+- name: Oakhill Capital
+  priority: 2
+  group: boutique
+  ats: manual
+  careers_url: https://www.oakhillcapital.co.uk/
+  active: true
+  notes: "Site unreachable to plain clients (proxy 502 on oakhillcapital.co.uk, TLS error on oakhillcapital.com); no careers page or ATS link found."
+
+- name: Exane
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.exane.com/
+  active: true
+  notes: "exane.com times out; the business is now BNP Paribas Exane and hires through BNP Paribas careers. No feed of its own."
+
+- name: Cenkos
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    index_urls: [https://www.cavendish.com/current-vacancies/]
+    sitemap_url: none
+    job_url_pattern: "cavendish\\.com/[a-z-]*(associate|analyst|intern|graduate|manager|director|executive|assistant|trainee)[a-z-]*/?$"
+    max_new_pages: 30
+  careers_url: https://www.cavendish.com/current-vacancies/
+  active: true
+  notes: "Cenkos Securities merged into Cavendish (2023). WordPress vacancies page with a handful of London roles; job pages have no JSON-LD, so title only."
+
+- name: Linedata
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.linedata.com/careers
+  active: true
+  notes: "Careers page answers 502 through the proxy, /careers/join-us 404; no ATS link found."
+
+- name: Sapiens
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.sapiens.com/careers/
+  active: true
+  notes: "403 to non-browser clients; insurance software employer, little finance hiring."
+
+- name: Bearingpoint
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.bearingpoint.com/en/careers/
+  active: true
+  notes: "Careers page answers 503 and careers.bearingpoint.com 502 to plain clients."
+
+- name: Zeb Consulting
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://zeb-career.com/en/sitemap.xml
+    job_url_pattern: "zeb-career\\.com/en/jobs/[a-z_]+/"
+    max_new_pages: 40
+  careers_url: https://zeb-career.com/en/jobs
+  active: true
+  notes: "Financial-services consultancy; career site with a sitemap of ~21 job pages (mostly Germany; Luxembourg, Zurich roles survive scope). SuccessFactors back end."
+
+- name: Smith Square Partners
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.smithsquarepartners.com/careers
+  active: true
+  notes: "403 to non-browser clients."
+
+- name: Opus Corporate Finance
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://opuscf.com/careers/
+  active: true
+  notes: "WordPress careers page with no vacancy list or ATS link (speculative applications only)."
+
+- name: Oxford Economics
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.oxfordeconomics.com/about-us/careers/
+  active: true
+  notes: "403 to non-browser clients."
+
+- name: Frontier Economics
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: frontiereconomics
+    wd: wd3
+    site: Frontier_Economics_Careers
+  careers_url: https://www.frontier-economics.com/uk/en/careers/vacancies-and-apply/
+  active: true
+  notes: "Workday linked from the vacancies page (~12 roles, London and Europe)."
+
+- name: Cornerstone Research
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.cornerstone.com/careers/
+  active: true
+  notes: "iCIMS portals (corpadminuk-chire.icims.com etc.) not reachable by plain HTTP (502); mostly US roles."
+
+- name: Analysis Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.analysisgroup.com/careers/
+  active: true
+  notes: "iCIMS portals (professionalcareers-analysisgroup.icims.com) not reachable by plain HTTP (502); mostly US roles."
+
+- name: Alpha FMC
+  priority: 2
+  group: advisory
+  ats: greenhouse
+  config:
+    board: alphafmcroles
+  careers_url: https://alphafmc.com/careers/
+  active: true
+  notes: "Greenhouse board linked from the careers page (~61 roles, London and New York consulting for capital markets)."
+
+- name: Sopra Banking Software
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://sbs-software.com/careers/
+  active: true
+  notes: "Now Sopra Banking Software / SBS; careers page 404, no ATS link; software employer, little finance hiring."
+
+- name: Avaloq
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.avaloq.com/en/careers
+  active: true
+  notes: "403 to non-browser clients; careers.avaloq.com 502. Banking software, Zurich."
+
+- name: GTreasury
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://treasury.ripple.com/careers
+  active: true
+  notes: "Acquired by Ripple (now Ripple Treasury); careers page is Ripple's, no feed; treasury software, little finance hiring."
+
+- name: Wolters Kluwer
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: wk
+    wd: wd3
+    site: External
+  careers_url: https://careers.wolterskluwer.com/
+  active: true
+  notes: "Workday linked from careers.wolterskluwer.com (~460 roles worldwide); scope filter keeps target cities. Finance software and compliance employer, mostly non-finance roles."
+
+- name: Fiserv
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: phenom
+    host: careers.fiserv.com
+    lang: en_us
+    country: us
+    selected_fields:
+      country: [United Kingdom, Ireland, Luxembourg, Switzerland, France, Italy]
+  careers_url: https://careers.fiserv.com/us/en
+  active: true
+  notes: "Phenom People site, country filter applied server-side; payments and fintech employer, few finance roles."
+
+- name: Marakon
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.crai.com/marakon
+  active: true
+  notes: "Marakon is part of Charles River Associates; crai.com careers page shows no ATS link or vacancy list."

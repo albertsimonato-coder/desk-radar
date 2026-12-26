@@ -1853,3 +1853,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Cantab Capital Partners | Domain now a sale page | No careers page |
 | Hymans Robertson | Vacancies on hymans.current-vacancies.com, loaded by JavaScript | JavaScript-only portal |
 | SimCorp | Careers page 404, careers.simcorp.com 502 | No feed |
+
+## Added on 2026-12-26 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Duff & Phelps through Marakon (tiers 1, 2, 4, 8): 20 new employers plus 18 rows already in the registry that did not use a slot (Duff & Phelps = Kroll, Grant Thornton Advisory = Grant Thornton, Hawkpoint = Hawkpoint Partners, Mazars Financial Advisory = Forvis Mazars, Intermediate Capital Group = ICG, Oaktree Capital, Ardian Credit = Ardian, Adveq = Schroders, Tullett Prebon = TP ICAP, Bourse de Luxembourg = Luxembourg Stock Exchange, Tradition, Mizuho Securities = Mizuho EMEA, Nomura International = Nomura, Daiwa Capital Markets, Sumitomo Mitsui Banking Corporation = SMBC Group EMEA, Winterflood, Orlen Trading = Orlen, Clearstream Services = Clearstream). Plain HTTP only. The backlog was topped up with 20 new candidates only (50 rows queued, short of the 60 target): the registry now holds 1,200+ employers and almost every well-known name is already in it. "Postings" = rows kept after the scope filter; raw size is in Notes.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Alpha FMC | greenhouse | board `alphafmcroles` | 3 | 3 | 61 roles raw; London and New York consulting. |
+| Fiserv | custom (`phenom`) | `careers.fiserv.com`, lang `en_us`, six-country filter | 9 | 9 | Payments and fintech; few finance roles. |
+| Cenkos | sitemap (listing only) | cavendish.com/current-vacancies | 1 | 1 | Cenkos merged into Cavendish; title only, no JSON-LD. |
+| Frontier Economics | workday | `frontiereconomics` / wd3 / `Frontier_Economics_Careers` | 3 | 3 | 12 roles raw; Workday answered 429 several times, retries succeeded. |
+| Zeb Consulting | sitemap | zeb-career.com/en/sitemap.xml | 1 | 1 | 21 job pages raw, mostly Germany. |
+| Wolters Kluwer | workday | `wk` / wd3 / `External` | 26 | 26 | 463 roles raw worldwide, no country facet available. |
+
+Totals for the six live sources: 43 rows kept, 566 dropped as out of scope on the first run.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Oakhill Capital | oakhillcapital.co.uk 502, .com TLS error; no careers page | Blocked / no careers page |
+| Exane | exane.com times out; now BNP Paribas Exane | No feed |
+| Linedata | Careers page 502, /careers/join-us 404 | No feed |
+| Sapiens | 403 to non-browser clients | Blocked |
+| Bearingpoint | Careers page 503, careers subdomain 502 | Blocked |
+| Smith Square Partners | 403 to non-browser clients | Blocked |
+| Opus Corporate Finance | Careers page has no vacancy list or ATS link | No feed / no vacancies |
+| Oxford Economics | 403 to non-browser clients | Blocked |
+| Cornerstone Research | iCIMS portals answer 502 to plain HTTP; mostly US roles | JavaScript-only portal |
+| Analysis Group | iCIMS portals answer 502 to plain HTTP; mostly US roles | JavaScript-only portal |
+| Sopra Banking Software | Careers page 404, no ATS link | No feed |
+| Avaloq | 403, careers subdomain 502 | Blocked |
+| GTreasury | Now Ripple Treasury; careers page has no feed | No feed |
+| Marakon | Part of CRA; no vacancy list or ATS link | No feed |

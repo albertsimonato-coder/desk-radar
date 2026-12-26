@@ -22,20 +22,16 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Duff & Phelps | advisory | 2 | |
-| Grant Thornton Advisory | advisory | 2 | |
-| Hawkpoint | boutique | 2 | |
-| Mazars Financial Advisory | advisory | 2 | |
-| Oakhill Capital | boutique | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Intermediate Capital Group | asset_manager | 2 | |
-| Oaktree Capital | asset_manager | 2 | |
-| Ardian Credit | asset_manager | 2 | |
-| Adveq | asset_manager | 2 | |
+| Mid Capital Partners | asset_manager | 2 | |
+| Alcedo | asset_manager | 2 | |
+| Wisequity | asset_manager | 2 | |
+| Peninsula Capital | asset_manager | 2 | |
+| Tethys Invest | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -48,55 +44,40 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Tullett Prebon | bank | 2 | |
-| Bourse de Luxembourg | exchange | 2 | |
-| Tradition | bank | 2 | |
-| Mizuho Securities | bank | 2 | |
-| Nomura International | bank | 2 | |
-| Daiwa Capital Markets | bank | 2 | |
-| Sumitomo Mitsui Banking Corporation | bank | 2 | |
-| Exane | bank | 2 | |
-| Cenkos | bank | 2 | |
-| Winterflood | bank | 2 | |
+| Swedbank | bank | 2 | |
+| BayernLB | bank | 2 | |
+| Sygnum | bank | 2 | |
+| Banque Transatlantique | bank | 2 | |
+| Raiffeisen Luxembourg | bank | 2 | |
+| Fexco | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Orlen Trading | commodities | 2 | |
+| JERA Global Markets | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Foyer | corporate | 2 | |
+| La Luxembourgeoise | corporate | 2 | |
+| Cardif Lux Vie | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Irish Life Investment Managers | asset_manager | 2 | |
+| Meeschaert | asset_manager | 2 | |
+| Vescore | asset_manager | 2 | |
+| Hottinger | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Linedata | advisory | 2 | |
-| Sapiens | advisory | 2 | |
-| Clearstream Services | advisory | 2 | |
-| Bearingpoint | advisory | 2 | |
-| Zeb Consulting | advisory | 2 | |
-| Smith Square Partners | advisory | 2 | |
-| Opus Corporate Finance | advisory | 2 | |
-| Oxford Economics | advisory | 2 | |
-| Frontier Economics | advisory | 2 | |
-| Cornerstone Research | advisory | 2 | |
-| Analysis Group | advisory | 2 | |
-| Alpha FMC | advisory | 2 | |
-| Sopra Banking Software | corporate | 2 | |
-| Avaloq | corporate | 2 | |
-| GTreasury | corporate | 2 | |
-| Wolters Kluwer | corporate | 2 | |
-| Fiserv | corporate | 2 | |
-| Marakon | advisory | 2 | |
 | Value Partners | advisory | 2 | |
 | Cartesian | advisory | 2 | |
 | Analysys Mason | advisory | 2 | |
@@ -127,6 +108,7 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Hoist Finance | advisory | 2 | |
 | RBC Investor Services | advisory | 2 | |
 | Cluttons | advisory | 2 | |
+| Lockton | advisory | 2 | |
 
 ## Processed
 
@@ -1396,3 +1378,41 @@ registry" means it was there before.
 | La Banque Postale Asset Management | 2026-12-25 | already in registry (La Banque Postale) |
 | MUFG Investor Services | 2026-12-25 | already in registry (MUFG) |
 | Alvarez Capital | 2026-12-25 | already in registry (Alvarez & Marsal) |
+| Duff & Phelps | 2026-12-26 | already in registry (Kroll) |
+| Grant Thornton Advisory | 2026-12-26 | already in registry (Grant Thornton) |
+| Hawkpoint | 2026-12-26 | already in registry (Hawkpoint Partners) |
+| Mazars Financial Advisory | 2026-12-26 | already in registry (Forvis Mazars) |
+| Oakhill Capital | 2026-12-26 | manual (site unreachable, no careers page) |
+| Intermediate Capital Group | 2026-12-26 | already in registry (Intermediate Capital Group (ICG)) |
+| Oaktree Capital | 2026-12-26 | already in registry (Oaktree Capital Management) |
+| Ardian Credit | 2026-12-26 | already in registry (Ardian) |
+| Adveq | 2026-12-26 | already in registry (Schroders) |
+| Tullett Prebon | 2026-12-26 | already in registry (TP ICAP) |
+| Bourse de Luxembourg | 2026-12-26 | already in registry (Luxembourg Stock Exchange) |
+| Tradition | 2026-12-26 | already in registry (Tradition (Compagnie Financière Tradition)) |
+| Mizuho Securities | 2026-12-26 | already in registry (Mizuho EMEA) |
+| Nomura International | 2026-12-26 | already in registry (Nomura) |
+| Daiwa Capital Markets | 2026-12-26 | already in registry (Daiwa Capital Markets Europe) |
+| Sumitomo Mitsui Banking Corporation | 2026-12-26 | already in registry (SMBC Group EMEA) |
+| Exane | 2026-12-26 | manual (exane.com times out; hires via BNP Paribas) |
+| Cenkos | 2026-12-26 | live (sitemap, Cavendish vacancies page; Cenkos merged into Cavendish) |
+| Winterflood | 2026-12-26 | already in registry (Winterflood Securities) |
+| Orlen Trading | 2026-12-26 | already in registry (Orlen) |
+| Linedata | 2026-12-26 | manual (careers page 502, no ATS link) |
+| Sapiens | 2026-12-26 | manual (403) |
+| Clearstream Services | 2026-12-26 | already in registry (Clearstream) |
+| Bearingpoint | 2026-12-26 | manual (503/502) |
+| Zeb Consulting | 2026-12-26 | live (sitemap, career site job pages) |
+| Smith Square Partners | 2026-12-26 | manual (403) |
+| Opus Corporate Finance | 2026-12-26 | manual (no vacancy list) |
+| Oxford Economics | 2026-12-26 | manual (403) |
+| Frontier Economics | 2026-12-26 | live (Workday) |
+| Cornerstone Research | 2026-12-26 | manual (iCIMS not reachable by plain HTTP) |
+| Analysis Group | 2026-12-26 | manual (iCIMS not reachable by plain HTTP) |
+| Alpha FMC | 2026-12-26 | live (Greenhouse) |
+| Sopra Banking Software | 2026-12-26 | manual (careers page 404) |
+| Avaloq | 2026-12-26 | manual (403) |
+| GTreasury | 2026-12-26 | manual (now Ripple Treasury, no feed) |
+| Wolters Kluwer | 2026-12-26 | live (Workday, global board; scope filter keeps target cities) |
+| Fiserv | 2026-12-26 | live (Phenom People API, six-country filter) |
+| Marakon | 2026-12-26 | manual (part of CRA, no vacancy list) |
