@@ -27,11 +27,13 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Mid Capital Partners | asset_manager | 2 | |
-| Alcedo | asset_manager | 2 | |
-| Wisequity | asset_manager | 2 | |
-| Peninsula Capital | asset_manager | 2 | |
-| Tethys Invest | asset_manager | 2 | |
+| Sun European Partners | asset_manager | 2 | |
+| Access Capital Partners | asset_manager | 2 | |
+| Partech | asset_manager | 2 | |
+| Turenne Capital | asset_manager | 2 | |
+| August Equity | asset_manager | 2 | |
+| Permira Credit | asset_manager | 2 | |
+| Christofferson Robb & Company | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -44,42 +46,52 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Swedbank | bank | 2 | |
-| BayernLB | bank | 2 | |
-| Sygnum | bank | 2 | |
-| Banque Transatlantique | bank | 2 | |
-| Raiffeisen Luxembourg | bank | 2 | |
-| Fexco | bank | 2 | |
+| Goodbody Stockbrokers | bank | 2 | |
+| Cantor Fitzgerald Ireland | bank | 2 | |
+| Banca Sistema | bank | 2 | |
+| BFF Bank | bank | 2 | |
+| Banca Popolare di Sondrio | bank | 2 | |
+| Banco Desio | bank | 2 | |
+| Banca Euromobiliare | bank | 2 | |
+| Banca Passadore | bank | 2 | |
+| Equita SIM | bank | 2 | |
+| Directa SIM | bank | 2 | |
+| Cembra Money Bank | bank | 2 | |
+| VP Bank | bank | 2 | |
+| Banque Degroof Petercam | bank | 2 | |
+| Migros Bank | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| JERA Global Markets | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Foyer | corporate | 2 | |
-| La Luxembourgeoise | corporate | 2 | |
-| Cardif Lux Vie | corporate | 2 | |
+| SACE | corporate | 2 | |
+| Simest | corporate | 2 | |
+| Invitalia | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Irish Life Investment Managers | asset_manager | 2 | |
-| Meeschaert | asset_manager | 2 | |
-| Vescore | asset_manager | 2 | |
-| Hottinger | asset_manager | 2 | |
+| Bellevue Asset Management | asset_manager | 2 | |
+| Cardano | asset_manager | 2 | |
+| Dalton Strategic Partnership | asset_manager | 2 | |
+| Downing | asset_manager | 2 | |
+| Hedge Invest | asset_manager | 2 | |
+| Man Numeric | asset_manager | 2 | |
+| Zenit SGR | asset_manager | 2 | |
+| Symphonia SGR | asset_manager | 2 | |
+| Mediobanca SGR | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Value Partners | advisory | 2 | |
-| Cartesian | advisory | 2 | |
 | Analysys Mason | advisory | 2 | |
 | RBB Economics | advisory | 2 | |
 | Europe Economics | advisory | 2 | |
@@ -109,6 +121,13 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | RBC Investor Services | advisory | 2 | |
 | Cluttons | advisory | 2 | |
 | Lockton | advisory | 2 | |
+| Kneip | advisory | 2 | |
+| Lemanik | advisory | 2 | |
+| MJ Hudson | advisory | 2 | |
+| Mount Street Group | advisory | 2 | |
+| Crestbridge | advisory | 2 | |
+| Link Fund Solutions | advisory | 2 | |
+| Maples Group | advisory | 2 | |
 
 ## Processed
 
@@ -1416,3 +1435,24 @@ registry" means it was there before.
 | Wolters Kluwer | 2026-12-26 | live (Workday, global board; scope filter keeps target cities) |
 | Fiserv | 2026-12-26 | live (Phenom People API, six-country filter) |
 | Marakon | 2026-12-26 | manual (part of CRA, no vacancy list) |
+| Mid Capital Partners | 2026-12-27 | manual (502 through the proxy, no careers page) |
+| Alcedo | 2026-12-27 | manual (no careers page found) |
+| Wisequity | 2026-12-27 | already in registry (entry Wise Equity) |
+| Peninsula Capital | 2026-12-27 | manual (site resets plain clients) |
+| Tethys Invest | 2026-12-27 | manual (site resets plain clients) |
+| Swedbank | 2026-12-27 | live (Teamtailor jobs.rss, 46 rows, mostly Sweden and Baltics) |
+| BayernLB | 2026-12-27 | live (SuccessFactors sitemap, 1 row, Munich only) |
+| Sygnum | 2026-12-27 | manual (JavaScript careers portal, no feed) |
+| Banque Transatlantique | 2026-12-27 | manual (no careers page found) |
+| Raiffeisen Luxembourg | 2026-12-27 | manual (JavaScript careers app, no feed) |
+| Fexco | 2026-12-27 | manual (520 to plain clients) |
+| JERA Global Markets | 2026-12-27 | manual (expired TLS certificate) |
+| Foyer | 2026-12-27 | live (server-rendered vacancy cards, 4 roles) |
+| La Luxembourgeoise | 2026-12-27 | manual (site resets plain clients) |
+| Cardif Lux Vie | 2026-12-27 | manual (no vacancy list or ATS link) |
+| Irish Life Investment Managers | 2026-12-27 | live (SuccessFactors sitemap, Irish Life board, 1 role in Dublin) |
+| Meeschaert | 2026-12-27 | live (Flatchr offers listed on the site, 2 roles, Paris) |
+| Vescore | 2026-12-27 | manual (site resets plain clients) |
+| Hottinger | 2026-12-27 | manual (502 through the proxy) |
+| Value Partners | 2026-12-27 | manual (Angular app, no job list in HTML) |
+| Cartesian | 2026-12-27 | manual (no feed, openings behind external links) |

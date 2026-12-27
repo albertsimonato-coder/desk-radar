@@ -11503,3 +11503,193 @@
   careers_url: https://www.crai.com/marakon
   active: true
   notes: "Marakon is part of Charles River Associates; crai.com careers page shows no ATS link or vacancy list."
+
+- name: Mid Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.midcapitalpartners.com/
+  active: true
+  notes: "Milan mid-market PE; midcapitalpartners.com answers 502 through the proxy on 2026-12-27, no careers page or feed seen."
+
+- name: Alcedo
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.alcedo.it/
+  active: true
+  notes: "Italian PE house (WordPress site); no careers or lavora-con-noi page found, no vacancy feed."
+
+- name: Peninsula Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.peninsulacapital.com/
+  active: true
+  notes: "Site resets connections from plain clients on 2026-12-27; no careers page reachable."
+
+- name: Tethys Invest
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.tethys-invest.com/
+  active: true
+  notes: "Site resets connections from plain clients on 2026-12-27; no careers page reachable."
+
+- name: Swedbank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    rss_url: https://jobs.swedbank.com/jobs.rss
+    job_url_pattern: "jobs\\.swedbank\\.com/jobs/"
+  careers_url: https://jobs.swedbank.com/
+  active: true
+  notes: "Teamtailor jobs.rss (~75 roles, almost all Sweden and the Baltics, so few survive the scope filter)."
+
+- name: BayernLB
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.bayernlb.de/sitemap.xml
+    job_url_pattern: "jobs\\.bayernlb\\.de/job/"
+    url_location_regex: "/job/([^-/]+)-"
+    max_new_pages: 40
+  careers_url: https://jobs.bayernlb.de/
+  active: true
+  notes: "SuccessFactors sitemap (~27 jobs, Munich and Nuremberg; no target-city roles expected, kept so a Luxembourg or London opening would show)."
+
+- name: Sygnum
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.sygnum.com/careers-portal/
+  active: true
+  notes: "Zurich crypto bank; the careers-portal page embeds its job list with JavaScript, no ATS link or feed in the HTML."
+
+- name: Banque Transatlantique
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.banquetransatlantique.com/
+  active: true
+  notes: "No careers or recruitment page reachable (guessed paths 404), no ATS link."
+
+- name: Raiffeisen Luxembourg
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://allaboutyourcareer.raiffeisen.lu/en
+  active: true
+  notes: "Careers site allaboutyourcareer.raiffeisen.lu is a JavaScript app (Drupal backend); no job feed or ATS link in the HTML."
+
+- name: Fexco
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.fexco.com/careers
+  active: true
+  notes: "Careers page answers 520 to plain clients on 2026-12-27."
+
+- name: JERA Global Markets
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.jeraglobalmarkets.com/
+  active: true
+  notes: "Site fails TLS verification (expired certificate) on 2026-12-27; no careers feed reachable."
+
+- name: Foyer
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://groupe.foyer.lu/en/jobs/vacant-positions
+    index_item_split: '<div class="Panel job-card'
+    index_item_regex: 'href="(?P<url>https://groupe\.foyer\.lu/en/jobs/vacant-positions/[0-9a-f]{24})" aria-label="(?P<title>[^"]+)".*?class="pin"><i[^>]*></i>\s*(?P<location>[^<]+)'
+    fetch_pages: false
+    job_url_pattern: "groupe\\.foyer\\.lu/en/jobs/vacant-positions/[0-9a-f]{24}"
+  careers_url: https://groupe.foyer.lu/en/jobs/vacant-positions
+  active: true
+  notes: "Luxembourg insurer; server-rendered vacancy cards (first page of the list only, the rest load by JavaScript)."
+
+- name: La Luxembourgeoise
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.laluxembourgeoise.lu/
+  active: true
+  notes: "Site resets connections from plain clients on 2026-12-27; no careers page reachable."
+
+- name: Cardif Lux Vie
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.cardifluxvie.lu/
+  active: true
+  notes: "No vacancy list or ATS link on the site; applications go through the BNP Paribas group portal."
+
+- name: Irish Life Investment Managers
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: https://life-careers.com/sitemap.xml
+    job_url_pattern: "life-careers\\.com/irishlife/job/"
+    url_location_regex: "/job/([^-/]+)-"
+    max_new_pages: 40
+  careers_url: https://life-careers.com/irishlife/
+  active: true
+  notes: "SuccessFactors site shared by Irish Life, Canada Life and others; only the irishlife board is read, whole of Irish Life (ILIM roles are a small part)."
+
+- name: Meeschaert
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://meeschaert.com/nos-offres-demploi/
+    index_item_split: '<li class="monsite-flatchr-offre"'
+    index_item_regex: 'data-ville="(?P<location>[^"]*)".*?<h3>(?P<title>[^<]+)</h3>.*?href="(?P<url>https://careers\.flatchr\.io/fr/company/financieremeeschaert/vacancy/[^"]+)"'
+    fetch_pages: false
+    job_url_pattern: "careers\\.flatchr\\.io/fr/company/financieremeeschaert/vacancy/"
+  careers_url: https://meeschaert.com/nos-offres-demploi/
+  active: true
+  notes: "WordPress page that lists the Flatchr offers server-side (3 offers on 2026-12-27); read from the listing, Flatchr pages never opened."
+
+- name: Vescore
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.vescore.com/
+  active: true
+  notes: "Site resets connections from plain clients on 2026-12-27; no careers page reachable."
+
+- name: Hottinger
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.hottinger.com/
+  active: true
+  notes: "Site answers 502 through the proxy on 2026-12-27; no careers page reachable."
+
+- name: Value Partners
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.valuepartners.com/careers
+  active: true
+  notes: "Angular single-page site; the HTML shell holds no job list or ATS link."
+
+- name: Cartesian
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.cartesian.com/careers/how-to-apply/
+  active: true
+  notes: "WordPress careers pages point to EMEA and North America openings via external links not present in the server HTML; no feed found."

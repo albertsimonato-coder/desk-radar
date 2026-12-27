@@ -1887,3 +1887,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Avaloq | 403, careers subdomain 502 | Blocked |
 | GTreasury | Now Ripple Treasury; careers page has no feed | No feed |
 | Marakon | Part of CRA; no vacancy list or ATS link | No feed |
+
+## Added on 2026-12-27 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Mid Capital Partners through Cartesian (tiers 2, 4, 5, 6, 7, 8): 20 new employers plus 1 row already in the registry that did not use a slot (Wisequity = Wise Equity). Plain HTTP only. The backlog was topped up with 40 new candidates (69 rows queued). "Postings" = rows stored after the run; "In scope" = rows with a target-city location (the others have no city resolved, mostly Nordic or Baltic roles); 63 further rows were dropped by the scope filter.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Swedbank | sitemap (RSS) | jobs.swedbank.com/jobs.rss | 46 | 0 | Teamtailor; ~75 roles, almost all Sweden and the Baltics. |
+| BayernLB | sitemap | jobs.bayernlb.de/sitemap.xml | 1 | 0 | SuccessFactors; ~27 jobs, Munich and Nuremberg. |
+| Foyer | sitemap (listing only) | groupe.foyer.lu/en/jobs/vacant-positions | 4 | 0 | Server-rendered cards, first page only; Luxembourg insurer. |
+| Irish Life Investment Managers | sitemap | life-careers.com/sitemap.xml, `irishlife` board | 1 | 1 | SuccessFactors shared with Canada Life; whole of Irish Life, Dublin. |
+| Meeschaert | sitemap (listing only) | meeschaert.com/nos-offres-demploi/ | 2 | 2 | Flatchr offers listed server-side on the WordPress page; Paris. |
+
+Totals for the five live sources: 54 rows kept, 3 in a target city, 63 dropped as out of scope on the first run.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Mid Capital Partners | 502 through the proxy; no careers page | Blocked / no careers page |
+| Alcedo | WordPress site, no careers page | No careers page |
+| Peninsula Capital | Connection reset by plain clients | Blocked |
+| Tethys Invest | Connection reset by plain clients | Blocked |
+| Sygnum | careers-portal page lists jobs with JavaScript, no ATS link | JavaScript-only portal |
+| Banque Transatlantique | No careers page found | No careers page |
+| Raiffeisen Luxembourg | allaboutyourcareer.raiffeisen.lu is a JavaScript app | JavaScript-only portal |
+| Fexco | 520 to plain clients | Blocked |
+| JERA Global Markets | Expired TLS certificate | Blocked |
+| La Luxembourgeoise | Connection reset by plain clients | Blocked |
+| Cardif Lux Vie | No vacancy list or ATS link | No feed |
+| Vescore | Connection reset by plain clients | Blocked |
+| Hottinger | 502 through the proxy | Blocked |
+| Value Partners | Angular shell, no job list in HTML | JavaScript-only portal |
+| Cartesian | WordPress careers pages, openings behind external links | No feed |
