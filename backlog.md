@@ -22,18 +22,20 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Mazarine Advisory | advisory | 2 | |
+| Aelios Finance | advisory | 2 | |
+| Cappitall | advisory | 2 | |
+| Sodica Corporate Finance | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Sun European Partners | asset_manager | 2 | |
-| Access Capital Partners | asset_manager | 2 | |
-| Partech | asset_manager | 2 | |
-| Turenne Capital | asset_manager | 2 | |
-| August Equity | asset_manager | 2 | |
-| Permira Credit | asset_manager | 2 | |
-| Christofferson Robb & Company | asset_manager | 2 | |
+| Ciclad | asset_manager | 2 | |
+| Lion Capital | asset_manager | 2 | |
+| Igneo Infrastructure Partners | asset_manager | 2 | |
+| Elaia Partners | asset_manager | 2 | |
+| Archimed | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -46,47 +48,51 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Goodbody Stockbrokers | bank | 2 | |
-| Cantor Fitzgerald Ireland | bank | 2 | |
-| Banca Sistema | bank | 2 | |
-| BFF Bank | bank | 2 | |
-| Banca Popolare di Sondrio | bank | 2 | |
-| Banco Desio | bank | 2 | |
-| Banca Euromobiliare | bank | 2 | |
-| Banca Passadore | bank | 2 | |
-| Equita SIM | bank | 2 | |
-| Directa SIM | bank | 2 | |
-| Cembra Money Bank | bank | 2 | |
-| VP Bank | bank | 2 | |
-| Banque Degroof Petercam | bank | 2 | |
-| Migros Bank | bank | 2 | |
+| Banca Consulia | bank | 2 | |
+| Banca Zarattini | bank | 2 | |
+| Banca del Fucino | bank | 2 | |
+| Banca Valsabbina | bank | 2 | |
+| Banca Widiba | bank | 2 | |
+| Banca Patrimoni Sella | bank | 2 | |
+| Banque Eurofin | bank | 2 | |
+| Banque Richelieu | bank | 2 | |
+| Banque Delubac | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Vertom Group | commodities | 2 | |
+| Sonatrach | commodities | 2 | |
+| Bolloré Energy | commodities | 2 | |
+| Tradition Energy | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| SACE | corporate | 2 | |
-| Simest | corporate | 2 | |
-| Invitalia | corporate | 2 | |
+| Howden Re | corporate | 2 | |
+| Guy Carpenter | corporate | 2 | |
+| Miller Insurance | corporate | 2 | |
+| Ascot Underwriting | corporate | 2 | |
+| Fidelis Insurance | corporate | 2 | |
+| Conduit Re | corporate | 2 | |
+| Ardonagh | corporate | 2 | |
+| Lockton Re | corporate | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bellevue Asset Management | asset_manager | 2 | |
-| Cardano | asset_manager | 2 | |
-| Dalton Strategic Partnership | asset_manager | 2 | |
-| Downing | asset_manager | 2 | |
 | Hedge Invest | asset_manager | 2 | |
 | Man Numeric | asset_manager | 2 | |
 | Zenit SGR | asset_manager | 2 | |
 | Symphonia SGR | asset_manager | 2 | |
 | Mediobanca SGR | asset_manager | 2 | |
+| Quaero Capital | asset_manager | 2 | |
+| Mandarine Gestion | asset_manager | 2 | |
+| Tocqueville Finance | asset_manager | 2 | |
+| Heronbridge | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -128,6 +134,9 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Crestbridge | advisory | 2 | |
 | Link Fund Solutions | advisory | 2 | |
 | Maples Group | advisory | 2 | |
+| Elvaston Capital | advisory | 2 | |
+| Business Integration Partners | advisory | 2 | |
+| PA Consulting | advisory | 2 | |
 
 ## Processed
 
@@ -1456,3 +1465,31 @@ registry" means it was there before.
 | Hottinger | 2026-12-27 | manual (502 through the proxy) |
 | Value Partners | 2026-12-27 | manual (Angular app, no job list in HTML) |
 | Cartesian | 2026-12-27 | manual (no feed, openings behind external links) |
+| Cembra Money Bank | 2026-12-28 | live (Softgarden careers site read through its sitemap, 5 roles, Zurich) |
+| Migros Bank | 2026-12-28 | live (Migros group jobs portal, Migros Bank listing page, 10 roles, 2 in a target city) |
+| Invitalia | 2026-12-28 | live (Intervieweb JSON feed, empty list today) |
+| Downing | 2026-12-28 | live (careers page listing, 3 roles, none in scope) |
+| Goodbody Stockbrokers | 2026-12-28 | already in registry (as Goodbody) |
+| Cantor Fitzgerald Ireland | 2026-12-28 | already in registry (as Cantor Fitzgerald) |
+| Permira Credit | 2026-12-28 | already in registry (as Permira) |
+| Equita SIM | 2026-12-28 | already in registry (as Equita) |
+| Bellevue Asset Management | 2026-12-28 | already in registry (as Bellevue Group) |
+| Banca Euromobiliare | 2026-12-28 | already in registry (as Euromobiliare) |
+| Banque Degroof Petercam | 2026-12-28 | already in registry (as Degroof Petercam) |
+| Banca Popolare di Sondrio | 2026-12-28 | already in registry (as BPER Banca (Sondrio now redirects to bper.it)) |
+| Sun European Partners | 2026-12-28 | manual (empty site) |
+| Access Capital Partners | 2026-12-28 | manual (domain parked) |
+| Partech | 2026-12-28 | manual (no careers page) |
+| Turenne Capital | 2026-12-28 | manual (offers on Welcome to the Jungle) |
+| August Equity | 2026-12-28 | manual (no careers page) |
+| Christofferson Robb & Company | 2026-12-28 | manual (no careers page) |
+| Banca Sistema | 2026-12-28 | manual (JavaScript reload, no job list) |
+| BFF Bank | 2026-12-28 | manual (no job list in HTML) |
+| Banco Desio | 2026-12-28 | manual (no job list) |
+| Banca Passadore | 2026-12-28 | manual (TLS hostname mismatch) |
+| Directa SIM | 2026-12-28 | manual (server disconnects) |
+| VP Bank | 2026-12-28 | manual (Abacus Umantis portal, no feed) |
+| SACE | 2026-12-28 | manual (403) |
+| Simest | 2026-12-28 | manual (CDP SuccessFactors JavaScript portal) |
+| Cardano | 2026-12-28 | manual (redirects to Mercer) |
+| Dalton Strategic Partnership | 2026-12-28 | manual (502) |

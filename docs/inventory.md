@@ -1921,3 +1921,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Hottinger | 502 through the proxy | Blocked |
 | Value Partners | Angular shell, no job list in HTML | JavaScript-only portal |
 | Cartesian | WordPress careers pages, openings behind external links | No feed |
+
+## Added on 2026-12-28 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Sun European Partners through Downing (tiers 2, 4, 6, 7): 20 new employers plus 8 rows already in the registry that did not use a slot (Goodbody Stockbrokers = Goodbody, Cantor Fitzgerald Ireland = Cantor Fitzgerald, Permira Credit = Permira, Equita SIM = Equita, Bellevue Asset Management = Bellevue Group, Banca Euromobiliare = Euromobiliare, Banque Degroof Petercam = Degroof Petercam, Banca Popolare di Sondrio = BPER Banca, whose portal popso.it now redirects to). Plain HTTP only. The backlog was topped up with 37 new candidates (the registry already holds most obvious names; 78 rows queued). "Postings" = rows stored after the run (the scope filter drops the rest); "In scope" = rows with a target-city location.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Cembra Money Bank | sitemap | careers.cembra.ch/sitemap.xml, `/jobs/<id>/` pages | 5 | 5 | Softgarden; JSON-LD on job pages, language duplicates collapse. Zurich. |
+| Migros Bank | sitemap (listing + pages) | jobs.migros.ch Migros Bank "offene Stellen" page | 10 | 2 | Group jobs portal; only the Migros Bank listing is read (16 rows dropped by scope across the batch). |
+| Invitalia | custom (`intervieweb`) | invitalia.intervieweb.it/annunci.php `feed_url` | 0 | 0 | Feed answers an empty list today (no open calls); will fill when Invitalia posts. |
+| Downing | sitemap (listing only) | downing.co.uk/careers | 0 | 0 | Webflow list, 3 roles (London investment manager, two Glasgow renewables roles) all dropped by scope. |
+
+Totals for the four live sources: 15 rows kept, 7 in a target city.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Sun European Partners | Empty HTML document served to plain clients | Blocked / no careers page |
+| Access Capital Partners | Domain redirects to a domain marketplace (403) | No careers page |
+| Partech | /careers answers 404, no ATS link | No careers page |
+| Turenne Capital | Offers live on Welcome to the Jungle (not scraped) | External job board |
+| August Equity | WordPress site, no careers page | No careers page |
+| Christofferson Robb & Company | No careers page | No careers page |
+| Banca Sistema | careers.bancasistema.it/jobs.php only reloads with JavaScript | JavaScript-only portal |
+| BFF Bank | Angular page, no job list in HTML | JavaScript-only portal |
+| Banco Desio | Spontaneous-application page only | No feed |
+| Banca Passadore | TLS hostname mismatch | Blocked |
+| Directa SIM | Server disconnects plain clients | Blocked |
+| VP Bank | Abacus Umantis self-service portal | No feed |
+| SACE | 403 to plain clients | Blocked |
+| Simest | CDP group SuccessFactors JavaScript portal | JavaScript-only portal |
+| Cardano | cardano.com redirects to Mercer | No careers page |
+| Dalton Strategic Partnership | 502 through the proxy | Blocked |

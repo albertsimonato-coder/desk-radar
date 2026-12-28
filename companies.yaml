@@ -11693,3 +11693,184 @@
   careers_url: https://www.cartesian.com/careers/how-to-apply/
   active: true
   notes: "WordPress careers pages point to EMEA and North America openings via external links not present in the server HTML; no feed found."
+
+# ---- Added 2026-12-28 (evening routine) ---------------------------------------
+
+- name: Sun European Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.sunpartners.com/
+  active: true
+  notes: "Site serves an empty HTML document to plain clients on 2026-12-28; no careers page reachable."
+
+- name: Access Capital Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.accesscapital.eu/
+  active: true
+  notes: "accesscapital.eu redirects to a domain-marketplace tracker (403) on 2026-12-28; no careers page reachable."
+
+- name: Partech
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://partechpartners.com/
+  active: true
+  notes: "No careers page: /careers and /join-us answer 404 and the home page links to no ATS."
+
+- name: Turenne Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.turennecapital.com/recrutement/
+  active: true
+  notes: "Recruitment page only holds a spontaneous-application form; the offers are listed on Welcome to the Jungle (not scraped)."
+
+- name: August Equity
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.augustequity.com/
+  active: true
+  notes: "WordPress site, no careers page or ATS link found."
+
+- name: Christofferson Robb & Company
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.christoffersonrobb.com/
+  active: true
+  notes: "No careers page or ATS link on the site."
+
+- name: Banca Sistema
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancasistema.it/lavora-con-noi
+  active: true
+  notes: "Careers page links to careers.bancasistema.it/jobs.php, which only reloads itself with JavaScript and returns no job list to plain clients."
+
+- name: BFF Bank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bff.com/en/careers
+  active: true
+  notes: "Angular careers page, no job list or ATS link in the HTML."
+
+- name: Banco Desio
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancodesio.it/it/lavora-con-noi
+  active: true
+  notes: "Careers page only offers spontaneous applications and a wealth-banker programme; no job list or ATS link."
+
+- name: Banca Passadore
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.passadore.it/
+  active: true
+  notes: "TLS certificate hostname mismatch on 2026-12-28; no careers page reachable."
+
+- name: Directa SIM
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.directa.it/chi-siamo/lavora-con-noi
+  active: true
+  notes: "Server disconnects plain clients on the careers page on 2026-12-28."
+
+- name: Cembra Money Bank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    job_url_pattern: "careers\\.cembra\\.ch/jobs/\\d+/"
+  careers_url: https://careers.cembra.ch/
+  active: true
+  notes: "Softgarden careers site (also has jobs.feed.json); sitemap job pages with JSON-LD, German/English/French duplicates collapse. About 10 roles, Zurich and Swiss branches."
+
+- name: VP Bank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.vpbank.com/en/career/vp-bank-inside-jobs/jobs
+  active: true
+  notes: "Jobs page embeds an Abacus Umantis self-service portal (recruitingapp-2813.umantis.com); no public feed."
+
+- name: Migros Bank
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://jobs.migros.ch/de/unsere-unternehmen/migros-bank/offene-stellen
+    job_url_pattern: "/job/migros-bank/"
+  careers_url: https://jobs.migros.ch/de/unsere-unternehmen/migros-bank/offene-stellen
+  active: true
+  notes: "Migros group jobs portal; only the Migros Bank listing page is read (the group sitemap is retail-heavy), job pages with JSON-LD."
+
+- name: SACE
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.sace.it/
+  active: true
+  notes: "sace.it answers 403 to non-browser clients on 2026-12-28."
+
+- name: Simest
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.simest.it/lavora-con-noi/
+  active: true
+  notes: "Careers page links to the CDP group SuccessFactors board (career2.successfactors.eu, company cassadepos), a JavaScript portal without a public feed."
+
+- name: Invitalia
+  priority: 2
+  group: corporate
+  ats: custom
+  config:
+    kind: intervieweb
+    feed_url: "https://invitalia.intervieweb.it/annunci.php?lang=it&d=www.invitalia.it&k=5177a82b40b7f7c3a71fcf57875be7e6&format=json_en"
+    page_url: https://www.invitalia.it/lavora-con-noi/le-posizioni-aperte
+  careers_url: https://www.invitalia.it/lavora-con-noi/le-posizioni-aperte
+  active: true
+  notes: "In-recruiting (Intervieweb) JSON feed, same as Mediobanca; it returned an empty list on 2026-12-28 (no open calls)."
+
+- name: Cardano
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cardano.com/
+  active: true
+  notes: "cardano.com redirects to Mercer (acquired); no separate careers page."
+
+- name: Dalton Strategic Partnership
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.dalton-sp.com/
+  active: true
+  notes: "Site answers 502 through the proxy on 2026-12-28; no careers page reachable."
+
+- name: Downing
+  priority: 2
+  group: asset_manager
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://www.downing.co.uk/careers
+    index_item_split: '<div role="listitem" class="careers-item'
+    index_item_regex: 'href="(?P<url>/careers/[a-z0-9-]+)".*?text-color-blue">(?P<title>[^<]+)</div>.*?text-color-blue">(?P<location>[^<]+)</div>'
+    fetch_pages: false
+    job_url_pattern: "downing\\.co\\.uk/careers/[a-z0-9-]+"
+  careers_url: https://www.downing.co.uk/careers
+  active: true
+  notes: "Webflow careers page lists the open roles server-side (3 on 2026-12-28); read from the listing only."
