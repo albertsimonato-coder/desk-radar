@@ -1955,3 +1955,37 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Simest | CDP group SuccessFactors JavaScript portal | JavaScript-only portal |
 | Cardano | cardano.com redirects to Mercer | No careers page |
 | Dalton Strategic Partnership | 502 through the proxy | Blocked |
+
+## Added on 2026-12-29 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Mazarine Advisory through Sonatrach (tiers 1, 2, 4, 5): 20 new employers, none already in the registry. Plain HTTP only. The backlog was topped up with 18 new candidates (the registry already holds almost every obvious name I tried, so the 40 target could not be met honestly; 76 rows queued). "Postings" = rows stored after the run (the scope filter drops the rest); "In scope" = rows with a target-city location.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Archimed | workable | account `archimed` | 4 | 0 | Healthcare PE, Lyon; careers page embeds the Workable board. Stored roles are in Lyon/remote France; 22 rows dropped by scope. |
+
+Totals for the one live source: 4 rows kept, 0 in a target city.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Mazarine Advisory | No careers page found; candidate domains answer 502 | No careers page |
+| Aelios Finance | aelios.com resets plain clients, aelios-finance.fr 502 | Blocked |
+| Cappitall | JavaScript redirect to a parking lander | No careers page |
+| Sodica Corporate Finance | No careers link, /careers 404 | No careers page |
+| Ciclad | WordPress site, no careers page | No careers page |
+| Lion Capital | WordPress site, /careers 404 | No careers page |
+| Igneo Infrastructure Partners | igneo.com redirects to an unrelated domain; igneoinfra.com 502 | Blocked / no careers page |
+| Elaia Partners | Offers on Welcome to the Jungle (welcomekit) | External job board |
+| Banca Consulia | Now Banca Finint; positions page points to finint.com (502) | Blocked |
+| Banca Zarattini | 502 through the proxy | Blocked |
+| Banca del Fucino | Page states no open positions, spontaneous form only | No feed |
+| Banca Valsabbina | Spontaneous-application form only | No feed |
+| Banca Widiba | Merged into MPS; no careers page | No careers page |
+| Banca Patrimoni Sella | JavaScript bot-challenge redirect | Blocked |
+| Banque Eurofin | 502, no careers page found | Blocked |
+| Banque Richelieu | Recruitment page lists no offers, spontaneous form only | No feed |
+| Banque Delubac | Listing links 12 offer pages that all answer 404 to plain clients (tried the sitemap adapter, discarded) | Blocked |
+| Vertom Group | Vacancies rendered by a React app | JavaScript-only portal |
+| Sonatrach | No careers page on the site | No careers page |

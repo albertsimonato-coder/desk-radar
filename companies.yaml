@@ -11874,3 +11874,170 @@
   careers_url: https://www.downing.co.uk/careers
   active: true
   notes: "Webflow careers page lists the open roles server-side (3 on 2026-12-28); read from the listing only."
+
+# ---- Added 2026-12-29 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Mazarine Advisory
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.mazarine.com/
+  active: true
+  notes: "No careers page found for the advisory firm (search shows only deal mentions); search and likely domains answer 502 or belong to another company."
+
+- name: Aelios Finance
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.aelios.com/
+  active: true
+  notes: "French M&A advisory (Oaklins member); aelios.com resets plain clients and aelios-finance.fr answers 502; no public careers page found."
+
+- name: Cappitall
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.cappitall.com/
+  active: true
+  notes: "cappitall.com is a JavaScript redirect to a domain-parking lander; no careers page."
+
+- name: Sodica Corporate Finance
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.sodica.com/en/
+  active: true
+  notes: "Sodica (Crédit Agricole group) site has no careers link; /careers answers 404."
+
+# Private equity, private credit, infrastructure
+- name: Ciclad
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.ciclad.com/
+  active: true
+  notes: "WordPress site without a careers page or ATS link; /en/careers answers 404."
+
+- name: Lion Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://lioncapital.com/
+  active: true
+  notes: "WordPress site without a careers page; /careers answers 404."
+
+- name: Igneo Infrastructure Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.igneo.com/
+  active: true
+  notes: "igneo.com now redirects to an unrelated domain; igneoinfra.com answers 502; no careers page reachable."
+
+- name: Elaia Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://elaia-jobs.welcomekit.co/
+  active: true
+  notes: "Offers live on Welcome to the Jungle (welcomekit board linked from elaia.com); external job board, not scraped."
+
+- name: Archimed
+  priority: 2
+  group: asset_manager
+  ats: workable
+  config:
+    account: archimed
+  careers_url: https://www.archimed.group/join-our-team/
+  active: true
+  notes: "Healthcare PE (Lyon); careers page lists openings from its Workable account (archimed)."
+
+# Sales and trading, banks
+- name: Banca Consulia
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancafinint.com/it/lavora-con-noi/posizioni-aperte.php
+  active: true
+  notes: "bancaconsulia.it now redirects to Banca Finint private wealth; its open-positions page only points to finint.com, which answers 502."
+
+- name: Banca Zarattini
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancazarattini.it/
+  active: true
+  notes: "Site answers 502 through the proxy on 2026-12-29; no careers page reachable."
+
+- name: Banca del Fucino
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://bancafucino.it/lavora-con-noi
+  active: true
+  notes: "Careers page is server-rendered but states no open positions today, only a spontaneous-application form; no ATS or feed."
+
+- name: Banca Valsabbina
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancavalsabbina.com/la-banca/contatti/lavora-con-noi/
+  active: true
+  notes: "WordPress 'Lavora con noi' page with a spontaneous-application form only; no job list or ATS."
+
+- name: Banca Widiba
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.widiba.it/
+  active: true
+  notes: "Widiba is now part of Banca Monte dei Paschi; widiba.it has no careers page (/lavora-con-noi 404), recruiting runs on the MPS Taleo portal."
+
+- name: Banca Patrimoni Sella
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bancapatrimoni.it/
+  active: true
+  notes: "Site served behind a JavaScript bot-challenge redirect; no plain-HTTP careers page (Sella group careers sit on the Banca Sella portal)."
+
+- name: Banque Eurofin
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.banque-eurofin.com/
+  active: true
+  notes: "Domains answer 502 through the proxy on 2026-12-29 and search finds no careers page."
+
+- name: Banque Richelieu
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://banquerichelieu.com/recrutements
+  active: true
+  notes: "WordPress recruitment page with no listed offers today, only a spontaneous-application form; no feed."
+
+- name: Banque Delubac
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.delubac.com/carrieres/offres-emploi/
+  active: true
+  notes: "WordPress listing links 12 offer pages (French regional branches) but every offer URL answers 404 to plain clients on 2026-12-29, so no postings can be read."
+
+# Commodities trading, energy, shipping
+- name: Vertom Group
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.vertom.com/career/
+  active: true
+  notes: "Rotterdam shipping/trading group; vacancies shown by a React app (wp-content/vacancies static bundle), no feed."
+
+- name: Sonatrach
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://sonatrach.com/en/
+  active: true
+  notes: "No careers page on sonatrach.com (/en/careers 404); recruitment is announced as press notices and Algerian-only."

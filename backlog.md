@@ -22,20 +22,13 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Mazarine Advisory | advisory | 2 | |
-| Aelios Finance | advisory | 2 | |
-| Cappitall | advisory | 2 | |
-| Sodica Corporate Finance | advisory | 2 | |
+| Moelis & Company Valuation | advisory | 2 | |
+| Globalscope | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Ciclad | asset_manager | 2 | |
-| Lion Capital | asset_manager | 2 | |
-| Igneo Infrastructure Partners | asset_manager | 2 | |
-| Elaia Partners | asset_manager | 2 | |
-| Archimed | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -48,24 +41,26 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Banca Consulia | bank | 2 | |
-| Banca Zarattini | bank | 2 | |
-| Banca del Fucino | bank | 2 | |
-| Banca Valsabbina | bank | 2 | |
-| Banca Widiba | bank | 2 | |
-| Banca Patrimoni Sella | bank | 2 | |
-| Banque Eurofin | bank | 2 | |
-| Banque Richelieu | bank | 2 | |
-| Banque Delubac | bank | 2 | |
+| Stifel Europe | bank | 2 | |
+| Keefe Bruyette & Woods | bank | 2 | |
+| Numis Securities | bank | 2 | |
+| Davy Group | bank | 2 | |
+| Zurich Cantonal Bank | bank | 2 | |
+| Raiffeisen Schweiz | bank | 2 | |
+| Thurgauer Kantonalbank | bank | 2 | |
+| Graubündner Kantonalbank | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Vertom Group | commodities | 2 | |
-| Sonatrach | commodities | 2 | |
 | Bolloré Energy | commodities | 2 | |
 | Tradition Energy | commodities | 2 | |
+| Gunvor Group | commodities | 2 | |
+| Bunge Geneva | commodities | 2 | |
+| Alpiq Trading | commodities | 2 | |
+| Axia Energia | commodities | 2 | |
+| Sinopec Trading Europe | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -79,6 +74,8 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Conduit Re | corporate | 2 | |
 | Ardonagh | corporate | 2 | |
 | Lockton Re | corporate | 2 | |
+| LCH Group | exchange | 2 | |
+| AMF France | bank | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
@@ -93,6 +90,7 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Mandarine Gestion | asset_manager | 2 | |
 | Tocqueville Finance | asset_manager | 2 | |
 | Heronbridge | asset_manager | 2 | |
+| Tavistock Partners | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -1493,3 +1491,23 @@ registry" means it was there before.
 | Simest | 2026-12-28 | manual (CDP SuccessFactors JavaScript portal) |
 | Cardano | 2026-12-28 | manual (redirects to Mercer) |
 | Dalton Strategic Partnership | 2026-12-28 | manual (502) |
+| Mazarine Advisory | 2026-12-29 | manual (no careers page or unreachable) |
+| Aelios Finance | 2026-12-29 | manual (no careers page or unreachable) |
+| Cappitall | 2026-12-29 | manual (no careers page or unreachable) |
+| Sodica Corporate Finance | 2026-12-29 | manual (no careers page or unreachable) |
+| Ciclad | 2026-12-29 | manual (no careers page or unreachable) |
+| Lion Capital | 2026-12-29 | manual (no careers page or unreachable) |
+| Igneo Infrastructure Partners | 2026-12-29 | manual (no careers page or unreachable) |
+| Elaia Partners | 2026-12-29 | manual (jobs on Welcome to the Jungle, external board) |
+| Archimed | 2026-12-29 | live (Workable, 4 postings, 0 in a target city; Lyon and remote roles) |
+| Banca Consulia | 2026-12-29 | manual (now Banca Finint; positions page points to finint.com, 502) |
+| Banca Zarattini | 2026-12-29 | manual (502) |
+| Banca del Fucino | 2026-12-29 | manual (no open positions, spontaneous form only) |
+| Banca Valsabbina | 2026-12-29 | manual (spontaneous application form only) |
+| Banca Widiba | 2026-12-29 | manual (merged into MPS, no careers page) |
+| Banca Patrimoni Sella | 2026-12-29 | manual (JavaScript bot challenge) |
+| Banque Eurofin | 2026-12-29 | manual (502, no careers page found) |
+| Banque Richelieu | 2026-12-29 | manual (no offers listed, spontaneous form only) |
+| Banque Delubac | 2026-12-29 | manual (offer pages answer 404 to plain clients) |
+| Vertom Group | 2026-12-29 | manual (React vacancies app, no feed) |
+| Sonatrach | 2026-12-29 | manual (no careers page) |
