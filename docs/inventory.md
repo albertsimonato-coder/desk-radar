@@ -1989,3 +1989,39 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Banque Delubac | Listing links 12 offer pages that all answer 404 to plain clients (tried the sitemap adapter, discarded) | Blocked |
 | Vertom Group | Vacancies rendered by a React app | JavaScript-only portal |
 | Sonatrach | No careers page on the site | No careers page |
+
+## Added on 2026-12-30 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Moelis & Company Valuation through Tavistock Partners (tiers 1, 4, 5, 6, 7): 37 rows processed, of which 17 were already in the registry (same employer under another name or hiring on a group portal already tracked) and 20 were new entries. Plain HTTP only. The backlog was topped up with 11 new candidates; the registry already holds almost every obvious name, so the 40 target could not be met honestly (50 rows queued). "Postings" = rows stored after the run (the scope filter drops the rest); "In scope" = stored rows in one of the six target countries.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Howden Re | workday | `hyperiongrp` / wd3 / `hyperion_external` | 86 | 34 | Howden Group board (~276 worldwide, 146 rows dropped by scope); detail fetches hit HTTP 429 retries but completed. |
+| Bolloré Energy | sitemap | `https://jobs.bollore-energy.com/fr/sitemap.xml`, pattern `/fr/annonce/` | 14 | 14 | Nuxt careers site, JSON-LD on job pages; French depot and technical roles. |
+| Ardonagh | sitemap (RSS) | `https://careers.ardonagh.com/jobs.rss` | 3 | 0 | Teamtailor feed for Ardonagh Europe (6 openings; 3 kept). |
+
+Totals for the three live sources: 103 postings kept, 48 in a target country.
+
+Already in registry (not counted in the 20): Moelis & Company Valuation (Moelis), Stifel Europe and Keefe Bruyette & Woods (Stifel), Numis Securities (Deutsche Numis, Deutsche Bank), Davy Group (Davy), Zurich Cantonal Bank (Zürcher Kantonalbank), Raiffeisen Schweiz (Raiffeisen Switzerland), Tradition Energy (Tradition), Gunvor Group (Gunvor), Bunge Geneva (Bunge), Alpiq Trading (Alpiq), Guy Carpenter (Marsh McLennan), Fidelis Insurance (Pelagos Insurance Capital), LCH Group (LCH, LSEG portal), AMF France (AMF), Man Numeric (Man Group), Mediobanca SGR (Mediobanca; assumed to hire through the group portal, not verified).
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Globalscope | globalscope.com is a parked lander; globalscope.it answers 502 | No careers page |
+| Thurgauer Kantonalbank | Vacancies in an Abacus job-portal app (JavaScript, unreachable) | JavaScript-only portal |
+| Graubündner Kantonalbank | Editorial employer pages; vacancy list rendered by script | No feed |
+| Axia Energia | 502 through the proxy | Blocked |
+| Sinopec Trading Europe | Connection reset for plain clients | Blocked |
+| Miller Insurance | 403 to plain clients | Blocked |
+| Ascot Underwriting | 403 to plain clients | Blocked |
+| Conduit Re | 502 through the proxy | Blocked |
+| Lockton Re | careers.lockton.com is a Phenom site but the `/widgets` API answers 404 (tried the `phenom` kind, discarded) | No feed |
+| Hedge Invest | Parked-domain lander | No careers page |
+| Zenit SGR | 502 through the proxy | Blocked |
+| Symphonia SGR | WordPress site, no careers page | No careers page |
+| Quaero Capital | 3-URL sitemap, no careers page | No careers page |
+| Mandarine Gestion | No careers page at the usual paths | No careers page |
+| Tocqueville Finance | TLS error for plain clients | Blocked |
+| Heronbridge | 3-URL sitemap, no careers page | No careers page |
+| Tavistock Partners | Redirects to tavistockinvestments.com, no vacancy list | No careers page |

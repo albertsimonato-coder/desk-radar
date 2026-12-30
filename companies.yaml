@@ -12041,3 +12041,179 @@
   careers_url: https://sonatrach.com/en/
   active: true
   notes: "No careers page on sonatrach.com (/en/careers 404); recruitment is announced as press notices and Algerian-only."
+
+# ---- Added 2026-12-30 (evening routine) ---------------------------------------
+# Valuation, transaction services, M&A advisory
+- name: Globalscope
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.globalscope.com/
+  active: true
+  notes: "globalscope.com is a parked-domain lander (JavaScript redirect to /lander); globalscope.it answers 502. No careers page reachable."
+
+# Sales and trading, banks
+- name: Thurgauer Kantonalbank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.tkb.ch/ueber-uns/karriere/stellenangebote
+  active: true
+  notes: "Vacancies page is an Abacus job-portal app (app.jobportal.abaservices.ch, JavaScript, unreachable through the proxy); no feed."
+
+- name: Graubündner Kantonalbank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.gkb.ch/de/ueber-uns/jobs-karriere/gkb-als-arbeitgeberin
+  active: true
+  notes: "Employer pages are editorial; the vacancy list (berufserfahrene) is rendered by a script, no ATS link or sitemap found."
+
+# Commodities trading, energy, metals, agri, shipping
+- name: Bolloré Energy
+  priority: 2
+  group: commodities
+  ats: sitemap
+  config:
+    sitemap_url: https://jobs.bollore-energy.com/fr/sitemap.xml
+    job_url_pattern: "jobs\\.bollore-energy\\.com/fr/annonce/"
+  careers_url: https://jobs.bollore-energy.com/fr
+  active: true
+  notes: "Nuxt careers site; sitemap lists ~15 job pages with schema.org JobPosting JSON-LD. Mostly French depot and technical roles."
+
+- name: Axia Energia
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.axia-energia.com/
+  active: true
+  notes: "axia-energia.com answers 502 through the proxy; no careers page found."
+
+- name: Sinopec Trading Europe
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.sinopec.com/
+  active: true
+  notes: "sinopec.com resets the connection for plain clients; no European trading careers page found."
+
+# Market risk, treasury, ratings, insurance markets
+- name: Howden Re
+  priority: 2
+  group: corporate
+  ats: workday
+  config:
+    tenant: hyperiongrp
+    wd: wd3
+    site: hyperion_external
+  careers_url: https://www.howdengroup.com/uk-en/culture-and-careers
+  active: true
+  notes: "Howden Group's Workday board (reinsurance is a division; ~275 roles worldwide, no country facet applied)."
+
+- name: Miller Insurance
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.millerinsurance.com/careers
+  active: true
+  notes: "millerinsurance.com answers 403 to non-browser clients."
+
+- name: Ascot Underwriting
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.ascotgroup.com/careers
+  active: true
+  notes: "ascotgroup.com answers 403 to non-browser clients."
+
+- name: Conduit Re
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://www.conduit-re.com/careers
+  active: true
+  notes: "conduit-re.com answers 502 through the proxy; portal not identified."
+
+- name: Ardonagh
+  priority: 2
+  group: corporate
+  ats: sitemap
+  config:
+    rss_url: https://careers.ardonagh.com/jobs.rss
+    job_url_pattern: "careers\\.ardonagh\\.com/jobs/"
+  careers_url: https://careers.ardonagh.com/
+  active: true
+  notes: "Teamtailor site for Ardonagh Europe (Dublin and Europe); jobs.rss lists ~6 openings. Other Ardonagh divisions recruit on their own sites."
+
+- name: Lockton Re
+  priority: 2
+  group: corporate
+  ats: manual
+  careers_url: https://careers.lockton.com/gb/en
+  active: true
+  notes: "Lockton group careers site (Phenom People, Taleo apply links); the /widgets search API answers 404 and the site is slow, so no feed. Lockton Re hires through it."
+
+# Asset managers, hedge funds
+- name: Hedge Invest
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.hedgeinvest.com/
+  active: true
+  notes: "hedgeinvest.com is a parked-domain lander; no careers page."
+
+- name: Zenit SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.zenitsgr.com/
+  active: true
+  notes: "zenitsgr.com answers 502 through the proxy; no careers page found."
+
+- name: Symphonia SGR
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://symphonia.it/
+  active: true
+  notes: "WordPress site with 18 sitemap URLs, none for careers (/lavora-con-noi and /carriere answer 404)."
+
+- name: Quaero Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://quaerocapital.com/en/
+  active: true
+  notes: "Geneva boutique; WordPress site with 3 sitemap URLs, no careers page (/en/careers 404)."
+
+- name: Mandarine Gestion
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.mandarine-gestion.com/FR/fr
+  active: true
+  notes: "No careers page found at the usual paths (/nous-rejoindre 404); sitemap lists news only."
+
+- name: Tocqueville Finance
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.tocquevillefinance.com/
+  active: true
+  notes: "TLS error (unrecognized name) for plain clients; no careers page reachable."
+
+- name: Heronbridge
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.heronbridge.com/
+  active: true
+  notes: "Site has a 3-URL sitemap and no careers page (/careers 404)."
+
+- name: Tavistock Partners
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://tavistockinvestments.com/
+  active: true
+  notes: "tavistockpartners.com redirects to tavistockinvestments.com, a WordPress site with no careers page or vacancy list."

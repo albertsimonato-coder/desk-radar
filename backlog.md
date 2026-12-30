@@ -22,13 +22,13 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Moelis & Company Valuation | advisory | 2 | |
-| Globalscope | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Triago | asset_manager | 2 | |
+| CDP Venture Capital | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -41,56 +41,30 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Stifel Europe | bank | 2 | |
-| Keefe Bruyette & Woods | bank | 2 | |
-| Numis Securities | bank | 2 | |
-| Davy Group | bank | 2 | |
-| Zurich Cantonal Bank | bank | 2 | |
-| Raiffeisen Schweiz | bank | 2 | |
-| Thurgauer Kantonalbank | bank | 2 | |
-| Graubündner Kantonalbank | bank | 2 | |
+| Banque Syz | bank | 2 | |
+| Crédit Mutuel Arkéa | bank | 2 | |
+| Banque Palatine | bank | 2 | |
+| Louvre Banque Privée | bank | 2 | |
+| Berner Kantonalbank | bank | 2 | |
+| Banque Havilland | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bolloré Energy | commodities | 2 | |
-| Tradition Energy | commodities | 2 | |
-| Gunvor Group | commodities | 2 | |
-| Bunge Geneva | commodities | 2 | |
-| Alpiq Trading | commodities | 2 | |
-| Axia Energia | commodities | 2 | |
-| Sinopec Trading Europe | commodities | 2 | |
+| Golden Ocean Group | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Howden Re | corporate | 2 | |
-| Guy Carpenter | corporate | 2 | |
-| Miller Insurance | corporate | 2 | |
-| Ascot Underwriting | corporate | 2 | |
-| Fidelis Insurance | corporate | 2 | |
-| Conduit Re | corporate | 2 | |
-| Ardonagh | corporate | 2 | |
-| Lockton Re | corporate | 2 | |
-| LCH Group | exchange | 2 | |
-| AMF France | bank | 2 | |
 
 ## Tier 7: asset managers, hedge funds, quant and market makers
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Hedge Invest | asset_manager | 2 | |
-| Man Numeric | asset_manager | 2 | |
-| Zenit SGR | asset_manager | 2 | |
-| Symphonia SGR | asset_manager | 2 | |
-| Mediobanca SGR | asset_manager | 2 | |
-| Quaero Capital | asset_manager | 2 | |
-| Mandarine Gestion | asset_manager | 2 | |
-| Tocqueville Finance | asset_manager | 2 | |
-| Heronbridge | asset_manager | 2 | |
-| Tavistock Partners | asset_manager | 2 | |
+| FundRock | asset_manager | 2 | |
+| Hauck Aufhäuser Lampe Luxembourg | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
@@ -1511,3 +1485,40 @@ registry" means it was there before.
 | Banque Delubac | 2026-12-29 | manual (offer pages answer 404 to plain clients) |
 | Vertom Group | 2026-12-29 | manual (React vacancies app, no feed) |
 | Sonatrach | 2026-12-29 | manual (no careers page) |
+| Moelis & Company Valuation | 2026-12-30 | already in registry (valuation arm of Moelis, entry Moelis) |
+| Globalscope | 2026-12-30 | manual (parked-domain lander, globalscope.it 502) |
+| Stifel Europe | 2026-12-30 | already in registry (hires on the Stifel portal, entry Stifel) |
+| Keefe Bruyette & Woods | 2026-12-30 | already in registry (a Stifel company, entry Stifel) |
+| Numis Securities | 2026-12-30 | already in registry (now Deutsche Numis, entry Deutsche Bank) |
+| Davy Group | 2026-12-30 | already in registry (entry Davy) |
+| Zurich Cantonal Bank | 2026-12-30 | already in registry (entry Zürcher Kantonalbank) |
+| Raiffeisen Schweiz | 2026-12-30 | already in registry (entry Raiffeisen Switzerland) |
+| Thurgauer Kantonalbank | 2026-12-30 | manual (Abacus job-portal app, JavaScript, no feed) |
+| Graubündner Kantonalbank | 2026-12-30 | manual (editorial pages, vacancy list rendered by script) |
+| Bolloré Energy | 2026-12-30 | live (sitemap with JSON-LD job pages; 14 postings, 14 in scope) |
+| Tradition Energy | 2026-12-30 | already in registry (entry Tradition) |
+| Gunvor Group | 2026-12-30 | already in registry (entry Gunvor, Workday live) |
+| Bunge Geneva | 2026-12-30 | already in registry (entry Bunge) |
+| Alpiq Trading | 2026-12-30 | already in registry (entry Alpiq) |
+| Axia Energia | 2026-12-30 | manual (502 through the proxy) |
+| Sinopec Trading Europe | 2026-12-30 | manual (connection reset for plain clients) |
+| Howden Re | 2026-12-30 | live (Howden Group Workday board, 86 postings, 34 in a target country) |
+| Guy Carpenter | 2026-12-30 | already in registry (hires on the Marsh McLennan portal, entry Marsh McLennan) |
+| Miller Insurance | 2026-12-30 | manual (403) |
+| Ascot Underwriting | 2026-12-30 | manual (403) |
+| Fidelis Insurance | 2026-12-30 | already in registry (entry Pelagos Insurance Capital (Fidelis)) |
+| Conduit Re | 2026-12-30 | manual (502 through the proxy) |
+| Ardonagh | 2026-12-30 | live (Teamtailor RSS for Ardonagh Europe, 3 postings kept, 0 in a target city) |
+| Lockton Re | 2026-12-30 | manual (Phenom site, widgets API answers 404) |
+| LCH Group | 2026-12-30 | already in registry (hires through the LSEG portal, entry LCH) |
+| AMF France | 2026-12-30 | already in registry (entry AMF) |
+| Hedge Invest | 2026-12-30 | manual (parked-domain lander) |
+| Man Numeric | 2026-12-30 | already in registry (hires on the Man Group portal, entry Man Group) |
+| Zenit SGR | 2026-12-30 | manual (502 through the proxy) |
+| Symphonia SGR | 2026-12-30 | manual (no careers page) |
+| Mediobanca SGR | 2026-12-30 | already in registry (Mediobanca group portal, entry Mediobanca) |
+| Quaero Capital | 2026-12-30 | manual (no careers page) |
+| Mandarine Gestion | 2026-12-30 | manual (no careers page found) |
+| Tocqueville Finance | 2026-12-30 | manual (TLS error for plain clients) |
+| Heronbridge | 2026-12-30 | manual (no careers page) |
+| Tavistock Partners | 2026-12-30 | manual (redirects to tavistockinvestments.com, no vacancy list) |
