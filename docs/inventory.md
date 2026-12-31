@@ -2025,3 +2025,41 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Tocqueville Finance | TLS error for plain clients | Blocked |
 | Heronbridge | 3-URL sitemap, no careers page | No careers page |
 | Tavistock Partners | Redirects to tavistockinvestments.com, no vacancy list | No careers page |
+
+## Added on 2026-12-31 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Triago through Broadstone (tiers 2, 4, 5, 7, 8): 28 rows processed, of which 8 were already in the registry (same employer under another name or hiring on a group portal already tracked) and 20 were new entries. Plain HTTP only. The backlog was topped up with 12 new candidates; the registry already holds almost every obvious name, so the 40 target could not be met honestly (34 rows queued). "Postings" = rows stored after the run (the scope filter drops the rest); "In scope" = stored rows in one of the six target countries.
+
+Code change: the RSS/Atom parser in `src/radar/adapters/sitemap.py` now accepts `<entry xml:base=...>` blocks and reads `Location:` lines from Atom `<content>` (needed for the tal.net feed). Existing tests pass.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Analysys Mason | smartrecruiters | `AnalysysMason1` | 8 | 6 | Board has 47 postings, 39 dropped by scope. |
+| LEK Consulting | sitemap (Atom feed) | `https://lek.tal.net/vx/mobile-0/appcentre-1/brand-2/candidate/jobboard/vacancy/1/feed`, `fetch_pages: false` | 6 | 6 | Eploy/tal.net Europe board, 28 openings, 22 out of scope. |
+| Crédit Mutuel Arkéa | sitemap (index page) | `https://recrutement.arkea.com/offre-de-emploi/liste-toutes-offres.aspx?all=1`, pattern `/offre-de-emploi/emploi-` | 9 | 0 | Locations are not exposed in the page, so the country is blank on every row; mostly Brittany-based roles. |
+
+Totals for the three live sources: 23 postings kept, 12 in a target country.
+
+Already in registry (not counted in the 20): FundRock (Apex Group portal), Alix Partners (AlixPartners), Huron Consulting (Huron), Accuracy Consulting (Accuracy), Stout Risius Ross (Stout), Ernst Young Parthenon (EY), Houlihan Lokey Financial Advisory (Houlihan Lokey), NERA Economic Consulting (Marsh McLennan portal).
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Triago | triago.com redirects to hl.com, a 212-byte stub | No careers page |
+| CDP Venture Capital | Careers page points to LinkedIn; xjobs is a start-up board, not the SGR's own roles | No careers page |
+| Banque Syz | /careers and /en/careers answer 404 | No careers page |
+| Banque Palatine | TLS handshake failure for plain clients | Blocked |
+| Louvre Banque Privée | Arkéa group; no own list (see Crédit Mutuel Arkéa) | No careers page |
+| Berner Kantonalbank | Vacancy list rendered by script; berneykb.ch 502 | JavaScript-only portal |
+| Banque Havilland | Connection reset | Blocked |
+| Golden Ocean Group | 502 through the proxy | Blocked |
+| Hauck Aufhäuser Lampe Luxembourg | Redirects to Bethmann Bank site, no Luxembourg list | No careers page |
+| RBB Economics | Only a spontaneous-application form | No vacancy list |
+| Europe Economics | 429 to plain clients | Blocked |
+| London Economics | Careers URLs 404, no vacancy type in the WordPress API | No careers page |
+| Dealogic | ION Group job search rendered by script | JavaScript-only portal |
+| Mergermarket | ION Group job search rendered by script | JavaScript-only portal |
+| Pitchbook | 403 to plain clients | Blocked |
+| Efficio | No vacancy list; SmartRecruiters, Greenhouse, Lever, Workable slugs found nothing | No feed |
+| Broadstone | Salesforce Sites recruit page | No feed |

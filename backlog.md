@@ -22,13 +22,18 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
+| Allsop | advisory | 2 | |
+| Ocean Tomo | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Triago | asset_manager | 2 | |
-| CDP Venture Capital | asset_manager | 2 | |
+| Amber Infrastructure | asset_manager | 2 | |
+| Cube Infrastructure | asset_manager | 2 | |
+| Starwood Capital | asset_manager | 2 | |
+| Tishman Speyer | asset_manager | 2 | |
+| Hines | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -41,18 +46,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Banque Syz | bank | 2 | |
-| Crédit Mutuel Arkéa | bank | 2 | |
-| Banque Palatine | bank | 2 | |
-| Louvre Banque Privée | bank | 2 | |
-| Berner Kantonalbank | bank | 2 | |
-| Banque Havilland | bank | 2 | |
+| Bank Cler | bank | 2 | |
+| St Galler Kantonalbank | bank | 2 | |
+| Banque Cantonale du Valais | bank | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Golden Ocean Group | commodities | 2 | |
+| Navigator Gas | commodities | 2 | |
+| Vortexa | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -63,30 +66,11 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| FundRock | asset_manager | 2 | |
-| Hauck Aufhäuser Lampe Luxembourg | asset_manager | 2 | |
 
 ## Tier 8: consulting and other finance
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Analysys Mason | advisory | 2 | |
-| RBB Economics | advisory | 2 | |
-| Europe Economics | advisory | 2 | |
-| London Economics | advisory | 2 | |
-| Dealogic | advisory | 2 | |
-| Mergermarket | advisory | 2 | |
-| Pitchbook | advisory | 2 | |
-| LEK Consulting | advisory | 2 | |
-| Alix Partners | advisory | 2 | |
-| Huron Consulting | advisory | 2 | |
-| Accuracy Consulting | advisory | 2 | |
-| Efficio | advisory | 2 | |
-| Stout Risius Ross | advisory | 2 | |
-| Ernst Young Parthenon | advisory | 2 | |
-| Houlihan Lokey Financial Advisory | advisory | 2 | |
-| NERA Economic Consulting | advisory | 2 | |
-| Broadstone | advisory | 2 | |
 | Vistra | advisory | 2 | |
 | Intertrust Group | advisory | 2 | |
 | TMF Group | advisory | 2 | |
@@ -1522,3 +1506,31 @@ registry" means it was there before.
 | Tocqueville Finance | 2026-12-30 | manual (TLS error for plain clients) |
 | Heronbridge | 2026-12-30 | manual (no careers page) |
 | Tavistock Partners | 2026-12-30 | manual (redirects to tavistockinvestments.com, no vacancy list) |
+| Triago | 2026-12-31 | manual (triago.com redirects to hl.com stub, no careers page) |
+| CDP Venture Capital | 2026-12-31 | manual (careers page links only to LinkedIn; xjobs is a start-up job board) |
+| Banque Syz | 2026-12-31 | manual (careers pages answer 404) |
+| Crédit Mutuel Arkéa | 2026-12-31 | live (server-rendered offer list on recrutement.arkea.com, 9 postings, locations not exposed) |
+| Banque Palatine | 2026-12-31 | manual (TLS handshake failure for plain clients) |
+| Louvre Banque Privée | 2026-12-31 | manual (Arkéa group; jobs on recrutement.arkea.com, tracked as Crédit Mutuel Arkéa) |
+| Berner Kantonalbank | 2026-12-31 | manual (vacancy list rendered by script; berneykb.ch 502) |
+| Banque Havilland | 2026-12-31 | manual (connection reset for plain clients) |
+| Golden Ocean Group | 2026-12-31 | manual (502 through the proxy) |
+| FundRock | 2026-12-31 | already in registry (careers page lists Apex Group openings; Apex Group is live) |
+| Hauck Aufhäuser Lampe Luxembourg | 2026-12-31 | manual (redirects to Bethmann Bank site, no Luxembourg vacancy list) |
+| Analysys Mason | 2026-12-31 | live (SmartRecruiters, 8 postings kept, 6 in scope) |
+| RBB Economics | 2026-12-31 | manual (no vacancy list, spontaneous-application form only) |
+| Europe Economics | 2026-12-31 | manual (429 to plain clients) |
+| London Economics | 2026-12-31 | manual (no careers page, 404) |
+| Dealogic | 2026-12-31 | manual (ION Group job search rendered by script) |
+| Mergermarket | 2026-12-31 | manual (ION Group job search rendered by script) |
+| Pitchbook | 2026-12-31 | manual (403 to plain clients) |
+| LEK Consulting | 2026-12-31 | live (tal.net Atom feed, 6 postings kept, 6 in scope) |
+| Alix Partners | 2026-12-31 | already in registry (AlixPartners) |
+| Huron Consulting | 2026-12-31 | already in registry (Huron) |
+| Accuracy Consulting | 2026-12-31 | already in registry (Accuracy) |
+| Efficio | 2026-12-31 | manual (no vacancy list on careers page) |
+| Stout Risius Ross | 2026-12-31 | already in registry (Stout) |
+| Ernst Young Parthenon | 2026-12-31 | already in registry (EY) |
+| Houlihan Lokey Financial Advisory | 2026-12-31 | already in registry (Houlihan Lokey) |
+| NERA Economic Consulting | 2026-12-31 | already in registry (jobs on Marsh McLennan portal, tracked) |
+| Broadstone | 2026-12-31 | manual (Salesforce Sites recruit page, no feed) |

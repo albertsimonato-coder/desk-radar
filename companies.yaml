@@ -12217,3 +12217,176 @@
   careers_url: https://tavistockinvestments.com/
   active: true
   notes: "tavistockpartners.com redirects to tavistockinvestments.com, a WordPress site with no careers page or vacancy list."
+
+# ---- Added 2026-12-31 (evening routine) ---------------------------------------
+- name: Analysys Mason
+  priority: 2
+  group: advisory
+  ats: smartrecruiters
+  config:
+    company: AnalysysMason1
+  careers_url: https://www.analysysmason.com/careers/
+  active: true
+  notes: SmartRecruiters board linked from analysysmason.com/careers; TMT and telecoms consultancy, mostly consulting roles.
+
+- name: LEK Consulting
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: none
+    rss_url: https://lek.tal.net/vx/mobile-0/appcentre-1/brand-2/candidate/jobboard/vacancy/1/feed
+    job_url_pattern: "lek\\.tal\\.net/.*/opp/"
+    fetch_pages: false
+  careers_url: https://www.lek.com/careers
+  active: true
+  notes: Eploy/tal.net job board for Europe; Atom feed with title, location and closing date (about 28 openings).
+
+- name: Crédit Mutuel Arkéa
+  priority: 2
+  group: bank
+  ats: sitemap
+  config:
+    sitemap_url: none
+    index_urls:
+      - https://recrutement.arkea.com/offre-de-emploi/liste-toutes-offres.aspx?all=1
+    job_url_pattern: "recrutement\\.arkea\\.com/offre-de-emploi/emploi-"
+  careers_url: https://recrutement.arkea.com/
+  active: true
+  notes: Server-rendered offer list on recrutement.arkea.com (Brittany-based group; also covers Arkéa Banque Privée and Louvre Banque Privée roles).
+
+- name: Triago
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://triago.com/
+  active: true
+  notes: triago.com redirects to hl.com (Houlihan Lokey), which returns a 212-byte stub with no careers page or vacancy list.
+
+- name: CDP Venture Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://cdpventure.capital/it/lavora_con_noi.page
+  active: true
+  notes: Careers page only points to LinkedIn and an application form; xjobs.cdpventurecapital.it is a start-up job board (Odoo, portfolio companies), not the SGR's own vacancies.
+
+- name: Banque Syz
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.syz.com/
+  active: true
+  notes: syz.com/careers and /en/careers answer 404; no vacancy list found on the 8 KB home page.
+
+- name: Banque Palatine
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.banque-palatine.fr/
+  active: true
+  notes: TLS handshake failure for plain clients.
+
+- name: Louvre Banque Privée
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.louvrebanqueprivee.fr/
+  active: true
+  notes: Part of Crédit Mutuel Arkéa; no own vacancy list found (group jobs on recrutement.arkea.com, tracked as Crédit Mutuel Arkéa).
+
+- name: Berner Kantonalbank
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bekb.ch/de/die-bekb/arbeitgeberin/stellen
+  active: true
+  notes: Vacancy list on the bekb.ch Stellen page is rendered by script (no job links in the HTML); berneykb.ch answers 502.
+
+- name: Banque Havilland
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.havilland.com/
+  active: true
+  notes: Connection reset for plain clients.
+
+- name: Golden Ocean Group
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.golden-ocean.com/
+  active: true
+  notes: 502 Bad Gateway through the proxy.
+
+- name: Hauck Aufhäuser Lampe Luxembourg
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.bethmann-hal.de/de/karriere/index.html
+  active: true
+  notes: hal-privatbank.com now redirects to the Bethmann Bank site (ABN AMRO group careers); no Luxembourg vacancy list reachable.
+
+- name: RBB Economics
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.rbbecon.com/careers/
+  active: true
+  notes: Careers page lists no vacancies, only a Cezanne/Intervieweb spontaneous-application form.
+
+- name: Europe Economics
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.europe-economics.com/careers/
+  active: true
+  notes: 429 to plain clients on every page.
+
+- name: London Economics
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://londoneconomics.co.uk/
+  active: true
+  notes: /careers and /work-with-us answer 404; WordPress REST API has no vacancy type.
+
+- name: Dealogic
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://dealogic.com/about-us/careers/
+  active: true
+  notes: Part of ION Group; careers page only links to ION's WordPress job search rendered by script, no feed.
+
+- name: Mergermarket
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://iongroup.com/careers
+  active: true
+  notes: Part of ION Group (info.mergermarket.com redirects to iongroup.com/careers); job search rendered by script, no feed.
+
+- name: Pitchbook
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://pitchbook.com/careers
+  active: true
+  notes: 403 to plain clients.
+
+- name: Efficio
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.efficioconsulting.com/en-gb/careers/
+  active: true
+  notes: Careers page has no vacancy list; SmartRecruiters, Greenhouse, Lever and Workable slugs probed without result.
+
+- name: Broadstone
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://broadstone.co.uk/careers/
+  active: true
+  notes: Vacancies sit on a Salesforce Sites page (broadstonepeople.my.salesforce-sites.com/recruit), no feed.

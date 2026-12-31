@@ -57,7 +57,7 @@ log = logging.getLogger(__name__)
 
 MAX_SITEMAPS = 50
 _LOC_RE = re.compile(r"<loc>\s*(.*?)\s*</loc>", re.I | re.S)
-_ITEM_RE = re.compile(r"<(?:item|entry|job)>(.*?)</(?:item|entry|job)>", re.I | re.S)
+_ITEM_RE = re.compile(r"<(?:item|entry|job)(?:\s[^>]*)?>(.*?)</(?:item|entry|job)>", re.I | re.S)
 _TITLE_LOC_RE = re.compile(r"^(.*?)\s*\(([^()]{2,80})\)\s*$")
 
 
@@ -90,6 +90,9 @@ def parse_rss(
         if not location:  # job-feed style: <city>, <state>, <country>
             parts = [_tag(block, "city"), _tag(block, "state"), _tag(block, "country")]
             location = ", ".join(x for x in parts if x)
+        if not location:  # tal.net Atom feeds: "Location:London<br/>" inside the content
+            lm = re.search(r"Location:\s*([^<\n]+)", block)
+            location = lm.group(1).strip() if lm else ""
         m = _TITLE_LOC_RE.match(title)
         if m and location_from_title:
             if not location:
