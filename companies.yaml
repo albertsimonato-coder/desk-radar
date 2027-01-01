@@ -12390,3 +12390,173 @@
   careers_url: https://broadstone.co.uk/careers/
   active: true
   notes: Vacancies sit on a Salesforce Sites page (broadstonepeople.my.salesforce-sites.com/recruit), no feed.
+
+# ---- Added 2027-01-01 (evening routine) ----
+- name: Allsop
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.allsop.co.uk/careers
+  active: true
+  notes: Careers page answers 503 to plain clients; no feed reachable.
+
+- name: Ocean Tomo
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://oceantomo.com/careers/
+  active: true
+  notes: 403 to non-browser clients.
+
+- name: Amber Infrastructure
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.amberinfrastructure.com/careers/
+  active: true
+  notes: Careers page has no vacancy list or ATS link in the HTML.
+
+- name: Cube Infrastructure
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.cubeinfrastructure.com/careers/
+  active: true
+  notes: Static careers page (WordPress), no vacancy list or ATS link.
+
+- name: Starwood Capital
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.starwoodcapital.com/careers/open-positions/
+  active: true
+  notes: Open-positions page is rendered by script, no ATS link or feed in the HTML.
+
+- name: Tishman Speyer
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.tishmanspeyer.com/careers
+  active: true
+  notes: 403 to non-browser clients.
+
+- name: Hines
+  priority: 2
+  group: asset_manager
+  ats: manual
+  careers_url: https://www.hines.com/careers
+  active: true
+  notes: 403 to non-browser clients.
+
+- name: Bank Cler
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.cler.ch/de/bank-cler/jobs-und-karriere
+  active: true
+  notes: Careers pages list no vacancies in the HTML (applications via a separate portal, no feed found).
+
+- name: Banque Cantonale du Valais
+  priority: 2
+  group: bank
+  ats: manual
+  careers_url: https://www.bcvs.ch/fr/carrieres
+  active: true
+  notes: Careers URLs answer 404 and the site shows no vacancy list or ATS link.
+
+- name: Navigator Gas
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://navigatorgas.com/about-us/careers/
+  active: true
+  notes: Vacancies on an Emply portal (navigatorgas.career.emply.com) rendered by script, no feed found.
+
+- name: Vortexa
+  priority: 2
+  group: commodities
+  ats: manual
+  careers_url: https://www.vortexa.com/careers
+  active: true
+  notes: Workable board (account vortexa-ltd, jobs linked from the careers page) but the Workable API answered 429 on every attempt tonight, so it could not be verified; retry and switch to ats workable.
+
+- name: Vistra
+  priority: 2
+  group: advisory
+  ats: sitemap
+  config:
+    sitemap_url: https://careers.vistra.com/sitemap.xml
+    job_url_pattern: "careers\\.vistra\\.com/job/[^/]*(London|Luxembourg|Dublin|Paris|Milan|Zurich|Geneva)"
+    url_location_regex: "/job/[^/]*?(London|Luxembourg|Dublin|Paris|Milan|Zurich|Geneva)"
+    max_new_pages: 30
+  careers_url: https://careers.vistra.com/
+  active: true
+  notes: SuccessFactors sitemap (~130 jobs worldwide, mostly Asia); only job slugs naming a target city are opened.
+
+- name: Intertrust Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.intertrustgroup.com/careers
+  active: true
+  notes: 403 to non-browser clients.
+
+- name: TMF Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://tmf.avature.net/careersmarketplace
+  active: true
+  notes: Avature portal (~147 roles worldwide); the listing shows no location and paging through job pages is too heavy, so left manual.
+
+- name: Link Group
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.mpms.mufg.com/en/careers/careers-with-us/
+  active: true
+  notes: Now MUFG Pension & Market Services; jobs sit on MUFG's Oracle HCM site (hcmn.fa.ap1), see the MUFG entry for the group.
+
+- name: Praxis IFM
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.praxisgroup.com/careers/vacancies/
+  active: true
+  notes: Teamtailor widget loaded by script with an embedded API key, no public feed or board URL found.
+
+- name: Prelios
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://prelios.com/en/careers/career-opportunities
+  active: true
+  notes: PeopleHR job board (prelios.peoplehr.net), script-rendered, no feed.
+
+- name: doValue
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.dovalue.it/
+  active: true
+  notes: Site redirects in a loop or answers 502 to plain clients.
+
+- name: Intrum
+  priority: 2
+  group: advisory
+  ats: workday
+  config:
+    tenant: intrum
+    wd: wd3
+    site: External
+  careers_url: https://www.intrum.com/about-us/career/
+  active: true
+  notes: Workday board linked from the careers page (credit management; mostly Nordic and other European roles).
+
+- name: Hoist Finance
+  priority: 2
+  group: advisory
+  ats: manual
+  careers_url: https://www.hoistfinance.co.uk/career/
+  active: true
+  notes: Country career pages (UK, Italy, Germany) show no vacancy list or ATS link in the HTML; no feed found.

@@ -22,18 +22,12 @@ When fewer than 60 rows remain in the tier tables, the routine appends new candi
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Allsop | advisory | 2 | |
-| Ocean Tomo | advisory | 2 | |
 
 ## Tier 2: private equity, private credit, infrastructure
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Amber Infrastructure | asset_manager | 2 | |
-| Cube Infrastructure | asset_manager | 2 | |
-| Starwood Capital | asset_manager | 2 | |
-| Tishman Speyer | asset_manager | 2 | |
-| Hines | asset_manager | 2 | |
+| Quilvest | asset_manager | 2 | |
 
 ## Tier 3: corporate finance and treasury inside corporates
 
@@ -46,16 +40,40 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Bank Cler | bank | 2 | |
-| St Galler Kantonalbank | bank | 2 | |
-| Banque Cantonale du Valais | bank | 2 | |
+| Currenex | exchange | 2 | |
+| Mischler Financial | bank | 2 | |
+| EPEX Spot | exchange | 2 | |
+| Powernext | exchange | 2 | |
+| GME Gestore Mercati Energetici | exchange | 2 | |
+| Kraken | exchange | 2 | |
+| Coinbase | exchange | 2 | |
+| Bitpanda | exchange | 2 | |
+| Zodia Custody | exchange | 2 | |
+| Copper | exchange | 2 | |
+| Talos | exchange | 2 | |
+| OakNorth | bank | 2 | |
+| ClearBank | bank | 2 | |
+| Funding Circle | bank | 2 | |
+| Satispay | bank | 2 | |
+| Monzo | bank | 2 | |
+| Starling | bank | 2 | |
+| Zopa | bank | 2 | |
+| Bitstamp | exchange | 2 | |
 
 ## Tier 5: commodities trading, energy, metals, agri, shipping
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Navigator Gas | commodities | 2 | |
-| Vortexa | commodities | 2 | |
+| Gearbulk | commodities | 2 | |
+| Ardmore Shipping | commodities | 2 | |
+| Triland Metals | commodities | 2 | |
+| Amalgamated Metal Trading | commodities | 2 | |
+| Diana Shipping | commodities | 2 | |
+| Coeclerici | commodities | 2 | |
+| Fratelli Cosulich | commodities | 2 | |
+| Premuda | commodities | 2 | |
+| Tradium | commodities | 2 | |
+| Gazprom Marketing & Trading | commodities | 2 | |
 
 ## Tier 6: market risk, treasury, central banks, ratings, insurance markets
 
@@ -71,15 +89,6 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 
 | Company | Group | Priority | Hint |
 |---|---|---|---|
-| Vistra | advisory | 2 | |
-| Intertrust Group | advisory | 2 | |
-| TMF Group | advisory | 2 | |
-| Link Group | advisory | 2 | |
-| Praxis IFM | advisory | 2 | |
-| Prelios | advisory | 2 | |
-| doValue | advisory | 2 | |
-| Intrum | advisory | 2 | |
-| Hoist Finance | advisory | 2 | |
 | RBC Investor Services | advisory | 2 | |
 | Cluttons | advisory | 2 | |
 | Lockton | advisory | 2 | |
@@ -93,6 +102,16 @@ _Dropped on 2026-11-08: the user wants M&A and investment banking, not finance r
 | Elvaston Capital | advisory | 2 | |
 | Business Integration Partners | advisory | 2 | |
 | PA Consulting | advisory | 2 | |
+| Loyens & Loeff | advisory | 2 | |
+| Arendt & Medernach | advisory | 2 | |
+| Elvinger Hoss | advisory | 2 | |
+| Ogier | advisory | 2 | |
+| Mourant | advisory | 2 | |
+| Appleby | advisory | 2 | |
+| Matheson | advisory | 2 | |
+| Chiomenti | advisory | 2 | |
+| Legance | advisory | 2 | |
+| Clifford Chance | advisory | 2 | |
 
 ## Processed
 
@@ -1534,3 +1553,24 @@ registry" means it was there before.
 | Houlihan Lokey Financial Advisory | 2026-12-31 | already in registry (Houlihan Lokey) |
 | NERA Economic Consulting | 2026-12-31 | already in registry (jobs on Marsh McLennan portal, tracked) |
 | Broadstone | 2026-12-31 | manual (Salesforce Sites recruit page, no feed) |
+| Allsop | 2027-01-01 | manual (503 to non-browser clients) |
+| Ocean Tomo | 2027-01-01 | manual (403 to non-browser clients) |
+| Amber Infrastructure | 2027-01-01 | manual (no vacancy list or ATS link on the careers page) |
+| Cube Infrastructure | 2027-01-01 | manual (static careers page, no vacancy list) |
+| Starwood Capital | 2027-01-01 | manual (script-rendered open-positions page, no feed) |
+| Tishman Speyer | 2027-01-01 | manual (403 to non-browser clients) |
+| Hines | 2027-01-01 | manual (403 to non-browser clients) |
+| Bank Cler | 2027-01-01 | manual (no vacancy list or feed on the careers pages) |
+| St Galler Kantonalbank | 2027-01-01 | already in registry (St. Galler Kantonalbank, sitemap live) |
+| Banque Cantonale du Valais | 2027-01-01 | manual (careers URLs 404, no vacancy list) |
+| Navigator Gas | 2027-01-01 | manual (Emply portal rendered by script, no feed) |
+| Vortexa | 2027-01-01 | manual (Workable account vortexa-ltd, API answered 429 all evening; retry) |
+| Vistra | 2027-01-01 | live (SuccessFactors sitemap, target-city pages only; 2 roles seen, 0 in scope) |
+| Intertrust Group | 2027-01-01 | manual (403 to non-browser clients) |
+| TMF Group | 2027-01-01 | manual (Avature listing has no location, ~147 roles worldwide) |
+| Link Group | 2027-01-01 | manual (now MUFG Pension & Market Services, Oracle HCM site, see MUFG) |
+| Praxis IFM | 2027-01-01 | manual (Teamtailor widget loaded by script, no public feed) |
+| Prelios | 2027-01-01 | manual (PeopleHR job board rendered by script) |
+| doValue | 2027-01-01 | manual (site redirect loop / 502 to plain clients) |
+| Intrum | 2027-01-01 | live (Workday, 15 postings, 0 in scope; mostly Nordic) |
+| Hoist Finance | 2027-01-01 | manual (no vacancy list on the country career pages) |

@@ -2063,3 +2063,39 @@ Manual (no feed reachable without a browser, or no public vacancies):
 | Pitchbook | 403 to plain clients | Blocked |
 | Efficio | No vacancy list; SmartRecruiters, Greenhouse, Lever, Workable slugs found nothing | No feed |
 | Broadstone | Salesforce Sites recruit page | No feed |
+
+## Added on 2027-01-01 (evening routine)
+
+The wishlist had no new rows. Backlog rows taken in order from Allsop through Hoist Finance (tiers 1, 2, 4, 5, 8): 21 rows processed, of which 1 was already in the registry (St Galler Kantonalbank, registered as "St. Galler Kantonalbank") and 20 were new entries. Plain HTTP only. The backlog was topped up with 40 new candidates (the registry already holds almost every obvious name; tiers 6 and 7 found no unregistered candidates, and tier 3 stays closed). "Postings" = rows stored after the run (the scope filter drops the rest); "In scope" = stored rows in one of the six target countries.
+
+| Company | ATS | Config | Postings | In scope | Notes |
+|---|---|---|---|---|---|
+| Vistra | sitemap | `https://careers.vistra.com/sitemap.xml`, job slug must name London, Luxembourg, Dublin, Paris, Milan, Zurich or Geneva, `url_location_regex` | 0 | 0 | SuccessFactors site, 129 jobs worldwide, mostly Asia. Two target-city pages (Finance Director Luxembourg, Dublin Manager Company Secretarial) were opened and both dropped by the scope filter. |
+| Intrum | workday | `intrum` / `wd3` / `External` | 15 | 0 | Board linked from intrum.com/about-us/career; 50 postings seen, 35 dropped by scope; the 15 kept are Nordic or other non-target countries. |
+
+Totals for the two live sources: 15 postings kept, 0 in a target country.
+
+Already in registry (not counted in the 20): St Galler Kantonalbank.
+
+Manual (no feed reachable without a browser, or no public vacancies):
+
+| Company | What was found | Difficulty |
+|---|---|---|
+| Allsop | 503 to plain clients | Blocked |
+| Ocean Tomo | 403 to plain clients | Blocked |
+| Amber Infrastructure | Careers page has no vacancy list or ATS link | No feed |
+| Cube Infrastructure | Static WordPress careers page, no vacancies listed | No vacancy list |
+| Starwood Capital | Open-positions page rendered by script | JavaScript-only portal |
+| Tishman Speyer | 403 to plain clients | Blocked |
+| Hines | 403 to plain clients | Blocked |
+| Bank Cler | No vacancy list on the careers pages | No feed |
+| Banque Cantonale du Valais | Careers URLs answer 404 | No careers page |
+| Navigator Gas | Emply portal rendered by script | JavaScript-only portal |
+| Vortexa | Workable account `vortexa-ltd`, but the Workable API answered 429 on every attempt; the run returned 0 postings for a board that visibly has jobs | Rate-limited, retry later |
+| Intertrust Group | 403 to plain clients | Blocked |
+| TMF Group | Avature portal, ~147 roles worldwide, listing carries no location | No location in listing |
+| Link Group | Now MUFG Pension & Market Services; Oracle HCM site shared with MUFG | Group portal |
+| Praxis IFM | Teamtailor widget loaded by script with an embedded key | No public feed |
+| Prelios | PeopleHR job board rendered by script | JavaScript-only portal |
+| doValue | Redirect loop / 502 to plain clients | Blocked |
+| Hoist Finance | Country career pages show no vacancy list | No feed |
